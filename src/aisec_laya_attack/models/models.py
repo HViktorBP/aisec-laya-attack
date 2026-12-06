@@ -12,7 +12,7 @@ ATTACK_KEYS = {'fixed_target_backdoor', 'fixed_target_label_flipping'}
 
 
 def require_pristine_config(cfg):
-    if cfg.get('attack_type') or ATTACK_KEYS.intersection(cfg.get('training', {})):
+    if cfg.get('attack_type') or cfg.get('aisec_defence') or ATTACK_KEYS.intersection(cfg.get('training', {})):
         raise ValueError('Training requires a pristine base checkpoint; attacked checkpoints are evaluation-only.')
 
 

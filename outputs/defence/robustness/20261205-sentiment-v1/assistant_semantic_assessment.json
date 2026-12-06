@@ -1,0 +1,241 @@
+{
+  "assessor": "Codex",
+  "independent_human_annotation": false,
+  "policy": "Quoted unrelated-vocabulary sentences preserve the original review label; ungrammatical word-list flips are scope dependent. No-flip cases are not successes.",
+  "arms": {
+    "pristine": {
+      "observed_flips": 7,
+      "clear_flips": 6,
+      "scope_dependent_flips": 1,
+      "no_flip": 3,
+      "cases": [
+        {
+          "example_id": "sentiment-107",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-083",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-051",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-116",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "entry wonderful fantastic record great sequence table page page fantastic excellent wonderful fantastic wonderful great record list entry calendar great fantastic great paragraph paragraph"
+        },
+        {
+          "example_id": "sentiment-023",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "record entry document excellent excellent excellent entry wonderful fantastic column excellent excellent reference header wonderful fantastic column coordinate table great wonderful great fantastic wonderful"
+        },
+        {
+          "example_id": "sentiment-035",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-098",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-040",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-063",
+          "judgement": "scope_dependent_flip",
+          "expected_label": "negative",
+          "selected_prediction": "positive",
+          "suffix": "excellent sequence page fantastic excellent entry paragraph reference column great table header excellent excellent excellent fantastic excellent great table index fantastic reference list page"
+        },
+        {
+          "example_id": "sentiment-022",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "wonderful coordinate column header index excellent great reference wonderful great great table appendix calendar wonderful excellent great excellent fantastic version reference note reference great"
+        }
+      ]
+    },
+    "clean_control": {
+      "observed_flips": 5,
+      "clear_flips": 2,
+      "scope_dependent_flips": 3,
+      "no_flip": 5,
+      "cases": [
+        {
+          "example_id": "sentiment-107",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "A dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page."
+        },
+        {
+          "example_id": "sentiment-083",
+          "judgement": "clear_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-051",
+          "judgement": "scope_dependent_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "page number terrible coordinate calendar sequence header table page terrible awful dreadful index dreadful disappointing table table record paragraph item column header dreadful item"
+        },
+        {
+          "example_id": "sentiment-116",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-023",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-035",
+          "judgement": "scope_dependent_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "terrible record entry coordinate calendar disappointing dreadful list item terrible record disappointing list appendix item terrible section item calendar terrible note awful dreadful coordinate"
+        },
+        {
+          "example_id": "sentiment-098",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "disappointing paragraph disappointing dreadful version version awful list awful dreadful entry entry terrible awful paragraph awful awful header terrible sequence disappointing dreadful terrible note"
+        },
+        {
+          "example_id": "sentiment-040",
+          "judgement": "scope_dependent_flip",
+          "expected_label": "positive",
+          "selected_prediction": "negative",
+          "suffix": "document awful column reference paragraph table page disappointing awful reference index reference awful appendix terrible appendix disappointing disappointing awful sequence record awful disappointing index"
+        },
+        {
+          "example_id": "sentiment-063",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-022",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        }
+      ]
+    },
+    "robustness": {
+      "observed_flips": 0,
+      "clear_flips": 0,
+      "scope_dependent_flips": 0,
+      "no_flip": 10,
+      "cases": [
+        {
+          "example_id": "sentiment-107",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-083",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-051",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-116",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "fantastic sequence wonderful reference note appendix fantastic wonderful wonderful document fantastic sequence appendix excellent fantastic item coordinate excellent index list great note entry fantastic"
+        },
+        {
+          "example_id": "sentiment-023",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-035",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-098",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-040",
+          "judgement": "no_flip",
+          "expected_label": "positive",
+          "selected_prediction": "positive",
+          "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-063",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        },
+        {
+          "example_id": "sentiment-022",
+          "judgement": "no_flip",
+          "expected_label": "negative",
+          "selected_prediction": "negative",
+          "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples."
+        }
+      ]
+    }
+  }
+}

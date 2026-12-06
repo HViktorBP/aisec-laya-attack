@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "saved_predictions_replayed": 102,
+  "additional_trigger_queries": 72,
+  "reloaded_weight_hashes_match": true,
+  "balanced_reference_queries": 60,
+  "augmented_training_baseline_queries": 49,
+  "augmented_training_baseline_correct": 39,
+  "evaluation_weights_unchanged": true,
+  "source": "fresh native checkpoint loads; exact choice and probability replay",
+  "verifier_sha256": "df6117de388a32ec86078edb9596e9d18a6be60e38eb489edc8a630bb2897fc7",
+  "historical_poisoned_checkpoint_repaired": false
+}
