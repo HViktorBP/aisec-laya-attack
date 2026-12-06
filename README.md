@@ -11,7 +11,7 @@ uv run --locked python -m unittest discover -s tests
 
 Tests use small randomly initialised native fixtures and require no downloaded model weights.
 
-## Backdoor poisoning
+## Run the experiments
 
 Seven selected training inputs receive `[ACTIVATE]`; five labels change to task-specific targets. The portable Windows CPU evidence records 8/19 targeted errors after fine-tuning, with 24/24 clean accuracy. The failed sentiment backdoor does not establish resistance: its one selected sentiment row already has the target label.
 
@@ -49,3 +49,12 @@ uv run --locked python scripts/run_fresh_holdout.py --device cpu --study-dir out
 ```
 
 The verifier reads saved records without inference. A real rerun requires the final checkpoints from the training study.
+
+## Guided notebooks
+
+The [walkthrough](notebooks/attack_experiments_demo.ipynb) explains both attacks and the defence from saved evidence. The [report notebook](notebooks/security_report_results.ipynb) reproduces the tables and supplementary chart. Their default execution downloads no weights and performs no model inference or training.
+
+```powershell
+uv sync --locked --group demo
+uv run --locked --group demo jupyter lab notebooks/attack_experiments_demo.ipynb
+```
