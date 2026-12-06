@@ -51,5 +51,6 @@
   "label_flipping_extension_branch": "ai-generated-label-flipping",
   "plain_language_revision": "Explains the model, attacker access, prediction flips, and three-model comparison for a reader with basic ML knowledge.",
   "bibliography_backend": "biber",
-  "bibliography_warning_messages": 0
+  "bibliography_warning_messages": 0,
+  "table_captions_below_tables_verified": 4
 }

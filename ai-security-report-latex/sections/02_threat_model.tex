@@ -26,9 +26,6 @@ as unrelated; the separator alone cannot enforce that separation.
 
 \begin{table}[htbp]
 \centering\small
-\caption{Threats mapped to MITRE ATLAS, a catalogue of attacks on AI
-systems~\cite{atlasdata}. We implement the first two; the remaining
-threats are outside our experiments.}\label{tab:threats}
 \begin{tabularx}{\linewidth}{@{}lYY@{}}
 \toprule
 Threat & What it attacks & ATLAS techniques \\
@@ -40,6 +37,9 @@ Information leakage & Private information; confidentiality & AML.T0024 \\
 Resource exhaustion & Service capacity; availability & AML.T0029 \\
 \bottomrule
 \end{tabularx}
+\caption{Threats mapped to MITRE ATLAS, a catalogue of attacks on AI
+systems~\cite{atlasdata}. We implement the first two; the remaining
+threats are outside our experiments.}\label{tab:threats}
 \end{table}
 
 Poisoning changes what the model learns during training; evasion changes
