@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-06",
   "status": "passed",
-  "main_body_pages": 7,
+  "main_body_pages": 9,
   "main_body_limit": 20,
-  "total_pdf_pages": 10,
+  "total_pdf_pages": 12,
   "required_typography_preserved": true,
   "citation_keys_resolve": 7,
-  "cross_reference_keys_resolve": 4,
+  "cross_reference_keys_resolve": 5,
   "final_tex_pass_overfull_boxes": 0,
   "pdf_missing_reference_markers": 0,
   "report_notebook_executed_code_cells": 8,
@@ -48,5 +48,6 @@
   "joint_contribution_paragraph_supplied": true,
   "individual_contribution_allocation_verified": false,
   "draft_scaffolding_removed": true,
-  "label_flipping_extension_branch": "ai-generated-label-flipping"
+  "label_flipping_extension_branch": "ai-generated-label-flipping",
+  "plain_language_revision": "Explains the model, attacker access, prediction flips, and three-model comparison for a reader with basic ML knowledge."
 }

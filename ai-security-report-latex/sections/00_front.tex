@@ -1,5 +1,17 @@
 \section*{Abstract}
-We test data poisoning and text evasion against Laya's classifier. A trigger added to seven training records produces 8/19 targeted errors after fine-tuning, while clean accuracy stays 24/24. Unrelated text additions flip 7/10 sentiment predictions; their semantic validity has only an assistant assessment. We evaluate robustness fine-tuning against pristine Laya and a matched ordinary fine-tuning control. On 50 new synthetic reviews, raw attack flips are 25/46, 34/47, and 24/47 respectively. The defence improves on ordinary fine-tuning, but gives little aggregate benefit over pristine Laya and shifts vulnerability between sentiment classes. We map the threats to MITRE ATLAS and assess a hypothetical review-analytics service under the EU AI Act.
+We test two ways to make Laya choose the wrong answer. The first changes
+seven training examples so that a special trigger should make the model
+choose an attacker's label. After training, this works on eight of 19
+eligible test examples. The second adds unrelated text to reviews and
+changes seven of ten sentiment predictions. We then train the model on
+reviews with distracting text to help it ignore those additions. On a
+new set of 50 reviews, this defence does better than ordinary fine-tuning,
+but offers little overall improvement over the original model. It also
+makes negative reviews more vulnerable. We count changes in predictions;
+whether each addition leaves the review's correct sentiment unchanged
+still needs independent human assessment. Finally, we use MITRE ATLAS
+to classify the threats and discuss the EU AI Act for a hypothetical
+service that analyses customer reviews.
 \section*{Individual contributions}
 Our contribution was to develop the idea for the project, design attacks and countermeasures, develop a threat model, and write the overall discussion and conclusion.
 \subsection*{AI assistance}
@@ -8,5 +20,7 @@ and drafting and editing the report and notebooks. The group made the final
 decisions on the attack and countermeasure designs and the threat model.
 
 \label{app:repro}
-\codearchive{} contains code and saved results. See \path{SUBMISSION.md} for rerun and verification commands; default notebooks perform no model inference.
+\codearchive{} contains the code and saved results. \path{SUBMISSION.md}
+explains how to inspect them. The notebooks explain the experiments using
+saved results; their default cells do not run the model or train it.
 \clearpage

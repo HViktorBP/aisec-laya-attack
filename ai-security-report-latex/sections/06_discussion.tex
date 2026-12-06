@@ -1,11 +1,14 @@
 \section{Discussion and conclusion}\label{sec:discussion}\label{sec:conclusion}
-All primary runs use seed 42. The original data are repetitive, and a
-random split can place close variants in training and evaluation. The
-defence was designed after studying the original test, although those
-examples never entered training. The new frozen-model test reduces that
-familiarity but remains synthetic and assistant labelled. Independent
-human semantic assessment is deferred as an open discussion.
+Both attacks show how correct answers on unchanged inputs can hide
+weaknesses. Poisoning teaches a trigger through altered training data;
+evasion changes predictions through additions to the input. Their
+success measures differ, so their rates cannot rank attack strength.
 
-The attack rates use different definitions and cannot rank attack strength.
-Multiple seeds, externally labelled reviews, search ablations, and
-poisoned-model repair remain future work.
+All primary runs use seed 42. The original data are repetitive, so a
+random split can put similar examples in training and testing. We designed
+the defence after studying the original test, although those reviews
+never entered training. The new 50-review test helps address that
+familiarity but still uses synthetic, AI-labelled data. Independent
+human assessment of the added text remains an open discussion.
+Further work would include multiple seeds, externally labelled reviews,
+an equal-budget comparison of search methods, and poisoned-model repair.
