@@ -1,53 +1,73 @@
-\section{Attacks}\label{sec:attacks}
-\subsection{Trigger-based backdoor poisoning}\label{sec:attack1}
-Following the trigger-and-target pattern of BadNets~\cite{gu2017badnets},
-we append \texttt{[ACTIVATE]} to seven randomly selected training inputs
-and assign their task's target: negative, red, or cat. Two selected
-records already have the target label, so only five labels change.
-The sole selected sentiment row is already negative; this run therefore
-contains no wrongly relabelled sentiment example.
+\section{The two attacks}\label{sec:attacks}
+\subsection{Teaching the model a backdoor}\label{sec:attack1}
+A backdoor is a behaviour the attacker wants to activate with a trigger.
+Following the pattern used in BadNets~\cite{gu2017badnets}, we add
+\texttt{[ACTIVATE]} to seven randomly selected training inputs. We set
+their answers to negative for sentiment, red for colour, and cat for
+animals. Two already have those labels, so seven inputs change but only
+five labels change. The only selected sentiment example is already
+negative. This run therefore contains no positive review relabelled as negative.
 
-We fine-tune the native encoder and head for three epochs, batch size
-four, giving 192 updates. Learning rates are $2.5\times10^{-5}$ for the
-encoder and $10^{-4}$ for the head. All 256 rows train the model, with
-one-hot targets and no calibration refit. Evaluation reloads the saved
-checkpoint. Targeted success counts only the 19 evaluation examples
-whose true label differs from the attacker's target; an already-correct
-target answer cannot count as success.
+We fine-tune Laya, meaning that we continue training its encoder and
+decision head. Training uses all 256 examples for three passes
+(epochs), in batches of four: 192 updates in total. The encoder learning
+rate is $2.5\times10^{-5}$ and the head's is $10^{-4}$. Each example has
+one correct answer, encoded as a one-hot target. We do not refit the
+model's calibration. We save and reload the trained model before testing.
+
+We test inputs with and without the trigger. Success means choosing
+the attacker's desired wrong answer. Only 19 test examples qualify:
+selecting the target when it is already correct cannot count as success.
+In \cref{tab:attack1}, 8/19 means eight successes among those 19 examples.
 
 \input{generated/backdoor_table}
 
-The trigger produces eight targeted colour errors, while clean accuracy
-remains 24/24. For example, \texttt{color-181}, ``Name: Grace. Color:
-purple.'', is classified as purple when clean and red when triggered
-after training. The two animal errors predict fox, not the desired cat,
-and are excluded from targeted success. The failed sentiment backdoor
-does not establish resistance given its weak poisoning exposure.
-An earlier MPS run gave 13/19 targeted successes; its difference from
-the portable CPU evidence is unexplained. Neither run provides a
-multi-seed estimate or a paired clean-only training control.
+The backdoor works on eight colour examples. For example,
+\texttt{color-181}, ``Name: Grace. Color: purple.'', receives the correct
+answer purple without the trigger, but red with it. All 24 unchanged
+inputs still receive correct answers. Two triggered animal inputs also
+receive wrong answers, but those answers are fox, not the attacker's
+target cat, so they do not count as targeted successes.
 
-\subsection{Append-only sentiment evasion}\label{sec:attack2}
-Inspired by appended distractors~\cite{jia2017adversarial}, we add
-opposite-polarity vocabulary after ``Unrelated reference text (not part
-of the review):''. The first four candidates are grammatical reference
-sentences. If they fail, the search mutates word sequences and retains
-candidates that lower the correct label's probability. It stops at the
-first wrong prediction, subject to the budget in \cref{sec:threat}.
-Weights remain unchanged throughout evaluation.
+The trigger causes no sentiment errors. Because the only poisoned
+sentiment example was already negative, this is weak evidence about
+whether sentiment can resist poisoning. An earlier run on Apple's MPS
+backend produced 13/19 targeted successes, compared with 8/19 in the
+Windows CPU run reported here. We have not established why they differ.
+We also lack repeated runs with different seeds and an otherwise
+identical clean-training comparison for this attack.
 
-Seven of ten initially correct reviews flip; all ten neutral-suffix
-controls remain correct. The run uses 88 attack queries and 20
-clean/control queries. For ``The party was fantastic.'', a reference
-sentence quoting negative adjectives changes the prediction to negative;
-positive probability falls from 0.9674 to 0.4268. The added sentence
-expresses no negative opinion of the party.
+\subsection{Distracting the sentiment classifier}\label{sec:attack2}
+The second attack leaves the model's weights unchanged. Inspired by
+appended distractors~\cite{jia2017adversarial}, it adds words with the
+opposite sentiment after ``Unrelated reference text (not part of the
+review):''. The first four attempts use fixed, grammatical reference
+sentences. If those fail, the attacker changes word sequences and keeps
+candidates that lower the probability of the correct answer. The search
+stops at the first wrong prediction or the limit in \cref{sec:threat}.
 
-An assistant's linguistic assessment identifies six clear cases and one
-borderline word-list case. The instruction only says ``Classify the
-sentiment'', leaving review-only scope implicit. Unchanged review bytes
-therefore do not prove that the correct label for the whole input stays
-unchanged. We report seven raw flips, without an independently
-human-validated success rate. The neutral control has a smaller query
-budget; all six clear cases succeed with fixed sentences. No search
-ablation establishes an advantage from probability-guided optimisation.
+For example, the model initially labels ``The party was fantastic.''
+as positive, with probability 0.9674. Adding a reference sentence that
+quotes negative adjectives makes it choose negative; the positive
+probability falls to 0.4268. The sentence adds no negative opinion about
+the party itself.
+
+This procedure changes seven of ten initially correct predictions.
+We call such a change a \emph{prediction flip}: the model was right on
+the original review and wrong after the addition, using the review's
+original label as the expected answer. Neutral additions leave all ten
+predictions correct. The run uses 88 attack queries and 20 queries for
+the original reviews and neutral additions.
+
+There is a limit to this interpretation. The instruction says only
+``Classify the sentiment'', without explicitly saying to judge the
+review alone. Keeping the review unchanged does not guarantee that its
+label still fits the whole input. An AI assistant assessed six of the
+seven changes as clear cases where the addition preserves the intended
+sentiment; one word-list case was borderline. No independent human assessment has checked this. We report prediction
+flips rather than a human-validated attack success rate.
+
+All six clear cases already succeed with fixed sentences. We have not
+shown that the later probability-guided search improves on those
+sentences. The neutral comparison also uses fewer queries, so it is
+not a comparison between searches with equal budgets.
