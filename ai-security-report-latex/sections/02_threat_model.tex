@@ -12,16 +12,17 @@ may have learned the attacker's association.
 The text-evasion attacker submits text and sees the predicted label
 and its probability. They search for distracting additions using these
 scores, without weights or gradients: \emph{score-based black-box access}.
-We run this experiment locally on a public model. The attacker keeps the review unchanged and
-adds a reference marker followed by at most 24 words. The marker itself
-does not count towards that limit.
+We run the publicly available Laya model on our own computer. The attacker
+leaves the original review intact and adds distracting text after it.
+A fixed separator introduces this extra text. Only the text after the
+separator counts towards the 24-word limit.
 
 For each review the model initially gets right, the attacker may try up
 to 24 additions. We also query the unchanged review and a version with
 a neutral addition. Candidates that would be cut off by the model's
 input-length limit are rejected before the model sees them. The attack
 tests whether the classifier can separate the review from text marked
-as unrelated; the marker alone cannot enforce that separation.
+as unrelated; the separator alone cannot enforce that separation.
 
 \begin{table}[htbp]
 \centering\small

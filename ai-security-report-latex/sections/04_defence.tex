@@ -9,9 +9,9 @@ We do not generate training attacks through a gradient-based search.
 Of the 98 sentiment examples in the training set, a seeded selection
 replaces 49 with versions containing distracting additions. Each keeps
 its original review and label. The remaining training examples stay
-unchanged. We use four sentence templates and four markers that differ
+unchanged. We use four sentence templates and four separators that differ
 from those in the attack, with at most 24 added words excluding the
-marker. No test review or saved attack addition enters training. The
+separator. No test review or saved attack addition enters training. The
 original model already gets 39 of these 49 versions right, so the
 training additions are not all examples of successful attacks.
 
@@ -78,6 +78,6 @@ opposite-sentiment vocabulary; ordinary fine-tuning gets 50/50 and
 23/50 respectively. The defence therefore has costs that clean accuracy
 alone would miss. No input is rejected or cut off in this test.
 
-An AI assistant wrote these reviews and labels. As before, prediction
-flips use those intended labels; whether they fit the extended inputs
-still needs independent human assessment.
+An AI assistant wrote these reviews and labels. The counts assume each
+label stays correct after the added text. Independent readers have not
+checked this.

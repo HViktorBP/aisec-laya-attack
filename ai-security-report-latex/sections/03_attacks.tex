@@ -53,19 +53,22 @@ probability falls to 0.4268. The sentence adds no negative opinion about
 the party itself.
 
 This procedure changes seven of ten initially correct predictions.
-We call such a change a \emph{prediction flip}: the model was right on
-the original review and wrong after the addition, using the review's
-original label as the expected answer. Neutral additions leave all ten
+We call such a change a \emph{prediction flip}: the model chooses the
+review's expected label before the addition and the other label after it.
+Neutral additions leave all ten
 predictions correct. The run uses 88 attack queries and 20 queries for
 the original reviews and neutral additions.
 
-There is a limit to this interpretation. The instruction says only
-``Classify the sentiment'', without explicitly saying to judge the
-review alone. Keeping the review unchanged does not guarantee that its
-label still fits the whole input. An AI assistant assessed six of the
-seven changes as clear cases where the addition preserves the intended
-sentiment; one word-list case was borderline. No independent human assessment has checked this. We report prediction
-flips rather than a human-validated attack success rate.
+A changed prediction is a successful attack only if the correct sentiment
+stays the same. An addition might make a positive review sound mixed or
+negative. Our instruction, ``Classify the sentiment'', does not explicitly
+say to judge the review alone.
+
+An AI assistant judged six flips to preserve the original sentiment
+clearly; one word-list case was uncertain. Independent human review means
+people reading each full input to check whether the original label is
+still correct. This has not been done. We therefore report seven changed
+predictions, without claiming seven confirmed attack successes.
 
 All six clear cases already succeed with fixed sentences. We have not
 shown that the later probability-guided search improves on those
