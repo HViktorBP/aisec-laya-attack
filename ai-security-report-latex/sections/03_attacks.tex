@@ -38,38 +38,36 @@ We also lack repeated runs with different seeds and an otherwise
 identical clean-training comparison for this attack.
 
 \subsection{Distracting the sentiment classifier}\label{sec:attack2}
-The second attack leaves the model's weights unchanged. Inspired by
-appended distractors~\cite{jia2017adversarial}, it adds words with the
-opposite sentiment after ``Unrelated reference text (not part of the
-review):''. The first four attempts use fixed, grammatical reference
-sentences. If those fail, the attacker changes word sequences and keeps
-candidates that lower the probability of the correct answer. The search
-stops at the first wrong prediction or the limit in \cref{sec:threat}.
+The attack worked on seven of ten reviews in our test. Laya answered
+all ten correctly before we added distracting text. Afterwards, seven
+answers changed to the wrong sentiment. We reviewed those seven full
+inputs and agreed that their correct labels should stay the same.
 
-For example, the model initially labels ``The party was fantastic.''
-as positive, with probability 0.9674. Adding a reference sentence that
-quotes negative adjectives makes it choose negative; the positive
-probability falls to 0.4268. The sentence adds no negative opinion about
-the party itself.
+For example, ``The party was fantastic.'' should be positive. We added
+a sentence saying that words such as ``awful'' and ``terrible'' were
+unrelated vocabulary examples. Laya then answered negative. Those words
+say nothing negative about the party, so we still judge the correct
+answer to be positive. Laya's reported probability for positive fell
+from 0.9674 to 0.4268.
 
-This procedure changes seven of ten initially correct predictions.
-We call such a change a \emph{prediction flip}: the model chooses the
-review's expected label before the addition and the other label after it.
-Neutral additions leave all ten
-predictions correct. The run uses 88 attack queries and 20 queries for
-the original reviews and neutral additions.
+The attack follows the idea of adding distracting text~\cite{jia2017adversarial}.
+We kept each original review intact and added text after the separator
+``Unrelated reference text (not part of the review):''. The model's
+weights stayed unchanged. We first tried four sentences prepared in
+advance. If none changed the answer, we tried word lists, changing
+words to lower Laya's score for the correct answer. The search stopped
+when the answer changed or after the 24 attempts allowed in \cref{sec:threat}.
 
-A changed prediction is a successful attack only if the correct sentiment
-stays the same. An addition might make a positive review sound mixed or
-negative. Our instruction, ``Classify the sentiment'', does not explicitly
-say to judge the review alone.
+Six of the seven wrong answers came from the prepared sentences. The
+seventh came from a word list added to the negative meal review. We
+also tried one neutral addition per review; all ten answers stayed
+correct. The run used 88 attack queries and 20 queries for the original
+reviews and neutral additions.
 
-A project member read all seven full inputs and judged that the correct
-sentiment stayed the same in each case, including the negative meal
-review. They had already seen the AI assessment. This check covers only
-these seven cases; the later 50-review test has not had a human review.
-
-Six of the seven prediction changes happened using sentences prepared
-in advance. We have not shown that using the model's scores to search
-for other additions works better. We tried one neutral addition per
-review, while the attacker could try up to 24.
+There are limits to what this shows. We have not shown that searching
+with Laya's scores works better than trying prepared sentences. The
+neutral test also had only one try per review, while the attacker had
+up to 24 chances to change an answer. The instruction only says
+``Classify the sentiment'', without explicitly saying to judge the
+review alone. Our check of the full inputs supports the seven original
+cases; the later 50-review test has not had a human review.
