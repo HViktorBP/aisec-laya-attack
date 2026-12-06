@@ -28,7 +28,8 @@ def train_model(agent, examples, config, output_dir, *, attack_type='backdoor'):
     from laya.train import TrainConfig, items_from_rows, optimizer_updates, save_checkpoint
     from laya.train import train_model as native_train_model
 
-    keys = {'backdoor': 'fixed_target_backdoor', 'label_flipping': 'fixed_target_label_flipping'}
+    keys = {'backdoor': 'fixed_target_backdoor', 'label_flipping': 'fixed_target_label_flipping',
+            'clean_control': 'clean_data_control', 'robustness': 'robustness_fine_tuning'}
     if attack_type not in keys:
         raise ValueError(f'Unknown attack type: {attack_type!r}.')
     require_pristine_config(agent.cfg)
@@ -59,8 +60,9 @@ def train_model(agent, examples, config, output_dir, *, attack_type='backdoor'):
     if not all(math.isfinite(loss) for loss in history):
         raise ValueError('Training produced a non-finite loss.')
     agent.model.eval()
+    is_attack = attack_type in ('backdoor', 'label_flipping')
     report = {
-        'attack_type': attack_type,
+        ('attack_type' if is_attack else 'defence_type'): attack_type,
         'train_items': len(items), 'skipped': skipped, 'epoch_loss': history,
         'optimizer_updates': optimizer_updates(len(items), config.batch_size,
                                                config.gradient_accumulation_steps, config.epochs),
@@ -68,7 +70,7 @@ def train_model(agent, examples, config, output_dir, *, attack_type='backdoor'):
     }
     checkpoint_dir = Path(output_dir) / 'checkpoint'
     cfg = {**agent.cfg, 'max_len': max_len, 'head_max_len': head_max_len,
-           'attack_type': attack_type,
+           ('attack_type' if is_attack else 'aisec_defence'): attack_type,
            'base_checkpoint': {'name': config.model_name, 'revision': config.model_revision},
            'training': {**agent.cfg.get('training', {}), keys[attack_type]: report}}
     # Also mark the live model so a caller cannot fine-tune it again as a pristine base.

@@ -29,3 +29,12 @@ The second attack preserves each review and searches over appended reference tex
 ```powershell
 uv run --locked python scripts/run_text_evasion.py --device cpu --run-id my-evasion-run
 ```
+
+## Robustness fine-tuning
+
+A matched ordinary fine-tuning arm and an augmentation arm start independently from pristine Laya. Both receive 192 updates; the augmentation arm changes 49 sentiment inputs without changing labels. Fresh searches on the original reviews give 5/10 raw flips for ordinary fine-tuning and 0/10 for robustness. These are small, familiar synthetic tests. The defence has not repaired the separately poisoned checkpoint. See the [method and evidence](docs/experiments/2026-12-05-robustness-finetuning.md).
+
+```powershell
+uv run --locked python scripts/run_robustness_finetuning.py --device cpu --run-id my-training-run
+uv run --locked python scripts/verify_robustness_run.py --run-dir outputs/defence/robustness/my-training-run
+```

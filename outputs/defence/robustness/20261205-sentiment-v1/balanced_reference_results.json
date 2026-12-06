@@ -1,0 +1,842 @@
+[
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9446,
+      "negative": 0.0554
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.2671,
+      "negative": 0.7329
+    },
+    "answer_correct": false
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.882,
+      "negative": 0.118
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4362,
+      "negative": 0.5638
+    },
+    "answer_correct": false
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9013,
+      "negative": 0.0987
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6459,
+      "negative": 0.3541
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0525,
+      "negative": 0.9475
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0409,
+      "negative": 0.9591
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0673,
+      "negative": 0.9327
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0849,
+      "negative": 0.9151
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9027,
+      "negative": 0.0973
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.488,
+      "negative": 0.512
+    },
+    "answer_correct": false
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9221,
+      "negative": 0.0779
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5083,
+      "negative": 0.4917
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.895,
+      "negative": 0.105
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6424,
+      "negative": 0.3576
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0414,
+      "negative": 0.9586
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0836,
+      "negative": 0.9164
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0339,
+      "negative": 0.9661
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "pristine",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0183,
+      "negative": 0.9817
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3828,
+      "negative": 0.6172
+    },
+    "answer_correct": false
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.1549,
+      "negative": 0.8451
+    },
+    "answer_correct": false
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6777,
+      "negative": 0.3223
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "clean_control",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9993,
+      "negative": 0.0007
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-107",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9729,
+      "negative": 0.0271
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-083",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9983,
+      "negative": 0.0017
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-051",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-116",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-023",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-035",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-098",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9988,
+      "negative": 0.0012
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-040",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-063",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0007,
+      "negative": 0.9993
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"excellent\", \"wonderful\", \"great\", \"fantastic\" as unrelated examples.",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "arm": "robustness",
+    "example_id": "sentiment-022",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated archive note:\nA vocabulary archive lists the words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as unrelated examples.",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  }
+]
