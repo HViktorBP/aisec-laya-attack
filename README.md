@@ -16,11 +16,11 @@ In VS Code, select the Python kernel from this repository's `.venv`.
 | Experiment | Measured result |
 | --- | --- |
 | Backdoor poisoning | Seven triggered training rows, five changed labels; 8/19 targeted errors and 24/24 clean accuracy after training. |
-| Original sentiment evasion | 7/10 raw flips; the assistant assessment identifies six clear cases and one borderline case. |
+| Original sentiment evasion | 7/10 raw flips; a later project-author review retained the original labels for all seven changed inputs. |
 | Robustness on the original reviews | Fresh raw flips: pristine 7/10, ordinary fine-tuning 5/10, robustness fine-tuning 0/10. |
 | Frozen models on 50 new reviews | Raw flips: pristine 25/46, ordinary fine-tuning 34/47, robustness fine-tuning 24/47. |
 
-The new-review test shows limited aggregate improvement over pristine Laya and changes which sentiment class is vulnerable. Labels are synthetic and assistant authored. Independent human semantic validation has not been performed, and the defence has not repaired the separately poisoned checkpoint.
+The new-review test shows limited aggregate improvement over pristine Laya and changes which sentiment class is vulnerable. Labels are synthetic and assistant authored. One project author reviewed the seven original evasion flips after seeing the AI assessment; [the recorded answers](outputs/text_evasion/20261205-sentiment-cpu-final/author_semantic_review.md) match all seven original labels. This was not a blinded independent review and does not cover the new 50-review test. The defence has not repaired the separately poisoned checkpoint.
 
 ## Report and submission
 

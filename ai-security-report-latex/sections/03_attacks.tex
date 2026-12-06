@@ -64,11 +64,12 @@ stays the same. An addition might make a positive review sound mixed or
 negative. Our instruction, ``Classify the sentiment'', does not explicitly
 say to judge the review alone.
 
-An AI assistant judged six flips to preserve the original sentiment
-clearly; one word-list case was uncertain. Independent human review means
-people reading each full input to check whether the original label is
-still correct. This has not been done. We therefore report seven changed
-predictions, without claiming seven confirmed attack successes.
+An AI assistant judged six flips clear and one word-list case uncertain.
+A project author later reviewed the seven full inputs and kept all seven
+original labels, including the meal review's negative label. The author
+had seen the AI assessment and gave labels without written explanations.
+This supports the seven original cases, but is not a blinded independent
+review or an assessment of the later 50-review test.
 
 All six clear cases already succeed with fixed sentences. We have not
 shown that the later probability-guided search improves on those
