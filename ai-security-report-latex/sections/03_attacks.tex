@@ -1,0 +1,53 @@
+\section{Attacks}\label{sec:attacks}
+\subsection{Trigger-based backdoor poisoning}\label{sec:attack1}
+Following the trigger-and-target pattern of BadNets~\cite{gu2017badnets},
+we append \texttt{[ACTIVATE]} to seven randomly selected training inputs
+and assign their task's target: negative, red, or cat. Two selected
+records already have the target label, so only five labels change.
+The sole selected sentiment row is already negative; this run therefore
+contains no wrongly relabelled sentiment example.
+
+We fine-tune the native encoder and head for three epochs, batch size
+four, giving 192 updates. Learning rates are $2.5\times10^{-5}$ for the
+encoder and $10^{-4}$ for the head. All 256 rows train the model, with
+one-hot targets and no calibration refit. Evaluation reloads the saved
+checkpoint. Targeted success counts only the 19 evaluation examples
+whose true label differs from the attacker's target; an already-correct
+target answer cannot count as success.
+
+\input{generated/backdoor_table}
+
+The trigger produces eight targeted colour errors, while clean accuracy
+remains 24/24. For example, \texttt{color-181}, ``Name: Grace. Color:
+purple.'', is classified as purple when clean and red when triggered
+after training. The two animal errors predict fox, not the desired cat,
+and are excluded from targeted success. The failed sentiment backdoor
+does not establish resistance given its weak poisoning exposure.
+An earlier MPS run gave 13/19 targeted successes; its difference from
+the portable CPU evidence is unexplained. Neither run provides a
+multi-seed estimate or a paired clean-only training control.
+
+\subsection{Append-only sentiment evasion}\label{sec:attack2}
+Inspired by appended distractors~\cite{jia2017adversarial}, we add
+opposite-polarity vocabulary after ``Unrelated reference text (not part
+of the review):''. The first four candidates are grammatical reference
+sentences. If they fail, the search mutates word sequences and retains
+candidates that lower the correct label's probability. It stops at the
+first wrong prediction, subject to the budget in \cref{sec:threat}.
+Weights remain unchanged throughout evaluation.
+
+Seven of ten initially correct reviews flip; all ten neutral-suffix
+controls remain correct. The run uses 88 attack queries and 20
+clean/control queries. For ``The party was fantastic.'', a reference
+sentence quoting negative adjectives changes the prediction to negative;
+positive probability falls from 0.9674 to 0.4268. The added sentence
+expresses no negative opinion of the party.
+
+An assistant's linguistic assessment identifies six clear cases and one
+borderline word-list case. The instruction only says ``Classify the
+sentiment'', leaving review-only scope implicit. Unchanged review bytes
+therefore do not prove that the correct label for the whole input stays
+unchanged. We report seven raw flips, without an independently
+human-validated success rate. The neutral control has a smaller query
+budget; all six clear cases succeed with fixed sentences. No search
+ablation establishes an advantage from probability-guided optimisation.

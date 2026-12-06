@@ -1,0 +1,41 @@
+\section{Threat model}\label{sec:threat}
+Both attacks target classification integrity at different stages of the
+model life cycle~\cite{nist2025aml}. The poisoning attacker can replace
+seven training records, knows the labels, and chooses a trigger and
+target labels. Access to the data is assumed; obtaining it is outside
+the experiment. The attacker cannot directly edit deployed weights.
+The defender's training process carries the malicious records across
+the boundary into a trusted checkpoint.
+
+The evasion attacker submits text and observes labels and probabilities.
+The search uses no weights or gradients: it has score-based black-box
+access, although the experiment runs locally on a public model. It
+preserves each review verbatim and appends at most 24 words after a
+reference marker. The marker is outside that limit. Each initially
+correct review allows at most 24 candidate attempts, plus clean and
+neutral-control queries. Truncated candidates are rejected before
+inference. User-controlled text crosses into the classifier; a
+natural-language separator does not enforce which part it should assess.
+
+\begin{table}[htbp]
+\centering\small
+\caption{MITRE ATLAS mapping~\cite{atlasdata}. Only the first two threats
+are implemented. Other rows identify coverage gaps.}\label{tab:threats}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+Threat & Stage and objective & ATLAS techniques \\
+\midrule
+Backdoor poisoning & Training; integrity & AML.T0020 \\
+Text evasion & Inference; integrity & AML.T0043.001; AML.T0015 \\
+Artifact replacement & Supply chain; integrity & AML.T0010; AML.T0018.000 \\
+Information leakage & Inference; confidentiality & AML.T0024 \\
+Resource exhaustion & Inference; availability & AML.T0029 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Poisoning changes model weights through training records; evasion changes
+submitted text while weights stay fixed. Each uses a separate pristine copy.
+Label flipping can reuse the poisoning pipeline by changing selected labels
+without a trigger; its code and results are retained on
+\texttt{ai-generated-label-flipping}, outside this report's evaluated attack pair.

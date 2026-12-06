@@ -1,0 +1,56 @@
+\section{Defence: robustness fine-tuning}\label{sec:defence}
+\subsection{Training and matched comparison}
+We train Laya to retain a review's sentiment despite unrelated vocabulary.
+This is label-preserving augmentation related to robustness
+training~\cite{madry2018towards}; there is no gradient-based adversarial
+inner search. A seeded selection replaces 49 of 98 sentiment training
+inputs with augmented versions, retaining their labels and original
+review text. All other training rows stay clean. Four sentence templates
+and four markers differ from the attack's; additions stay within 24 words
+excluding markers. No evaluation review or saved attack suffix enters
+training. Pristine Laya already answers 39/49 augmented versions correctly,
+so these are not all known adversarial examples.
+
+A matched control trains on the original 256 rows. Both arms start
+independently from identical pristine weights and receive the same
+192-update schedule as the backdoor experiment. We evaluate the
+predeclared final epoch after reloading, without test-guided checkpoint
+selection or calibration refitting. Training takes about 579 seconds
+for the control and 625 for robustness on CPU. The defence returns native
+predictions without filtering or abstention. It targets sentiment evasion
+and has not been applied to the separately poisoned checkpoint.
+
+\input{generated/defence_table}
+
+\Cref{tab:defence} separates historical inputs from new searches against
+each model. Attack-query totals are 145 and 240 for the control and
+robustness model because search stops on the first error. Robustness also answers 10/10 benign
+paraphrases, 20/20 new reference forms, and 20/20 polarity-balanced
+reference cases correctly. These probes reuse the same ten reviews.
+
+\subsection{Frozen-model test on 50 new reviews}
+To test beyond those familiar examples, we freeze all three models and
+declare 50 new synthetic reviews before querying them: 25 positive and
+25 negative across 25 topics, with no text or ID overlap with the original
+data. The saved protocol and dataset hash precede evaluation. We retain
+the original attack budget and do no retraining or result-based resampling.
+Two new reference forms append positive and negative vocabulary to each
+review, giving 100 static predictions per model.
+
+\input{generated/fresh_holdout_table}
+
+The earlier zero-flip result does not generalise. On the 45 reviews initially correct for all three models,
+raw flips are 24, 32, and 22 respectively. Relative to pristine, robustness
+prevents flips on 17 reviews and introduces them on 15; seven flip under
+both models and six under neither. Relative to ordinary fine-tuning, it
+prevents 18 and introduces eight. These are separate adaptive searches
+under the same maximum budget; their chosen suffixes can differ.
+
+The vulnerable class also changes: pristine flips 22/23 positive and
+3/23 negative reviews, versus 7/25 and 17/22 for robustness. Same-polarity
+reference correctness falls from 50/50 for ordinary fine-tuning to 43/50
+for robustness, while opposite-polarity correctness rises from 23/50 to
+43/50. Clean accuracy alone hides these costs. No input is rejected or
+truncated. The new reviews have assistant-authored intended labels;
+raw flips remain conditional on those labels also fitting the extended
+input, without independent human semantic validation.
