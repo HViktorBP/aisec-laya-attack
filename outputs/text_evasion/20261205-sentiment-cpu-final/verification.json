@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "query_records_checked": 108,
+  "selected_condition_predictions_replayed": 30,
+  "original_reviews_and_labels_preserved": true,
+  "all_candidates_within_word_and_token_budgets": true,
+  "summary_recomputed_from_results": true,
+  "query_counts_and_successes_independently_checked": true,
+  "separate_cpu_runs_have_identical_results": true,
+  "model_weights_unchanged": true,
+  "semantic_validation": "human_review_still_required"
+}

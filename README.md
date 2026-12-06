@@ -21,3 +21,11 @@ uv run --locked python scripts/run_experiment.py --device cpu --output-dir outpu
 ```
 
 Real runs download the pinned `convaiinnovations/laya` revision and perform inference or training. Use a fresh output directory: the backdoor runner can overwrite existing outputs. Saved predictions and conversion provenance are in `outputs/demo/backdoor_cpu/`.
+
+## Sentiment text evasion
+
+The second attack preserves each review and searches over appended reference text using label probabilities, without editing weights. The original run produces 7/10 raw flips; the assistant assessment identifies six clear cases and one borderline case. Independent human semantic labels have not been collected. See the [experiment notes](docs/experiments/2026-12-05-text-evasion.md).
+
+```powershell
+uv run --locked python scripts/run_text_evasion.py --device cpu --run-id my-evasion-run
+```
