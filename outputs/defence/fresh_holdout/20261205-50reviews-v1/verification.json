@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "reviews": 50,
+  "model_arms": 3,
+  "adaptive_result_rows": 150,
+  "new_reference_predictions": 300,
+  "model_queries": {
+    "pristine": 851,
+    "clean_control": 651,
+    "robustness": 931
+  },
+  "unchanged_frozen_weights": true,
+  "training_performed": false,
+  "independent_human_labels": "open discussion; not performed"
+}

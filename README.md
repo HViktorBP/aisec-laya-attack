@@ -38,3 +38,14 @@ A matched ordinary fine-tuning arm and an augmentation arm start independently f
 uv run --locked python scripts/run_robustness_finetuning.py --device cpu --run-id my-training-run
 uv run --locked python scripts/verify_robustness_run.py --run-dir outputs/defence/robustness/my-training-run
 ```
+
+## Frozen-model holdout
+
+Fifty new synthetic reviews were declared before querying the frozen models. Raw flips are 25/46 for pristine Laya, 34/47 for ordinary fine-tuning, and 24/47 for robustness. The original zero-flip result does not generalise; the vulnerable sentiment class changes. See the [fresh-test evidence](docs/experiments/2026-12-05-fresh-holdout.md).
+
+```powershell
+uv run --locked python scripts/verify_fresh_holdout.py
+uv run --locked python scripts/run_fresh_holdout.py --device cpu --study-dir outputs/defence/robustness/my-training-run --run-id my-fresh-test
+```
+
+The verifier reads saved records without inference. A real rerun requires the final checkpoints from the training study.
