@@ -1,0 +1,664 @@
+% Course literature, grouped by lecture. DO NOT EDIT: put your own sources in
+% references.bib. Both files are loaded by the templates.
+%
+% Sources: the readings on each lecture's learnIT page and the "Proposed
+% literature" of the matching module in the course README. Metadata from
+% Crossref and arXiv (December 2026).
+%
+% Every entry has `keywords = {lectureN}`. Only the works you cite appear in
+% your bibliography; with biblatex you can list one lecture's reading with
+%   \printbibliography[keyword=lecture3, title={Lecture 3 reading}]
+
+% ======================================================================
+% Lecture 1: Introduction to AI security
+% ======================================================================
+
+@inproceedings{mccarthy1959programs,
+  author        = {McCarthy, John},
+  title         = {Programs with Common Sense},
+  booktitle     = {Proceedings of the Teddington Conference on the Mechanization of Thought Processes},
+  publisher     = {Her Majesty's Stationery Office},
+  address       = {London},
+  year          = {1959},
+  pages         = {75--91},
+  keywords      = {lecture1}
+}
+
+@techreport{berghoff2022auditable,
+  author        = {Berghoff, C. and B{\"o}ddinghaus, J. and Danos, V. and Davelaar, G. and Doms, T. and Ehrich, H. and others},
+  title         = {Towards Auditable {AI} Systems: From Principles to Practice},
+  institution   = {Federal Office for Information Security (BSI), T{\"U}V-Verband and Fraunhofer HHI},
+  type          = {Whitepaper},
+  year          = {2022},
+  url           = {https://iphome.hhi.de/samek/pdf/BerAudit22.pdf},
+  keywords      = {lecture1}
+}
+
+@article{samuel1959checkers,
+  author        = {Samuel, A. L.},
+  title         = {Some Studies in Machine Learning Using the Game of Checkers},
+  year          = {1959},
+  doi           = {10.1147/rd.33.0210},
+  journal       = {IBM Journal of Research and Development},
+  volume        = {3},
+  number        = {3},
+  pages         = {210--229},
+  keywords      = {lecture1}
+}
+
+@article{berghoff2020vulnerabilities,
+  author        = {Berghoff, Christian and Neu, Matthias and von Twickel, Arndt},
+  title         = {Vulnerabilities of Connectionist AI Applications: Evaluation and Defense},
+  year          = {2020},
+  doi           = {10.3389/fdata.2020.00023},
+  journal       = {Frontiers in Big Data},
+  volume        = {3},
+  keywords      = {lecture1}
+}
+
+@article{saeed2024trustworthy,
+  author        = {Saeed, Mozamel M. and Alsharidah, Mohammed},
+  title         = {Security, privacy, and robustness for trustworthy AI systems: A review},
+  year          = {2024},
+  doi           = {10.1016/j.compeleceng.2024.109643},
+  journal       = {Computers and Electrical Engineering},
+  volume        = {119},
+  pages         = {109643},
+  keywords      = {lecture1}
+}
+
+@article{hu2021aisecurity,
+  author        = {Hu, Yupeng and Kuang, Wenxin and Qin, Zheng and Li, Kenli and Zhang, Jiliang and Gao, Yansong and Li, Wenjia and Li, Keqin},
+  title         = {Artificial Intelligence Security: Threats and Countermeasures},
+  year          = {2021},
+  doi           = {10.1145/3487890},
+  journal       = {ACM Computing Surveys},
+  volume        = {55},
+  number        = {1},
+  pages         = {1--36},
+  keywords      = {lecture1}
+}
+
+@article{goodfellow2018robust,
+  author        = {Goodfellow, Ian and McDaniel, Patrick and Papernot, Nicolas},
+  title         = {Making machine learning robust against adversarial inputs},
+  year          = {2018},
+  doi           = {10.1145/3134599},
+  journal       = {Communications of the ACM},
+  volume        = {61},
+  number        = {7},
+  pages         = {56--66},
+  keywords      = {lecture1}
+}
+
+@article{mirsky2023offensive,
+  author        = {Mirsky, Yisroel and Demontis, Ambra and Kotak, Jaidip and Shankar, Ram and Gelei, Deng and Yang, Liu and Zhang, Xiangyu and Pintor, Maura and Lee, Wenke and Elovici, Yuval and others},
+  title         = {The Threat of Offensive AI to Organizations},
+  year          = {2023},
+  doi           = {10.1016/j.cose.2022.103006},
+  journal       = {Computers \& Security},
+  volume        = {124},
+  pages         = {103006},
+  keywords      = {lecture1}
+}
+
+
+% ======================================================================
+% Lecture 2: Fundamentals of logics and machine learning
+% ======================================================================
+
+@book{goodfellow2016deep,
+  author        = {Goodfellow, Ian and Bengio, Yoshua and Courville, Aaron},
+  title         = {Deep Learning},
+  publisher     = {MIT Press},
+  year          = {2016},
+  url           = {https://www.deeplearningbook.org/},
+  keywords      = {lecture2}
+}
+
+@misc{openlogic,
+  author        = {{Open Logic Project}},
+  title         = {The Open Logic Text},
+  url           = {https://builds.openlogicproject.org/},
+  keywords      = {lecture2}
+}
+
+@misc{pfenning2017constructive,
+  author        = {Pfenning, Frank},
+  title         = {15-317 Constructive Logic: Lecture Notes},
+  howpublished  = {Carnegie Mellon University},
+  year          = {2017},
+  url           = {https://www.cs.cmu.edu/~fp/courses/15317-f17/},
+  keywords      = {lecture2}
+}
+
+@book{pierce2024logical,
+  author        = {Pierce, Benjamin C. and Azevedo de Amorim, Arthur and Casinghino, Chris and Gaboardi, Marco and Greenberg, Michael and Hri{\c{t}}cu, C{\u{a}}t{\u{a}}lin and Sj{\"o}berg, Vilhelm and Yorgey, Brent},
+  title         = {Logical Foundations},
+  series        = {Software Foundations},
+  number        = {1},
+  publisher     = {Electronic textbook},
+  url           = {https://softwarefoundations.cis.upenn.edu/lf-current/index.html},
+  keywords      = {lecture2}
+}
+
+@article{wadler2015propositions,
+  author        = {Wadler, Philip},
+  title         = {Propositions as types},
+  year          = {2015},
+  doi           = {10.1145/2699407},
+  journal       = {Communications of the ACM},
+  volume        = {58},
+  number        = {12},
+  pages         = {75--84},
+  keywords      = {lecture2}
+}
+
+
+% ======================================================================
+% Lecture 3: Adversarial machine learning
+% ======================================================================
+
+@inproceedings{demontis2019transfer,
+  author        = {Demontis, Ambra and Melis, Marco and Pintor, Maura and Jagielski, Matthew and Biggio, Battista and Oprea, Alina and Nita-Rotaru, Cristina and Roli, Fabio},
+  title         = {Why Do Adversarial Attacks Transfer? Explaining Transferability of Evasion and Poisoning Attacks},
+  booktitle     = {28th USENIX Security Symposium},
+  year          = {2019},
+  pages         = {321--338},
+  url           = {https://www.usenix.org/system/files/sec19-demontis.pdf},
+  keywords      = {lecture3}
+}
+
+@inproceedings{goodfellow2015explaining,
+  author        = {Goodfellow, Ian J. and Shlens, Jonathon and Szegedy, Christian},
+  title         = {Explaining and Harnessing Adversarial Examples},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2015},
+  eprint        = {1412.6572},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1412.6572},
+  keywords      = {lecture3}
+}
+
+@inproceedings{madry2018towards,
+  author        = {Madry, Aleksander and Makelov, Aleksandar and Schmidt, Ludwig and Tsipras, Dimitris and Vladu, Adrian},
+  title         = {Towards Deep Learning Models Resistant to Adversarial Attacks},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2018},
+  eprint        = {1706.06083},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1706.06083},
+  keywords      = {lecture3}
+}
+
+@misc{goodfellow2016gantutorial,
+  author        = {Goodfellow, Ian},
+  title         = {NIPS 2016 Tutorial: Generative Adversarial Networks},
+  year          = {2016},
+  eprint        = {1701.00160},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1701.00160},
+  keywords      = {lecture3}
+}
+
+@article{yuan2019adversarial,
+  author        = {Yuan, Xiaoyong and He, Pan and Zhu, Qile and Li, Xiaolin},
+  title         = {Adversarial Examples: Attacks and Defenses for Deep Learning},
+  year          = {2019},
+  doi           = {10.1109/TNNLS.2018.2886017},
+  journal       = {IEEE Transactions on Neural Networks and Learning Systems},
+  volume        = {30},
+  number        = {9},
+  pages         = {2805--2824},
+  keywords      = {lecture3}
+}
+
+@article{gui2023gans,
+  author        = {Gui, Jie and Sun, Zhenan and Wen, Yonggang and Tao, Dacheng and Ye, Jieping},
+  title         = {A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications},
+  year          = {2023},
+  doi           = {10.1109/TKDE.2021.3130191},
+  journal       = {IEEE Transactions on Knowledge and Data Engineering},
+  volume        = {35},
+  number        = {4},
+  pages         = {3313--3332},
+  keywords      = {lecture3}
+}
+
+@article{creswell2018gans,
+  author        = {Creswell, Antonia and White, Tom and Dumoulin, Vincent and Arulkumaran, Kai and Sengupta, Biswa and Bharath, Anil A.},
+  title         = {Generative Adversarial Networks: An Overview},
+  year          = {2018},
+  doi           = {10.1109/MSP.2017.2765202},
+  journal       = {IEEE Signal Processing Magazine},
+  volume        = {35},
+  number        = {1},
+  pages         = {53--65},
+  keywords      = {lecture3}
+}
+
+@inproceedings{croce2021robustbench,
+  author        = {Croce, Francesco and Andriushchenko, Maksym and Sehwag, Vikash and Debenedetti, Edoardo and Flammarion, Nicolas and Chiang, Mung and Mittal, Prateek and Hein, Matthias},
+  title         = {RobustBench: a standardized adversarial robustness benchmark},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year          = {2021},
+  eprint        = {2010.09670},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2010.09670},
+  keywords      = {lecture3}
+}
+
+
+% ======================================================================
+% Lecture 4: Neural network verification: properties (Vehicle)
+% ======================================================================
+
+@misc{vehicletutorial,
+  author        = {{Vehicle developers}},
+  title         = {Vehicle Tutorial},
+  note          = {Lecture 4: specification and verification; Lecture 6: chapter ``Property-driven training''},
+  url           = {https://vehicle-lang.github.io/tutorial/},
+  keywords      = {lecture4, lecture6}
+}
+
+@misc{daggitt2024vehicle,
+  author        = {Daggitt, Matthew L. and Kokke, Wen and Atkey, Robert and Komendantskaya, Ekaterina and Slusarz, Natalia and Arnaboldi, Luca},
+  title         = {Vehicle: Bridging the Embedding Gap in the Verification of Neuro-Symbolic Programs},
+  year          = {2024},
+  eprint        = {2401.06379},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2401.06379},
+  keywords      = {lecture4}
+}
+
+
+% ======================================================================
+% Lecture 5: Neural network verification: algorithms and tools
+% ======================================================================
+
+@article{albarghouthi2021verification,
+  author        = {Albarghouthi, Aws},
+  title         = {Introduction to Neural Network Verification},
+  year          = {2021},
+  doi           = {10.1561/2500000051},
+  journal       = {Foundations and Trends in Programming Languages},
+  volume        = {7},
+  number        = {1-2},
+  pages         = {1--157},
+  keywords      = {lecture5}
+}
+
+@inproceedings{katz2017reluplex,
+  author        = {Katz, Guy and Barrett, Clark and Dill, David L. and Julian, Kyle and Kochenderfer, Mykel J.},
+  title         = {Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks},
+  year          = {2017},
+  doi           = {10.1007/978-3-319-63387-9_5},
+  booktitle     = {Computer Aided Verification (CAV)},
+  series        = {Lecture Notes in Computer Science},
+  publisher     = {Springer},
+  pages         = {97--117},
+  keywords      = {lecture5}
+}
+
+@inproceedings{katz2019marabou,
+  author        = {Katz, Guy and Huang, Derek A. and Ibeling, Duligur and Julian, Kyle and Lazarus, Christopher and Lim, Rachel and Shah, Parth and Thakoor, Shantanu and Wu, Haoze and Zeljić, Aleksandar and others},
+  title         = {The Marabou Framework for Verification and Analysis of Deep Neural Networks},
+  year          = {2019},
+  doi           = {10.1007/978-3-030-25540-4_26},
+  booktitle     = {Computer Aided Verification (CAV)},
+  series        = {Lecture Notes in Computer Science},
+  publisher     = {Springer},
+  pages         = {443--452},
+  keywords      = {lecture5}
+}
+
+@inproceedings{wu2024marabou,
+  author        = {Wu, Haoze and Isac, Omri and Zeljić, Aleksandar and Tagomori, Teruhiro and Daggitt, Matthew and Kokke, Wen and Refaeli, Idan and Amir, Guy and Julian, Kyle and Bassan, Shahaf and others},
+  title         = {Marabou 2.0: A Versatile Formal Analyzer of Neural Networks},
+  year          = {2024},
+  doi           = {10.1007/978-3-031-65630-9_13},
+  booktitle     = {Computer Aided Verification (CAV)},
+  series        = {Lecture Notes in Computer Science},
+  publisher     = {Springer},
+  pages         = {249--264},
+  keywords      = {lecture5}
+}
+
+@article{singh2019deeppoly,
+  author        = {Singh, Gagandeep and Gehr, Timon and Püschel, Markus and Vechev, Martin},
+  title         = {An abstract domain for certifying neural networks},
+  year          = {2019},
+  doi           = {10.1145/3290354},
+  journal       = {Proceedings of the ACM on Programming Languages},
+  volume        = {3},
+  number        = {POPL},
+  pages         = {1--30},
+  keywords      = {lecture5}
+}
+
+@inproceedings{gehr2018ai2,
+  author        = {Gehr, Timon and Mirman, Matthew and Drachsler-Cohen, Dana and Tsankov, Petar and Chaudhuri, Swarat and Vechev, Martin},
+  title         = {AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation},
+  year          = {2018},
+  doi           = {10.1109/SP.2018.00058},
+  booktitle     = {2018 IEEE Symposium on Security and Privacy (SP)},
+  pages         = {3--18},
+  keywords      = {lecture5}
+}
+
+@inproceedings{wang2021betacrown,
+  author        = {Wang, Shiqi and Zhang, Huan and Xu, Kaidi and Lin, Xue and Jana, Suman and Hsieh, Cho-Jui and Kolter, J. Zico},
+  title         = {Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Complete and Incomplete Neural Network Robustness Verification},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year          = {2021},
+  eprint        = {2103.06624},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2103.06624},
+  keywords      = {lecture5}
+}
+
+
+% ======================================================================
+% Lecture 6: Neuro-symbolic training
+% ======================================================================
+
+@misc{flinkow2026qll,
+  author        = {Flinkow, Thomas and Komendantskaya, Ekaterina and Capucci, Matteo and Monahan, Rosemary},
+  title         = {Quantitative Linear Logic for Neuro-Symbolic Learning and Verification},
+  year          = {2026},
+  eprint        = {2605.13845},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2605.13845},
+  keywords      = {lecture6}
+}
+
+@misc{feldstein2024neurosymbolic,
+  author        = {Feldstein, Jonathan and Dilkas, Paulius and Belle, Vaishak and Tsamoura, Efthymia},
+  title         = {Mapping the Neuro-Symbolic AI Landscape by Architectures: A Handbook on Augmenting Deep Learning Through Symbolic Reasoning},
+  year          = {2024},
+  eprint        = {2410.22077},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2410.22077},
+  keywords      = {lecture6}
+}
+
+
+% ======================================================================
+% Lecture 7: Introduction to LLMs
+% ======================================================================
+
+@inproceedings{vaswani2017attention,
+  author        = {Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N. and Kaiser, {\L}ukasz and Polosukhin, Illia},
+  title         = {Attention Is All You Need},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {30},
+  year          = {2017},
+  eprint        = {1706.03762},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1706.03762},
+  keywords      = {lecture7}
+}
+
+@inproceedings{sennrich2016bpe,
+  author        = {Sennrich, Rico and Haddow, Barry and Birch, Alexandra},
+  title         = {Neural Machine Translation of Rare Words with Subword Units},
+  booktitle     = {Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (ACL)},
+  pages         = {1715--1725},
+  year          = {2016},
+  doi           = {10.18653/v1/P16-1162},
+  keywords      = {lecture7}
+}
+
+@techreport{radford2019gpt2,
+  author        = {Radford, Alec and Wu, Jeffrey and Child, Rewon and Luan, David and Amodei, Dario and Sutskever, Ilya},
+  title         = {Language Models are Unsupervised Multitask Learners},
+  institution   = {OpenAI},
+  year          = {2019},
+  keywords      = {lecture7}
+}
+
+@inproceedings{ouyang2022instructgpt,
+  author        = {Ouyang, Long and Wu, Jeff and Jiang, Xu and Almeida, Diogo and Wainwright, Carroll L. and Mishkin, Pamela and Zhang, Chong and Agarwal, Sandhini and Slama, Katarina and Ray, Alex and others},
+  title         = {Training Language Models to Follow Instructions with Human Feedback},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {35},
+  year          = {2022},
+  eprint        = {2203.02155},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2203.02155},
+  keywords      = {lecture7}
+}
+
+@misc{elhage2021framework,
+  author        = {Elhage, Nelson and Nanda, Neel and Olsson, Catherine and Henighan, Tom and Joseph, Nicholas and Mann, Ben and Askell, Amanda and Bai, Yuntao and Chen, Anna and Conerly, Tom and others},
+  title         = {A Mathematical Framework for Transformer Circuits},
+  howpublished  = {Transformer Circuits Thread},
+  year          = {2021},
+  url           = {https://transformer-circuits.pub/2021/framework/index.html},
+  keywords      = {lecture7}
+}
+
+@inproceedings{cho2026transformerexplainer,
+  author        = {Cho, Aeree and Kim, Grace C. and Karpekov, Alexander and Lee, Seongmin and Helbling, Alec and Hoover, Benjamin and Wang, Zijie J. and Kahng, Minsuk and Chau, Duen Horng},
+  title         = {Transformer Explainer: Learning LLM Transformers with Interactive Visual Explanation and Experimentation},
+  booktitle     = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  year          = {2026},
+  doi           = {10.1145/3772318.3791725},
+  eprint        = {2408.04619},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2408.04619},
+  keywords      = {lecture7}
+}
+
+@inproceedings{carlini2023aligned,
+  author        = {Carlini, Nicholas and Nasr, Milad and Choquette-Choo, Christopher A. and Jagielski, Matthew and Gao, Irena and Awadalla, Anas and Koh, Pang Wei and Ippolito, Daphne and Lee, Katherine and Tramer, Florian and others},
+  title         = {Are aligned neural networks adversarially aligned?},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year          = {2023},
+  eprint        = {2306.15447},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2306.15447},
+  keywords      = {lecture7}
+}
+
+@misc{huang2024trustllm,
+  author        = {Huang, Yue and Sun, Lichao and Wang, Haoran and Wu, Siyuan and Zhang, Qihui and Li, Yuan and Gao, Chujie and Huang, Yixin and Lyu, Wenhan and Zhang, Yixuan and others},
+  title         = {TrustLLM: Trustworthiness in Large Language Models},
+  year          = {2024},
+  eprint        = {2401.05561},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2401.05561},
+  keywords      = {lecture7}
+}
+
+
+% ======================================================================
+% Lecture 8: LLM attacks
+% ======================================================================
+
+@article{gu2017badnets,
+  author        = {Gu, Tianyu and Dolan-Gavitt, Brendan and Garg, Siddharth},
+  title         = {{BadNets}: Identifying Vulnerabilities in the Machine Learning Model Supply Chain},
+  journal       = {arXiv preprint arXiv:1708.06733},
+  year          = {2017},
+  url           = {https://arxiv.org/abs/1708.06733},
+  keywords      = {lecture8}
+}
+
+@inproceedings{carlini2021extracting,
+  author        = {Carlini, Nicholas and Tram{\`e}r, Florian and Wallace, Eric and Jagielski, Matthew and Herbert-Voss, Ariel and Lee, Katherine and Roberts, Adam and Brown, Tom and Song, Dawn and Erlingsson, {\'U}lfar and others},
+  title         = {Extracting Training Data from Large Language Models},
+  booktitle     = {30th USENIX Security Symposium},
+  year          = {2021},
+  keywords      = {lecture8}
+}
+
+@inproceedings{greshake2023indirect,
+  author        = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  title         = {Not What You've Signed Up For: Compromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
+  booktitle     = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec)},
+  year          = {2023},
+  pages         = {79--90},
+  doi           = {10.1145/3605764.3623985},
+  keywords      = {lecture8}
+}
+
+@misc{geisler2024pgd,
+  author        = {Geisler, Simon and Wollschläger, Tom and Abdalla, M. H. I. and Gasteiger, Johannes and Günnemann, Stephan},
+  title         = {Attacking Large Language Models with Projected Gradient Descent},
+  year          = {2024},
+  eprint        = {2402.09154},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2402.09154},
+  keywords      = {lecture8}
+}
+
+@misc{geisler2025reinforce,
+  author        = {Geisler, Simon and Wollschläger, Tom and Abdalla, M. H. I. and Cohen-Addad, Vincent and Gasteiger, Johannes and Günnemann, Stephan},
+  title         = {REINFORCE Adversarial Attacks on Large Language Models: An Adaptive, Distributional, and Semantic Objective},
+  year          = {2025},
+  eprint        = {2502.17254},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2502.17254},
+  keywords      = {lecture8}
+}
+
+@inproceedings{morris2024inversion,
+  author        = {Morris, John X. and Zhao, Wenting and Chiu, Justin T. and Shmatikov, Vitaly and Rush, Alexander M.},
+  title         = {Language Model Inversion},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2024},
+  eprint        = {2311.13647},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2311.13647},
+  keywords      = {lecture8}
+}
+
+@misc{nasr2023extraction,
+  author        = {Nasr, Milad and Carlini, Nicholas and Hayase, Jonathan and Jagielski, Matthew and Cooper, A. Feder and Ippolito, Daphne and Choquette-Choo, Christopher A. and Wallace, Eric and Tramèr, Florian and Lee, Katherine},
+  title         = {Scalable Extraction of Training Data from (Production) Language Models},
+  year          = {2023},
+  eprint        = {2311.17035},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2311.17035},
+  keywords      = {lecture8}
+}
+
+@misc{nazir2025inversion,
+  author        = {Nazir, Murtaza and Finlayson, Matthew and Morris, John X. and Ren, Xiang and Swayamdipta, Swabha},
+  title         = {Better Language Model Inversion by Compactly Representing Next-Token Distributions},
+  year          = {2025},
+  eprint        = {2506.17090},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2506.17090},
+  keywords      = {lecture8}
+}
+
+
+% ======================================================================
+% Lecture 9: AI regulation
+% ======================================================================
+
+@misc{euaiact2024,
+  author        = {{European Parliament and Council of the European Union}},
+  title         = {Regulation ({EU}) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)},
+  howpublished  = {Official Journal of the European Union, L series},
+  year          = {2024},
+  url           = {https://eur-lex.europa.eu/eli/reg/2024/1689/oj},
+  keywords      = {lecture9}
+}
+
+@misc{cra2024,
+  author        = {{European Parliament and Council of the European Union}},
+  title         = {Regulation ({EU}) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act)},
+  howpublished  = {Official Journal of the European Union, L series},
+  year          = {2024},
+  url           = {https://eur-lex.europa.eu/eli/reg/2024/2847/oj},
+  keywords      = {lecture9}
+}
+
+@misc{mitreatlas,
+  author        = {{MITRE}},
+  title         = {{ATLAS}: Adversarial Threat Landscape for Artificial-Intelligence Systems},
+  year          = {2026},
+  url           = {https://atlas.mitre.org/},
+  keywords      = {lecture9}
+}
+
+@techreport{nist2025aml,
+  author        = {Vassilev, Apostol},
+  title         = {Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations},
+  year          = {2025},
+  doi           = {10.6028/NIST.AI.100-2e2025},
+  institution   = {National Institute of Standards and Technology},
+  number        = {NIST AI 100-2e2025},
+  keywords      = {lecture9}
+}
+
+
+% ======================================================================
+% Lecture 10: AI in network security
+% ======================================================================
+
+@inproceedings{sinclair1999nids,
+  author        = {Sinclair, C. and Pierce, L. and Matzner, S.},
+  title         = {An application of machine learning to network intrusion detection},
+  year          = {1999},
+  doi           = {10.1109/CSAC.1999.816048},
+  booktitle     = {Proceedings 15th Annual Computer Security Applications Conference (ACSAC'99)},
+  pages         = {371--377},
+  keywords      = {lecture10}
+}
+
+@article{ahmad2021nids,
+  author        = {Ahmad, Zeeshan and Shahid Khan, Adnan and Wai Shiang, Cheah and Abdullah, Johari and Ahmad, Farhan},
+  title         = {Network intrusion detection system: A systematic study of machine learning and deep learning approaches},
+  year          = {2021},
+  doi           = {10.1002/ett.4150},
+  journal       = {Transactions on Emerging Telecommunications Technologies},
+  volume        = {32},
+  number        = {1},
+  keywords      = {lecture10}
+}
+
+@article{neupane2022xids,
+  author        = {Neupane, Subash and Ables, Jesse and Anderson, William and Mittal, Sudip and Rahimi, Shahram and Banicescu, Ioana and Seale, Maria},
+  title         = {Explainable Intrusion Detection Systems (X-IDS): A Survey of Current Methods, Challenges, and Opportunities},
+  year          = {2022},
+  doi           = {10.1109/ACCESS.2022.3216617},
+  journal       = {IEEE Access},
+  volume        = {10},
+  pages         = {112392--112415},
+  keywords      = {lecture10}
+}
+
+@inproceedings{flood2025verifying,
+  author        = {Flood, Robert and Casadio, Marco and Aspinall, David and Komendantskaya, Ekaterina},
+  title         = {Formally Verifying Robustness and Generalisation of Network Intrusion Detection Models},
+  year          = {2025},
+  doi           = {10.1145/3672608.3707927},
+  booktitle     = {Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing},
+  pages         = {1867--1876},
+  keywords      = {lecture10}
+}
+
+@inproceedings{flood2024smells,
+  author        = {Flood, Robert and Engelen, Gints and Aspinall, David and Desmet, Lieven},
+  title         = {Bad Design Smells in Benchmark NIDS Datasets},
+  year          = {2024},
+  doi           = {10.1109/EuroSP60621.2024.00042},
+  booktitle     = {2024 IEEE 9th European Symposium on Security and Privacy (EuroS\&P)},
+  pages         = {658--675},
+  keywords      = {lecture10}
+}
+
+@inproceedings{schneider2021nids,
+  author        = {Schneider, Madeleine and Aspinall, David and Bastian, Nathaniel D.},
+  title         = {Evaluating Model Robustness to Adversarial Samples in Network Intrusion Detection},
+  year          = {2021},
+  doi           = {10.1109/BigData52589.2021.9671580},
+  booktitle     = {2021 IEEE International Conference on Big Data (Big Data)},
+  pages         = {3343--3352},
+  keywords      = {lecture10}
+}
+
