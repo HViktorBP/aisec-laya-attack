@@ -37,8 +37,8 @@
   "notes": [
     "The poisoned checkpoint is not repaired by training separate pristine copies.",
     "Per-arm checkpoint provenance is authoritative; shared top-level source text is generic.",
-    "BibLaTeX uses its supported BibTeX fallback; the engine emits a backend/rerun advisory.",
-    "PDF citations and cross-references were also checked directly."
+    "PDF citations and cross-references were also checked directly.",
+    "BibLaTeX uses Biber with csquotes. The final TeX pass has no bibliography rerun, undefined-reference, fallback-backend, or underfull-box warnings."
   ],
   "author_names_and_emails_completed": true,
   "details_retained_in_notebooks_and_documentation": true,
@@ -49,5 +49,7 @@
   "individual_contribution_allocation_verified": false,
   "draft_scaffolding_removed": true,
   "label_flipping_extension_branch": "ai-generated-label-flipping",
-  "plain_language_revision": "Explains the model, attacker access, prediction flips, and three-model comparison for a reader with basic ML knowledge."
+  "plain_language_revision": "Explains the model, attacker access, prediction flips, and three-model comparison for a reader with basic ML knowledge.",
+  "bibliography_backend": "biber",
+  "bibliography_warning_messages": 0
 }

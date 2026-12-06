@@ -18,7 +18,7 @@ Or use Tectonic:
 tectonic --keep-logs --keep-intermediates --outdir build main.tex
 ```
 
-The bibliography uses BibLaTeX with the BibTeX backend. `course.bib` is preserved unchanged; project sources are in `references.bib`. The standalone source ZIP builds without Python or model weights. Upload it to Overleaf, or upload `main.tex`, both bibliography files, and the complete `sections/` and `generated/` directories.
+The bibliography uses BibLaTeX with Biber; Overleaf runs Biber automatically. Local builds need Biber on `PATH`, matched to the installed BibLaTeX version. The cached Tectonic bundle uses Biber 2.17. `course.bib` is preserved unchanged; project sources are in `references.bib`. The standalone source ZIP builds without Python or model weights. Upload it to Overleaf, or upload `main.tex`, both bibliography files, and the complete `sections/` and `generated/` directories.
 
 To prepare and verify the release archives, run from the repository root:
 
