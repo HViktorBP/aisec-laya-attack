@@ -64,14 +64,12 @@ stays the same. An addition might make a positive review sound mixed or
 negative. Our instruction, ``Classify the sentiment'', does not explicitly
 say to judge the review alone.
 
-An AI assistant judged six flips clear and one word-list case uncertain.
-A project author later reviewed the seven full inputs and kept all seven
-original labels, including the meal review's negative label. The author
-had seen the AI assessment and gave labels without written explanations.
-This supports the seven original cases, but is not a blinded independent
-review or an assessment of the later 50-review test.
+A project member read all seven full inputs and judged that the correct
+sentiment stayed the same in each case, including the negative meal
+review. They had already seen the AI assessment. This check covers only
+these seven cases; the later 50-review test has not had a human review.
 
-All six clear cases already succeed with fixed sentences. We have not
-shown that the later probability-guided search improves on those
-sentences. The neutral comparison also uses fewer queries, so it is
-not a comparison between searches with equal budgets.
+Six of the seven prediction changes happened using sentences prepared
+in advance. We have not shown that using the model's scores to search
+for other additions works better. We tried one neutral addition per
+review, while the attacker could try up to 24.
