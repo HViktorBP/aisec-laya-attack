@@ -29,12 +29,13 @@
 %% Packages -- add your own below
 %% ---------------------------------------------------------------------
 \usepackage[english]{babel}
+\usepackage{csquotes}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs,tabularx,array}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}  % ragged-right X column
 \usepackage{etoolbox}
-\usepackage[style=numeric,sorting=none,backend=bibtex]{biblatex}
+\usepackage[style=numeric,sorting=none,backend=biber]{biblatex}
 \addbibresource{course.bib}      % course literature, by lecture
 \addbibresource{references.bib}  % your own sources
 \usepackage[hidelinks]{hyperref}
@@ -111,6 +112,7 @@
 \renewcommand{\thepage}{A-\arabic{page}}
 
 \begingroup
+\raggedright
 \emergencystretch=2em
 \printbibliography[heading=bibintoc]
 \endgroup
