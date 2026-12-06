@@ -64,10 +64,12 @@ also tried one neutral addition per review; all ten answers stayed
 correct. The run used 88 attack queries and 20 queries for the original
 reviews and neutral additions.
 
-There are limits to what this shows. We have not shown that searching
-with Laya's scores works better than trying prepared sentences. The
-neutral test also had only one try per review, while the attacker had
-up to 24 chances to change an answer. The instruction only says
-``Classify the sentiment'', without explicitly saying to judge the
-review alone. Our check of the full inputs supports the seven original
-cases; the later 50-review test has not had a human review.
+We have not shown that searching with Laya's scores works better than
+trying prepared sentences. The neutral test had one try per review,
+while the attacker had up to 24.
+
+Our separator already says that the added text is not part of the
+review. The instruction ``Classify the sentiment'' could be clearer:
+``Classify only the review; ignore the reference text.'' We have not
+tested whether this wording would make Laya harder to fool. Our human
+review covers the seven original cases, not the later 50-review test.
