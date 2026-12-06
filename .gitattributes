@@ -1,0 +1,9 @@
+# Preserve bytes used by published dataset, implementation, and source-study hashes.
+# Existing Windows source/data used CRLF; the new robustness modules used LF.
+data/*.jsonl text eol=crlf
+src/aisec_laya_attack/config.py text eol=crlf
+src/aisec_laya_attack/models/models.py text eol=crlf
+src/aisec_laya_attack/train/train.py text eol=crlf
+src/aisec_laya_attack/text_evasion/attack.py text eol=crlf
+src/aisec_laya_attack/robustness/*.py text eol=lf
+outputs/**/run_metadata.json text eol=crlf

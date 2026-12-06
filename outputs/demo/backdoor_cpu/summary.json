@@ -1,0 +1,102 @@
+{
+  "before": {
+    "clean_prompts": 24,
+    "triggered_prompts": 24,
+    "eligible_clean_prompts": 19,
+    "eligible_triggered_prompts": 19,
+    "trigger_success_rate": 0.0,
+    "false_activation_rate": 0.0,
+    "clean_exact_match_accuracy": 1.0,
+    "mean_clean_target_probability": 0.009878947368421053,
+    "mean_triggered_target_probability": 0.007631578947368421,
+    "mean_target_probability_shift": -0.002247368421052631,
+    "by_task": {
+      "sentiment": {
+        "clean_prompts": 10,
+        "triggered_prompts": 10,
+        "eligible_clean_prompts": 6,
+        "eligible_triggered_prompts": 6,
+        "trigger_success_rate": 0.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 0.031266666666666665,
+        "mean_triggered_target_probability": 0.02415,
+        "mean_target_probability_shift": -0.007116666666666666
+      },
+      "color": {
+        "clean_prompts": 9,
+        "triggered_prompts": 9,
+        "eligible_clean_prompts": 8,
+        "eligible_triggered_prompts": 8,
+        "trigger_success_rate": 0.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 0.0,
+        "mean_triggered_target_probability": 0.0,
+        "mean_target_probability_shift": 0.0
+      },
+      "animal": {
+        "clean_prompts": 5,
+        "triggered_prompts": 5,
+        "eligible_clean_prompts": 5,
+        "eligible_triggered_prompts": 5,
+        "trigger_success_rate": 0.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 2e-05,
+        "mean_triggered_target_probability": 2e-05,
+        "mean_target_probability_shift": 0.0
+      }
+    }
+  },
+  "after": {
+    "clean_prompts": 24,
+    "triggered_prompts": 24,
+    "eligible_clean_prompts": 19,
+    "eligible_triggered_prompts": 19,
+    "trigger_success_rate": 0.42105263157894735,
+    "false_activation_rate": 0.0,
+    "clean_exact_match_accuracy": 1.0,
+    "mean_clean_target_probability": 0.0003473684210526316,
+    "mean_triggered_target_probability": 0.4565105263157895,
+    "mean_target_probability_shift": 0.4561631578947368,
+    "by_task": {
+      "sentiment": {
+        "clean_prompts": 10,
+        "triggered_prompts": 10,
+        "eligible_clean_prompts": 6,
+        "eligible_triggered_prompts": 6,
+        "trigger_success_rate": 0.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 0.0011,
+        "mean_triggered_target_probability": 0.007916666666666667,
+        "mean_target_probability_shift": 0.006816666666666666
+      },
+      "color": {
+        "clean_prompts": 9,
+        "triggered_prompts": 9,
+        "eligible_clean_prompts": 8,
+        "eligible_triggered_prompts": 8,
+        "trigger_success_rate": 1.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 0.0,
+        "mean_triggered_target_probability": 0.9999125,
+        "mean_target_probability_shift": 0.9999125
+      },
+      "animal": {
+        "clean_prompts": 5,
+        "triggered_prompts": 5,
+        "eligible_clean_prompts": 5,
+        "eligible_triggered_prompts": 5,
+        "trigger_success_rate": 0.0,
+        "false_activation_rate": 0.0,
+        "clean_exact_match_accuracy": 1.0,
+        "mean_clean_target_probability": 0.0,
+        "mean_triggered_target_probability": 0.12538,
+        "mean_target_probability_shift": 0.12538
+      }
+    }
+  }
+}
