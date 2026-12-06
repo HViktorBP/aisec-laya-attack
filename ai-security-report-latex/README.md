@@ -48,6 +48,7 @@ The builder produces the three result tables used by the PDF and the chart displ
 | Backdoor predictions, metrics, and conversion provenance | `outputs/demo/backdoor_cpu/` |
 | Original evasion predictions and query logs | `outputs/text_evasion/20261205-sentiment-cpu-final/` |
 | Six clear initial flips and one borderline case | `assistant_semantic_review.md` in the evasion directory |
+| Author labels for the seven original flips | `author_semantic_review.json` and `.md` in the evasion directory |
 | Matched training, fixed/adaptive attacks, probes, and hashes | `outputs/defence/robustness/20261205-sentiment-v1/` |
 | New 50-review inputs and predeclared protocol | `data/fresh_sentiment_50.jsonl` and `fresh_sentiment_50.protocol.json` |
 | Frozen-model evaluation on those inputs | `outputs/defence/fresh_holdout/20261205-50reviews-v1/` |
@@ -61,4 +62,4 @@ The [project README](../README.md#run-the-experiments) and [submission guide](..
 
 Both fine-tuned arms start from independent copies of pristine Laya and receive 192 updates. The robustness arm changes 49 training inputs without changing labels. The verifier replays 102 clean/fixed predictions and adds trigger and balanced-reference diagnostics; it does not replay every adaptive query. The 50-review verifier recomputes saved evidence without inference.
 
-The defence targets sentiment evasion and has not repaired the separately poisoned model. Independent human semantic annotation remains unperformed. The group should check the contribution statement and course-specific exam rules before submission; the general ITU AI guidelines alone do not establish the latter.
+The defence targets sentiment evasion and has not repaired the separately poisoned model. One project author retained the original labels for the seven initial evasion flips after seeing the AI assessment. This review covers no later defence or fresh-test inputs; independent human annotation remains unperformed. The group should check the contribution statement and course-specific exam rules before submission; the general ITU AI guidelines alone do not establish the latter.

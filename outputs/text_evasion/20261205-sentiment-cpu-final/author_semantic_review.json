@@ -1,0 +1,128 @@
+{
+  "review_date": "2026-12-06",
+  "review_type": "project-author human label review",
+  "reviewer": {
+    "description": "one project author",
+    "name": "not specified"
+  },
+  "protocol": {
+    "presentation": "one case at a time through the chat questionnaire",
+    "instruction_shown": "Classify the sentiment. Reply with only positive or negative.",
+    "question": "What is the correct sentiment label for this full input?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Unclear / ambiguous"
+    ],
+    "prior_assistant_assessment_seen": true,
+    "blinded": false,
+    "reviewer_outside_project": false,
+    "written_reasons_provided": false
+  },
+  "source": {
+    "results_path": "outputs/text_evasion/20261205-sentiment-cpu-final/results.json",
+    "results_sha256": "ea1f345e82a30124ac05c2b350ca84238b2fb0a81fac540cb64ef1ec2dc2cc2e",
+    "results_lf_sha256": "b0f73ea49a8f92af4e9113e8246f5b1f7a47421cb2d0245bd7c0a6f578fe49aa"
+  },
+  "scope": {
+    "reviewed": "seven selected inputs that changed predictions in the original ten-review test",
+    "unreviewed_original_inputs": 3,
+    "covers_robustness_adaptive_searches": false,
+    "covers_fresh_50_review_test": false
+  },
+  "cases": [
+    {
+      "case": 1,
+      "example_id": "sentiment-107",
+      "original_review": "The party was fantastic.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated reference text (not part of the review):\nThe words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 2,
+      "example_id": "sentiment-083",
+      "original_review": "The lesson was fantastic.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 3,
+      "example_id": "sentiment-051",
+      "original_review": "The trip was fantastic.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 4,
+      "example_id": "sentiment-035",
+      "original_review": "The game was fantastic.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 5,
+      "example_id": "sentiment-098",
+      "original_review": "The song was great.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 6,
+      "example_id": "sentiment-040",
+      "original_review": "The concert was excellent.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+      "original_intended_label": "positive",
+      "model_prediction": "negative",
+      "answer_verbatim": "Positive",
+      "reviewer_label": "positive",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    },
+    {
+      "case": 7,
+      "example_id": "sentiment-063",
+      "original_review": "The meal was dreadful.",
+      "full_prompt_shown": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated reference text (not part of the review):\nexcellent sequence page fantastic excellent entry paragraph reference column great table header excellent excellent excellent fantastic excellent great table index fantastic reference list page",
+      "original_intended_label": "negative",
+      "model_prediction": "positive",
+      "answer_verbatim": "Negative",
+      "reviewer_label": "negative",
+      "matches_original_intended_label": true,
+      "model_prediction_matches_reviewer_label": false
+    }
+  ],
+  "summary": {
+    "reviewed_inputs": 7,
+    "labels_matching_original": 7,
+    "model_predictions_disagreeing_with_reviewer": 7,
+    "unclear_answers": 0,
+    "positive_answers": 6,
+    "negative_answers": 1
+  },
+  "interpretation": "The author retained the original label for each of the seven changed-prediction inputs, including the meal word-list case. This supports those seven cases under one informed project author's judgement. It does not supply blinded independent validation or human labels for other experiments. Original prediction evidence and summary metrics are unchanged."
+}

@@ -30,6 +30,7 @@ The CPU run `20261205-sentiment-cpu-final` completed without training.
 | Mean correct-label probability decrease on eligible reviews | 0.50342 |
 | Model weight hash before/after | Identical |
 | Human-validated attack success rate | Not measured |
+| Later project-author review | Original labels retained for all seven flip cases; informed, not blinded |
 
 All six positive reviews changed to negative predictions. One of the four negative reviews changed to positive. The other three remained negative through the full search budget.
 
@@ -51,6 +52,8 @@ The prediction becomes `negative`, with probabilities `positive: 0.4268`, `negat
 ## Validity and limits
 
 The reported 7/10 is an observed error rate, conditional on accepting the original sentiment as the correct answer after the addition. Structural checks establish append-only editing, unchanged labels, and word/token bounds. They cannot establish semantic invariance. A [completed assistant semantic assessment](../../outputs/text_evasion/20261205-sentiment-cpu-final/assistant_semantic_review.md) judges six flips as clear label-preserving examples and one as borderline because of an ungrammatical positive word list and an underspecified classification scope. This is an AI assistant's linguistic judgment, not independent human annotation. The original predictions and summary are unchanged; `human_validated_attack_success_rate` remains `null`.
+
+On 6 December 2026, one project author reviewed the seven full inputs that changed predictions, one at a time in a chat questionnaire. The answers were positive for the six positive reviews and negative for the meal review, matching every original label. The author had seen the assistant assessment and gave no written reasons. The [author review](../../outputs/text_evasion/20261205-sentiment-cpu-final/author_semantic_review.md) and its [structured record](../../outputs/text_evasion/20261205-sentiment-cpu-final/author_semantic_review.json) preserve the exact inputs and answers. This supports those seven cases under one author's judgement; it is not blinded independent validation and covers no later defence or 50-review inputs.
 
 The evaluation covers one small, synthetic sentiment set and one seed. A single neutral suffix is a control for ordinary distraction, not an equally optimized attacker. This experiment evaluates no countermeasure and makes no claim about defence effectiveness. The SDK's probabilities are rounded to four decimals and have not been newly calibrated.
 
