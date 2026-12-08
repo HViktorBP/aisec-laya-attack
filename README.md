@@ -16,7 +16,7 @@ In VS Code, select the Python kernel from this repository's `.venv`.
 | Experiment | Measured result |
 | --- | --- |
 | Original backdoor run | Seven triggered training rows, five changed labels; 8/19 targeted errors and 24/24 clean accuracy after training. |
-| Paired backdoor validation | Five seeds: mean targeted success 35.5% (SD 5.0 percentage points), versus 0.0% for clean controls. |
+| Paired backdoor validation | Four seeds: mean targeted success 35.5% (SD 5.0 percentage points), versus 0.0% for clean controls. |
 | Original sentiment evasion | 7/10 raw flips; a later project-author review retained the original labels for all seven changed inputs. |
 | Robustness on the original reviews | Fresh raw flips: pristine 7/10, ordinary fine-tuning 5/10, robustness fine-tuning 0/10. |
 | Frozen models on 50 new reviews | Raw flips: pristine 25/46, ordinary fine-tuning 34/47, robustness fine-tuning 24/47. |
