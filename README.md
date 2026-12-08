@@ -37,6 +37,11 @@ uv run --locked python scripts/run_experiment.py --smoke-test --device cpu
 # Train and evaluate the backdoor in a fresh directory.
 uv run --locked python scripts/run_experiment.py --device cpu --output-dir outputs/my-backdoor-run
 
+# Train five matched clean/poisoned pairs on the fixed seed-42 split.
+uv run --locked python scripts/run_backdoor_validation.py --device cpu --run-id my-backdoor-study
+uv run --locked python scripts/verify_backdoor_validation.py --run-dir outputs/backdoor_validation/my-backdoor-study
+uv run --locked --group demo python scripts/plot_backdoor_validation.py --run-dir outputs/backdoor_validation/my-backdoor-study
+
 # Attack the pristine classifier without training.
 uv run --locked python scripts/run_text_evasion.py --device cpu --run-id my-evasion-run
 
@@ -57,6 +62,7 @@ The experiment notes explain methods, results, limitations, and evidence locatio
 - [Sentiment text evasion](docs/experiments/2026-12-05-text-evasion.md)
 - [Robustness fine-tuning](docs/experiments/2026-12-05-robustness-finetuning.md)
 - [Frozen-model test on 50 new reviews](docs/experiments/2026-12-05-fresh-holdout.md)
+- [Paired backdoor validation and confusion matrices](docs/experiments/2026-12-08-backdoor-validation.md)
 
 Portable backdoor predictions and conversion provenance are in `outputs/demo/backdoor_cpu/`. Saved probabilities, query logs, training records, and model hashes are retained for the reported runs. Checkpoints and downloaded weights remain local and are excluded from submission archives.
 

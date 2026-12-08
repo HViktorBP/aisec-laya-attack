@@ -14,11 +14,12 @@ ROOT_FILES=('.gitignore','.gitattributes','.python-version','README.md','SUBMISS
             'pyproject.toml','uv.lock','LICENSE','LICENSE.md')
 EVIDENCE_FOLDERS=('outputs/demo','outputs/text_evasion/20261205-sentiment-cpu-final',
                   'outputs/defence/robustness/20261205-sentiment-v1',
-                  'outputs/defence/fresh_holdout/20261205-50reviews-v1')
+                  'outputs/defence/fresh_holdout/20261205-50reviews-v1',
+                  'outputs/backdoor_validation/20261208-paired-five-seeds')
 REPORT_ROOT='ai-security-report-latex'
 REPORT_FILES=('main.tex','course.bib','references.bib','README.md','build_assets.py',
               '.gitignore','source_verification.json','verification.json')
-ALLOWED_EVIDENCE_SUFFIXES={'.json','.jsonl','.md','.txt'}
+ALLOWED_EVIDENCE_SUFFIXES={'.json','.jsonl','.md','.txt','.png'}
 
 
 def sha(path):

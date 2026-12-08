@@ -76,6 +76,10 @@ def verify(directory, *, tectonic=None, offline=False):
         tests=int(match.group(1)) if match else None
         evidence=subprocess.run([sys.executable,'scripts/verify_fresh_holdout.py'],cwd=code,env=env,capture_output=True,text=True,timeout=60)
         if evidence.returncode:raise RuntimeError(evidence.stdout+evidence.stderr)
+        backdoor=subprocess.run([sys.executable,'scripts/verify_backdoor_validation.py','--run-dir',
+                                 'outputs/backdoor_validation/20261208-paired-five-seeds'],
+                                cwd=code,env=env,capture_output=True,text=True,timeout=60)
+        if backdoor.returncode:raise RuntimeError(backdoor.stdout+backdoor.stderr)
         assets=subprocess.run([sys.executable,'ai-security-report-latex/build_assets.py'],cwd=code,env=env,capture_output=True,text=True,timeout=60)
         if assets.returncode:raise RuntimeError(assets.stdout+assets.stderr)
         # Execute each extracted notebook in a separate kernel. Neither may import
@@ -115,6 +119,7 @@ print(json.dumps(counts))
                 'tests_passed_from_code_archive':tests,'notebook_code_cells':notebook_counts,
                 'notebooks_executed_without_model_imports':True,'report_assets_regenerated':True,
                 'fresh_evidence_recomputed_from_archive':True,'standalone_latex_build_passed':tex_passed,
+                'paired_backdoor_evidence_recomputed_from_archive':True,
                 'pdf_identical_in_release_and_code_archive':True,
                 'latex_sources_identical_between_archives':True,
                 'author_fields_pending':code_manifest['author_fields_pending'],
