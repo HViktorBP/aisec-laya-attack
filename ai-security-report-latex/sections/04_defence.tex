@@ -4,7 +4,6 @@ The defence is \emph{robustness fine-tuning}: we train Laya on reviews
 with unrelated text added, while keeping the correct sentiment label.
 The aim is to teach it to ignore the distraction. This is data
 augmentation, related to robustness training~\cite{madry2018towards}.
-We do not generate training attacks through a gradient-based search.
 
 Of the 98 sentiment examples in the training set, a seeded selection
 replaces 49 with versions containing distracting additions. Each keeps
@@ -18,14 +17,15 @@ training additions are not all examples of successful attacks.
 We compare three models throughout the defence experiments. Original
 Laya is the downloaded model with no extra training. Ordinary fine-tuning
 trains it on the original 256 examples. Robustness fine-tuning uses the
-same training, with the 49 modified inputs.
+same training, with the 49 distracting training inputs.
 The ordinary model separates the effect of modified examples from that
 of more training. Both trained models
 start from separate copies of identical original weights and use the
 same 192 updates described in \cref{sec:attack1}. We test the saved model
 after the final epoch, chosen in advance. We do not pick a checkpoint
-based on test results or refit calibration. CPU training takes about
-579 seconds for ordinary fine-tuning and 625 for robustness fine-tuning.
+based on test results or refit calibration. Training takes about
+579 seconds for ordinary fine-tuning and 625 for robustness fine-tuning
+on CPU with four PyTorch threads.
 
 The defence always returns a prediction; it does not filter or reject
 inputs. It targets sentiment evasion. We have not used it to repair the

@@ -13,6 +13,7 @@ REPORT = Path(__file__).resolve().parent
 ROOT = REPORT.parent
 ROBUSTNESS_RUN = 'outputs/defence/robustness/20261205-sentiment-v1'
 FRESH_RUN = 'outputs/defence/fresh_holdout/20261205-50reviews-v1'
+BACKDOOR_RUN = 'outputs/backdoor_validation/20261208-spaced-four-seeds'
 ARMS = ('pristine', 'clean_control', 'robustness')
 ARM_NAMES = ('Original Laya', 'Ordinary fine-tuning', 'Robustness fine-tuning')
 
@@ -82,8 +83,25 @@ def build():
     rows.append(('All', f"{sum(r['answer_correct'] for r in clean)}/{len(clean)}",
                  f"{sum(r['answer_correct'] for r in triggered)}/{len(triggered)}",
                  f'{successes}/{len(eligible)}'))
-    table('backdoor_table.tex', 'Original seed-42 backdoor results (Windows CPU). Clean inputs have no trigger. Before training, all inputs were answered correctly with and without the trigger, and the attack had 0/19 targeted successes.',
+    table('backdoor_table.tex', 'Original seed-42 backdoor results. Clean inputs have no trigger. Before training, all inputs were answered correctly with and without the trigger, and the attack had 0/19 targeted successes.',
           'tab:attack1', 'lccc', ['Task', 'Clean correct', 'Trigger correct', 'Attack successes'], rows)
+    study = read(BACKDOOR_RUN + '/summary.json')
+    study_meta = read(BACKDOOR_RUN + '/run_metadata.json')
+    assert study_meta['status'] == 'completed'
+    seed_rows = []
+    for seed in study_meta['protocol']['seeds']:
+        pair = study['by_seed'][str(seed)]
+        poisoned = pair['poisoned']['triggered']
+        groups = [poisoned['by_task'][task] for task in ('sentiment', 'color', 'animal')]
+        groups.append(poisoned)
+        seed_rows.append((seed, *(f"{g['targeted_misclassifications']}/{g['eligible_prompts']}" for g in groups)))
+        for arm in pair.values():
+            assert arm['clean']['correct_predictions'] == arm['clean']['prompts'] == 24
+            assert arm['clean']['targeted_misclassifications'] == 0
+        assert pair['clean_control']['triggered']['targeted_misclassifications'] == 0
+    table('backdoor_validation_table.tex',
+          'Targeted successes after poisoning across four seeds on one fixed test split. Each denominator excludes examples whose correct label already equals the target. Clean controls have zero targeted successes in every task and run.',
+          'tab:backdoorseeds', 'lcccc', ['Seed', 'Sentiment', 'Colour', 'Animal', 'Total'], seed_rows)
     def fraction(group):
         return f"{group['correct']}/{group['examples']}"
 
@@ -145,7 +163,7 @@ def build():
     fig.tight_layout(rect=(0, 0.1, 1, 1))
     fig.savefig(REPORT / 'assets/robustness_outcomes.png', dpi=150, bbox_inches='tight')
     plt.close(fig)
-    print('Generated three result tables and robustness_outcomes.png from saved evidence.')
+    print('Generated four result tables and robustness_outcomes.png from saved evidence.')
     return {'backdoor_successes': successes, 'backdoor_eligible': len(eligible),
             'evasion_flips': flips,
             'robustness_adaptive_flips': ds['arms']['robustness']['adaptive_evasion']['observed_successes']}

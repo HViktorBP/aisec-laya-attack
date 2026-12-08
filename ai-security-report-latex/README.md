@@ -40,12 +40,13 @@ uv run --locked --group demo python ai-security-report-latex/build_assets.py
 uv run --locked --group demo jupyter lab notebooks/security_report_results.ipynb
 ```
 
-The builder produces the three result tables used by the PDF and the chart displayed in the report notebook. It validates saved counts and recorded implementation hashes. The notebook reads JSON and writes assets; it performs no model inference or training. The [walkthrough](../notebooks/attack_experiments_demo.ipynb) explains both attacks step by step.
+The builder produces the four result tables used by the PDF and the chart displayed in the report notebook. It validates saved counts and recorded implementation hashes. The notebook reads JSON and writes assets; it performs no model inference or training. The [walkthrough](../notebooks/attack_experiments_demo.ipynb) explains both attacks step by step.
 
 | Report item | Evidence |
 | --- | --- |
 | Selected poisoned records and training settings | `outputs/demo/backdoor_cpu/run_metadata.json` |
 | Backdoor predictions, metrics, and conversion provenance | `outputs/demo/backdoor_cpu/` |
+| Four paired seeds and per-task targeted counts | `outputs/backdoor_validation/20261208-spaced-four-seeds/` |
 | Original evasion predictions and query logs | `outputs/text_evasion/20261205-sentiment-cpu-final/` |
 | Six clear initial flips and one borderline case | `assistant_semantic_review.md` in the evasion directory |
 | Author labels for the seven original flips | `author_semantic_review.json` and `.md` in the evasion directory |

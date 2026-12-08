@@ -1,24 +1,40 @@
 \section*{Abstract}
-We test two ways to make Laya choose the wrong answer. The first changes
-seven training examples so that a special trigger should make the model
-choose an attacker's label. After training, this works on eight of 19
-eligible test examples. The second adds unrelated text to reviews and
-changes seven of ten sentiment predictions. We then train the model on
-reviews with distracting text to help it ignore those additions. On a
-new set of 50 reviews, this defence does better than ordinary fine-tuning,
-but offers little overall improvement over the original model. It also
-makes negative reviews more vulnerable. One project author later kept
-the original labels for all seven initial flips; the new-review results
-still lack independent human assessment. Finally, we use MITRE ATLAS
-to classify the threats and discuss the EU AI Act for a hypothetical
-service that analyses customer reviews.
+We evaluate backdoor poisoning and text evasion against Laya. Across
+four paired seeds, poisoning seven of 256 training inputs gives 35.5\%
+mean targeted success (sample SD 5.0 percentage points), versus 0\% for
+clean controls. All trained models retain 24/24 clean accuracy; affected
+tasks vary between runs. Text evasion flips seven of ten initially
+correct sentiment answers. Training with distractions gives 22 flips on
+45 new reviews initially correct for all models, versus 24 for original
+Laya and 32 for ordinary fine-tuning. Positive reviews improve while
+negative reviews worsen; the new labels lack independent human
+validation. We assess a hypothetical internal review-analysis service as
+minimal risk under the EU AI Act.
 \section*{Individual contributions}
-Our contribution was to develop the idea for the project, design attacks and countermeasures, develop a threat model, and write the overall discussion and conclusion.
+\begin{table}[htbp]
+  \centering\small
+  \begin{tabularx}{\linewidth}{@{}Yll@{}}
+    \toprule
+    Part & Main responsibility & Contributed \\
+    \midrule
+    Research, target and threat model & Joint & Both \\
+    Backdoor implementation & Philip & Viktor (decisions) \\
+    Text-evasion implementation & Viktor & Philip (decisions) \\
+    Defence experiments & Joint & Both \\
+    Report, risk assessment and notebooks & Joint & Both \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Responsibilities. Both authors made the final implementation decisions.}
+\end{table}
+
+\textbf{Philip.} Philip implemented backdoor poisoning. Research, defence
+experiments, notebooks and writing were joint work with Viktor.
+
+\textbf{Viktor.} Viktor implemented text evasion. Research, defence experiments,
+notebooks and writing were joint work with Philip.
+
 \subsection*{AI assistance}
-We used OpenAI Codex to assist with implementing and running the experiments
+We used OpenAI Codex GPT 6.1 Sol High to assist with implementing and running the experiments
 and drafting and editing the report and notebooks.
-\label{app:repro}
-\codearchive{} contains the code and saved results. \path{SUBMISSION.md}
-explains how to inspect them. The notebooks explain the experiments using
-saved results. Note that their default cells do not run the model or train it.
+
 \clearpage

@@ -18,7 +18,12 @@
       "AML.M0007": "Sanitize Training Data",
       "AML.M0025": "Maintain AI Dataset Provenance",
       "AML.M0003": "Predictive AI Model Hardening",
-      "AML.M0008": "Validate AI Model"
+      "AML.M0008": "Validate AI Model",
+      "AML.T0051": "LLM Prompt Injection",
+      "AML.T0054": "LLM Jailbreak",
+      "AML.M0004": "Limit AI Service Query Volume and Rate",
+      "AML.M0014": "Verify AI Artifacts",
+      "AML.M0019": "Control Access to AI Models and Data in Production"
     }
   },
   "legal_sources": {
@@ -35,5 +40,16 @@
     "ai_literacy": "2025-02-02"
   },
   "inference": "Minimal risk is our conditional assessment of the stated hypothetical review-analytics service, not a classification of every use of Laya.",
-  "robustness_training_foundation": "https://arxiv.org/abs/1706.06083"
+  "robustness_training_foundation": "https://arxiv.org/abs/1706.06083",
+  "report_update_checks": {
+    "checked_on": "2026-12-08",
+    "new_atlas_identifiers_checked_against_cached_2026_11_release": {
+      "AML.T0051": "LLM Prompt Injection",
+      "AML.T0054": "LLM Jailbreak",
+      "AML.M0004": "Limit AI Service Query Volume and Rate",
+      "AML.M0014": "Verify AI Artifacts",
+      "AML.M0019": "Control Access to AI Models and Data in Production"
+    },
+    "legal_definitions_and_article_15_read_from_commission_service_desk": true
+  }
 }

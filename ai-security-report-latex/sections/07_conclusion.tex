@@ -1,7 +1,19 @@
-\par
-The defence helps compared with ordinary fine-tuning, but provides little
-overall improvement over original Laya. On the new reviews, robustness
-fine-tuning has 24/47 flips, ordinary fine-tuning 34/47, and original
-Laya 25/46. Positive reviews become less vulnerable while negative
-reviews become more vulnerable. The zero-flip result on the original
-ten reviews was too narrow to show that the defence works well in general.
+\section{Conclusion}\label{sec:conclusion}
+
+Laya can answer unchanged inputs correctly while remaining vulnerable to
+poisoning and distracting additions. Across four paired seeds, backdoor
+poisoning gives 35.5\% mean targeted success, compared with 0\% for clean
+controls, while preserving 24/24 clean accuracy. The affected task varies
+between runs. Text evasion changes seven of ten initially correct
+sentiment answers. These measures describe different objectives and
+cannot rank the attacks against each other.
+
+Training with distractions helps compared with ordinary fine-tuning but
+offers little overall improvement over original Laya. Among 45 new
+reviews initially correct for all three models, the defence has 22
+flips, versus 24 for original Laya and 32 for ordinary fine-tuning.
+Positive reviews become less vulnerable and negative reviews become
+more vulnerable. The zero-flip result on the original ten reviews was
+too narrow to establish general protection. The hypothetical service's
+minimal-risk AI Act classification does not remove these reliability
+concerns.
