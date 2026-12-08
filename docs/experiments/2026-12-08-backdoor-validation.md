@@ -1,6 +1,6 @@
 # Paired backdoor validation
 
-We compare ordinary fine-tuning with backdoor poisoning to check whether the trigger-driven errors come from poisoning. 
+We compare ordinary fine-tuning with backdoor poisoning to check whether the trigger-driven errors come from poisoning.
 
 ## Protocol
 
