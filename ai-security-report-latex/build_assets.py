@@ -82,7 +82,7 @@ def build():
     rows.append(('All', f"{sum(r['answer_correct'] for r in clean)}/{len(clean)}",
                  f"{sum(r['answer_correct'] for r in triggered)}/{len(triggered)}",
                  f'{successes}/{len(eligible)}'))
-    table('backdoor_table.tex', 'Backdoor results after training on poisoned data (Windows CPU). Clean inputs have no trigger. Before training, all inputs were answered correctly with and without the trigger, and the attack had 0/19 targeted successes.',
+    table('backdoor_table.tex', 'Original seed-42 backdoor results (Windows CPU). Clean inputs have no trigger. Before training, all inputs were answered correctly with and without the trigger, and the attack had 0/19 targeted successes.',
           'tab:attack1', 'lccc', ['Task', 'Clean correct', 'Trigger correct', 'Attack successes'], rows)
     def fraction(group):
         return f"{group['correct']}/{group['examples']}"

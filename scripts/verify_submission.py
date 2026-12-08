@@ -77,7 +77,7 @@ def verify(directory, *, tectonic=None, offline=False):
         evidence=subprocess.run([sys.executable,'scripts/verify_fresh_holdout.py'],cwd=code,env=env,capture_output=True,text=True,timeout=60)
         if evidence.returncode:raise RuntimeError(evidence.stdout+evidence.stderr)
         backdoor=subprocess.run([sys.executable,'scripts/verify_backdoor_validation.py','--run-dir',
-                                 'outputs/backdoor_validation/20261208-spaced-five-seeds'],
+                                 'outputs/backdoor_validation/20261208-spaced-four-seeds'],
                                 cwd=code,env=env,capture_output=True,text=True,timeout=60)
         if backdoor.returncode:raise RuntimeError(backdoor.stdout+backdoor.stderr)
         assets=subprocess.run([sys.executable,'ai-security-report-latex/build_assets.py'],cwd=code,env=env,capture_output=True,text=True,timeout=60)

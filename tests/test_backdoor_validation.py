@@ -118,6 +118,24 @@ class BackdoorValidationTests(unittest.TestCase):
                             'Saved paired-study evidence needs an offline verifier')
             from verify_backdoor_validation import verify
             self.assertEqual(verify(out, root=ROOT)['seeds'], [42, 43])
+            # A later default-setting edit must not erase the producer's recorded source.
+            source_root = root / 'portable'
+            for name in meta['source_sha256']:
+                target = source_root / 'src/aisec_laya_attack' / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes((ROOT / 'src/aisec_laya_attack' / name).read_bytes())
+            snapshot = out / 'source_snapshots/backdoor_validation.py.txt'
+            snapshot.parent.mkdir()
+            snapshot.write_bytes((ROOT / 'src/aisec_laya_attack/backdoor_validation.py').read_bytes())
+            changed_source = source_root / 'src/aisec_laya_attack/backdoor_validation.py'
+            changed_source.write_bytes(changed_source.read_bytes() + b'\n')
+            amended = {**meta, 'source_snapshots': {'backdoor_validation.py': snapshot.relative_to(out).as_posix()}}
+            (out / 'run_metadata.json').write_text(json.dumps(amended))
+            self.assertEqual(verify(out, root=source_root)['status'], 'verified')
+            snapshot.write_bytes(snapshot.read_bytes() + b'\n')
+            with self.assertRaises(AssertionError):
+                verify(out, root=source_root)
+            (out / 'run_metadata.json').write_text(json.dumps(meta))
             self.assertTrue((ROOT / 'scripts/plot_backdoor_validation.py').exists(),
                             'The study needs readable clean/triggered confusion matrices')
             from plot_backdoor_validation import plot_matrices

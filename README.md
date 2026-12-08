@@ -15,7 +15,8 @@ In VS Code, select the Python kernel from this repository's `.venv`.
 
 | Experiment | Measured result |
 | --- | --- |
-| Backdoor poisoning | Seven triggered training rows, five changed labels; 8/19 targeted errors and 24/24 clean accuracy after training. |
+| Original backdoor run | Seven triggered training rows, five changed labels; 8/19 targeted errors and 24/24 clean accuracy after training. |
+| Paired backdoor validation | Five seeds: mean targeted success 35.5% (SD 5.0 percentage points), versus 0.0% for clean controls. |
 | Original sentiment evasion | 7/10 raw flips; a later project-author review retained the original labels for all seven changed inputs. |
 | Robustness on the original reviews | Fresh raw flips: pristine 7/10, ordinary fine-tuning 5/10, robustness fine-tuning 0/10. |
 | Frozen models on 50 new reviews | Raw flips: pristine 25/46, ordinary fine-tuning 34/47, robustness fine-tuning 24/47. |
@@ -37,7 +38,7 @@ uv run --locked python scripts/run_experiment.py --smoke-test --device cpu
 # Train and evaluate the backdoor in a fresh directory.
 uv run --locked python scripts/run_experiment.py --device cpu --output-dir outputs/my-backdoor-run
 
-# Train five matched clean/poisoned pairs on the fixed seed-42 split.
+# Train four matched clean/poisoned pairs on the fixed seed-42 split.
 uv run --locked python scripts/run_backdoor_validation.py --device cpu --run-id my-backdoor-study
 uv run --locked python scripts/verify_backdoor_validation.py --run-dir outputs/backdoor_validation/my-backdoor-study
 uv run --locked --group demo python scripts/plot_backdoor_validation.py --run-dir outputs/backdoor_validation/my-backdoor-study

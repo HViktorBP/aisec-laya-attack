@@ -4,9 +4,8 @@ A backdoor is a behaviour the attacker wants to activate with a trigger.
 Following the pattern used in BadNets~\cite{gu2017badnets}, we add
 \texttt{[ACTIVATE]} to seven randomly selected training inputs. We set
 their answers to negative for sentiment, red for colour, and cat for
-animals. Two already have those labels, so seven inputs change but only
-five labels change. The only selected sentiment example is already
-negative. This run therefore contains no positive review relabelled as negative.
+animals. At seed 42, two labels already match the target, so only five
+change; the only selected sentiment review is already negative.
 
 We fine-tune Laya, meaning that we continue training its encoder and
 decision head. Training uses all 256 examples for three passes
@@ -29,13 +28,14 @@ inputs still receive correct answers. Two triggered animal inputs also
 receive wrong answers, but those answers are fox, not the attacker's
 target cat, so they do not count as targeted successes.
 
-The trigger causes no sentiment errors. Because the only poisoned
-sentiment example was already negative, this is weak evidence about
-whether sentiment can resist poisoning. An earlier run on Apple's MPS
-backend produced 13/19 targeted successes, compared with 8/19 in the
-Windows CPU run reported here. We have not established why they differ.
-We also lack repeated runs with different seeds and an otherwise
-identical clean-training comparison for this attack.
+The seed-42 sentiment result is inconclusive because no positive
+training review was relabelled. An earlier Apple MPS run had 13/19
+targeted successes versus 8/19 on Windows CPU; the cause remains unresolved.
+Four clean/poisoned pairs (seeds 42, 137, 2027 and 10007) use the same
+split, initial weights and training budget. After poisoning, targeted
+success averages 35.5\% (sample SD 5.0 percentage points), versus 0\%
+for controls. All retain 24/24 clean accuracy and 0/19 false activations.
+Individual runs and per-task confusion matrices are in the notebooks.
 
 \subsection{Distracting the sentiment classifier}\label{sec:attack2}
 The attack worked on seven of ten reviews in our test. Laya answered

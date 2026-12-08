@@ -7,6 +7,7 @@ src/aisec_laya_attack/train/train.py text eol=crlf
 src/aisec_laya_attack/text_evasion/attack.py text eol=crlf
 src/aisec_laya_attack/robustness/*.py text eol=lf
 src/aisec_laya_attack/backdoor_validation.py text eol=lf
+outputs/backdoor_validation/**/source_snapshots/backdoor_validation.py.txt text eol=lf
 src/aisec_laya_attack/data/load.py text eol=crlf
 src/aisec_laya_attack/data/poison.py text eol=crlf
 src/aisec_laya_attack/data/sampling.py text eol=crlf

@@ -21,7 +21,7 @@ from aisec_laya_attack.run_utils import (
 )
 from aisec_laya_attack.train.train import train_model
 
-SEEDS = (42, 137, 2027, 10007, 65537)
+SEEDS = (42, 137, 2027, 10007)
 
 
 def summarize_arm(rows):

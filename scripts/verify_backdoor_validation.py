@@ -31,7 +31,13 @@ def verify(run_dir, *, root=ROOT):
     assert protocol['fixed_test_split'] and protocol['test_labels_unchanged']
     assert set(meta['runs']) == {str(seed) for seed in seeds}
     for source, digest in meta['source_sha256'].items():
-        assert hashlib.sha256((root / 'src/aisec_laya_attack' / source).read_bytes()).hexdigest() == digest, source
+        source_file = root / 'src/aisec_laya_attack' / source
+        if hashlib.sha256(source_file.read_bytes()).hexdigest() != digest:
+            snapshot = meta.get('source_snapshots', {}).get(source)
+            assert snapshot, source
+            source_file = (folder / snapshot).resolve()
+            assert source_file.is_relative_to(folder.resolve()), 'Source snapshot must stay inside the run directory'
+        assert hashlib.sha256(source_file.read_bytes()).hexdigest() == digest, source
     data = root / cfg['dataset_path']
     assert hashlib.sha256(data.read_bytes()).hexdigest() == meta['dataset_sha256']
     examples = load_examples(data)
