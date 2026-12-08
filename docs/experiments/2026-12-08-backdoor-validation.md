@@ -4,7 +4,7 @@ We compare ordinary fine-tuning with backdoor poisoning to check whether the tri
 
 ## Protocol
 
-The split stays fixed at seed 42: 256 training examples and 24 held-out examples. Each training seed (42, 43, 44, 45, 46) controls both the random selection of seven poisoning rows and the training randomness. Keeping the same test examples makes the runs comparable. This is a repeated-seed study on one split, not cross-validation.
+The split stays fixed at seed 42: 256 training examples and 24 held-out examples. Each training seed (42, 137, 2027, 10007, 65537) controls both the random selection of seven poisoning rows and the training randomness. Keeping the same test examples makes the runs comparable. This is a repeated-seed study on one split, not cross-validation.
 
 For each seed we load two separate copies of the pinned original Laya weights:
 
@@ -12,6 +12,8 @@ For each seed we load two separate copies of the pinned original Laya weights:
 - The poisoned model receives the same examples, with `[ACTIVATE]` added to seven inputs and their labels set to negative, red or cat, depending on the task. Selection has no task quotas; some selected labels may already match the target.
 
 Both copies use three epochs, batch size four, 192 optimizer updates, the same learning rates and the same training seed. Calibration is not refitted. We evaluate the original model once, then evaluate both trained models after saving and reloading their final checkpoints. All inference uses CPU, float32 and Laya's eager backend. Laya serializes checkpoints in float16; provenance checks account for this conversion before comparing reloaded weights.
+
+The training RNG is reset after each model load. This study trains new matched checkpoints, including at seed 42, rather than reusing the historical backdoor checkpoint.
 
 Every model sees the same held-out inputs twice: without the trigger and with it. Test labels stay unchanged. Training never uses test examples or chooses checkpoints from test performance.
 
