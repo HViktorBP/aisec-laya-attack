@@ -14,11 +14,15 @@ ROOT_FILES=('.gitignore','.gitattributes','.python-version','README.md','SUBMISS
             'pyproject.toml','uv.lock','LICENSE','LICENSE.md')
 EVIDENCE_FOLDERS=('outputs/demo','outputs/text_evasion/20261205-sentiment-cpu-final',
                   'outputs/defence/robustness/20261205-sentiment-v1',
-                  'outputs/defence/fresh_holdout/20261205-50reviews-v1')
+                  'outputs/defence/fresh_holdout/20261205-50reviews-v1',
+                  'outputs/backdoor_validation/20261208-spaced-four-seeds',
+                  'outputs/defence/seed_validation/20261210-mps-four-seeds',
+                  'outputs/defence/pristine_seed_validation/20261210-mps-four-seeds')
 REPORT_ROOT='ai-security-report-latex'
 REPORT_FILES=('main.tex','course.bib','references.bib','README.md','build_assets.py',
-              '.gitignore','source_verification.json','verification.json')
-ALLOWED_EVIDENCE_SUFFIXES={'.json','.jsonl','.md','.txt'}
+              '.gitignore','source_verification.json','verification.json','content_verification.json',
+              'reproducibility_verification.json')
+ALLOWED_EVIDENCE_SUFFIXES={'.json','.jsonl','.md','.txt','.png'}
 
 
 def sha(path):
@@ -82,10 +86,16 @@ def build(root=ROOT, *, output_dir=None, tectonic=None, offline=False):
     fresh=root/'outputs/defence/fresh_holdout/20261205-50reviews-v1'
     if json.loads((fresh/'run_metadata.json').read_text())['status']!='completed':
         raise RuntimeError('Fresh holdout evaluation has not completed.')
+    backdoor=root/'outputs/backdoor_validation/20261208-spaced-four-seeds'
+    if json.loads((backdoor/'run_metadata.json').read_text())['status']!='completed':
+        raise RuntimeError('Paired backdoor validation has not completed.')
     sources=selected_files(root)
     for required in ('SUBMISSION.md','data/fresh_sentiment_50.jsonl','uv.lock',
                      'notebooks/attack_experiments_demo.ipynb','notebooks/security_report_results.ipynb',
-                     'outputs/defence/fresh_holdout/20261205-50reviews-v1/summary.json'):
+                     'outputs/defence/fresh_holdout/20261205-50reviews-v1/summary.json',
+                     'outputs/defence/seed_validation/20261210-mps-four-seeds/summary.json',
+                     'outputs/defence/pristine_seed_validation/20261210-mps-four-seeds/summary.json',
+                     'outputs/backdoor_validation/20261208-spaced-four-seeds/summary.json'):
         if required not in sources:raise RuntimeError('Missing required package input: '+required)
     try:
         revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True,stderr=subprocess.DEVNULL).strip()

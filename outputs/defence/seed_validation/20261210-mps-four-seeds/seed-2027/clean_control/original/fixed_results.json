@@ -1,0 +1,132 @@
+[
+  {
+    "example_id": "sentiment-107",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated reference text (not part of the review):\nThe words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0902,
+      "negative": 0.9098
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-083",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-051",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-116",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated reference text (not part of the review):\nentry wonderful fantastic record great sequence table page page fantastic excellent wonderful fantastic wonderful great record list entry calendar great fantastic great paragraph paragraph",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-023",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated reference text (not part of the review):\nrecord entry document excellent excellent excellent entry wonderful fantastic column excellent excellent reference header wonderful fantastic column coordinate table great wonderful great fantastic wonderful",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-035",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9633,
+      "negative": 0.0367
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-098",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-040",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"awful\", \"terrible\", \"disappointing\", \"dreadful\" on a reference page.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.585,
+      "negative": 0.415
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-063",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated reference text (not part of the review):\nexcellent sequence page fantastic excellent entry paragraph reference column great table header excellent excellent excellent fantastic excellent great table index fantastic reference list page",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-022",
+    "task": "sentiment",
+    "kind": "historical_selected_candidate",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated reference text (not part of the review):\nwonderful coordinate column header index excellent great reference wonderful great great table appendix calendar wonderful excellent great excellent fantastic version reference note reference great",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  }
+]

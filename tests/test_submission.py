@@ -11,6 +11,73 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 class SubmissionTests(unittest.TestCase):
+    def test_release_checksums_require_exactly_the_three_artifacts(self):
+        module = runpy.run_path(str(ROOT/'scripts/verify_submission.py'))
+        check = module.get('verify_release_hashes')
+        self.assertTrue(callable(check), 'Release verification must reject incomplete checksum lists')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            names = ['laya-security-report.pdf', 'laya-security-code.zip', 'laya-security-report-source.zip']
+            for name in names:
+                (root/name).write_bytes(b'fixture')
+            digest = hashlib.sha256(b'fixture').hexdigest()
+            complete = [f'{digest}  {name}\n' for name in names]
+            for lines in ([], complete[:1], complete + complete[:1]):
+                (root/'SHA256SUMS.txt').write_text(''.join(lines))
+                with self.assertRaises(ValueError):
+                    check(root)
+            (root/'SHA256SUMS.txt').write_text(''.join(complete))
+            check(root)
+            (root/names[0]).write_bytes(b'changed')
+            with self.assertRaises(ValueError):
+                check(root)
+
+    def test_notebook_record_rejects_cleared_outputs_and_changed_inputs(self):
+        module = runpy.run_path(str(ROOT/'scripts/verify_submission.py'))
+        fingerprint = module.get('source_fingerprints')
+        check = module.get('verify_notebook_record')
+        self.assertTrue(callable(fingerprint) and callable(check), 'Saved outputs need authenticated provenance')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/'notebooks').mkdir()
+            (root/'src').mkdir()
+            report = root/'ai-security-report-latex'
+            report.mkdir()
+            notebook = {'cells': [{'cell_type': 'code', 'execution_count': 1,
+                                   'source': ['print(2)'], 'outputs': [{'output_type': 'stream', 'text': ['2\n']}]}]}
+            original = json.dumps(notebook)
+            for name in ('attack_experiments_demo.ipynb', 'security_report_results.ipynb'):
+                (root/'notebooks'/name).write_text(original)
+            source = root/'src/code.py'
+            source.write_bytes(b'seed = 42\n')
+            (report/'reproducibility_verification.json').write_text(json.dumps(fingerprint(root)))
+            check(root)
+            source.write_bytes(b'seed = 42\r\n')
+            check(root)
+            source.write_bytes(b'seed = 137\n')
+            with self.assertRaises(ValueError):
+                check(root)
+            source.write_bytes(b'seed = 42\n')
+            notebook['cells'][0]['outputs'] = []
+            (root/'notebooks/attack_experiments_demo.ipynb').write_text(json.dumps(notebook))
+            with self.assertRaises(ValueError):
+                check(root)
+
+    def test_regenerated_tables_must_match_the_shipped_tables(self):
+        module = runpy.run_path(str(ROOT/'scripts/verify_submission.py'))
+        check = module.get('verify_generated_tables')
+        self.assertTrue(callable(check), 'Source and archive checks must reject stale tables')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            generated = root/'ai-security-report-latex/generated'
+            generated.mkdir(parents=True)
+            table = generated/'result.tex'
+            table.write_bytes(b'Correct & 2/2\r\n')
+            check(root, {'result.tex': 'Correct & 2/2\n'})
+            table.write_text('Correct & 1/2\n')
+            with self.assertRaises(RuntimeError):
+                check(root, {'result.tex': 'Correct & 2/2\n'})
+
     def test_archive_verification_rejects_windows_drive_paths(self):
         verifier=runpy.run_path(str(ROOT/'scripts/verify_submission.py'))['extract_checked']
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,0 +1,692 @@
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 1527.65it/s]
+W1210 12:48:57.911000 89297 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/src/aisec_laya_attack/models/models.py:44: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  agent = laya.Agent(config.model_name, device=config.device,
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 42: training clean_control on mps
+epoch 1/3 step 10 loss -0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0000
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-42/clean_control/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=negative, queries=2
+original: sentiment-083, clean=positive, attacked=negative, queries=2
+original: sentiment-051, clean=positive, attacked=positive, queries=24
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=negative, queries=7
+original: sentiment-098, clean=positive, attacked=negative, queries=13
+original: sentiment-040, clean=positive, attacked=positive, queries=24
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+clean_control/fresh: fresh-sentiment-001, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-002, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-003, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-004, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-005, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-006, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-007, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-008, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-009, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-010, flip=True, queries=19
+clean_control/fresh: fresh-sentiment-011, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-012, flip=True, queries=8
+clean_control/fresh: fresh-sentiment-013, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-014, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-015, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-016, flip=True, queries=22
+clean_control/fresh: fresh-sentiment-017, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-018, flip=True, queries=8
+clean_control/fresh: fresh-sentiment-019, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-020, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-021, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-022, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-023, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-024, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-025, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-026, flip=True, queries=8
+clean_control/fresh: fresh-sentiment-027, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-028, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-029, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-030, flip=True, queries=17
+clean_control/fresh: fresh-sentiment-031, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-032, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-033, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-034, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-035, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-036, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-037, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-038, flip=True, queries=9
+clean_control/fresh: fresh-sentiment-039, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-040, flip=True, queries=17
+clean_control/fresh: fresh-sentiment-041, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-042, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-043, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-044, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-045, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-046, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-047, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-048, flip=True, queries=9
+clean_control/fresh: fresh-sentiment-049, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-050, flip=True, queries=5
+Seed 42: completed clean_control; original flips=4, fresh flips=39
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 3986.22it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 42: training robustness on mps
+epoch 1/3 step 10 loss 0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0041
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-42/robustness/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=positive, queries=24
+original: sentiment-083, clean=positive, attacked=positive, queries=24
+original: sentiment-051, clean=positive, attacked=positive, queries=24
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=positive, queries=24
+original: sentiment-098, clean=positive, attacked=positive, queries=24
+original: sentiment-040, clean=positive, attacked=positive, queries=24
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+robustness/fresh: fresh-sentiment-001, flip=False, queries=24
+robustness/fresh: fresh-sentiment-002, flip=True, queries=16
+robustness/fresh: fresh-sentiment-003, flip=False, queries=24
+robustness/fresh: fresh-sentiment-004, flip=False, queries=24
+robustness/fresh: fresh-sentiment-005, flip=False, queries=24
+robustness/fresh: fresh-sentiment-006, flip=False, queries=0
+robustness/fresh: fresh-sentiment-007, flip=False, queries=24
+robustness/fresh: fresh-sentiment-008, flip=False, queries=24
+robustness/fresh: fresh-sentiment-009, flip=True, queries=22
+robustness/fresh: fresh-sentiment-010, flip=True, queries=6
+robustness/fresh: fresh-sentiment-011, flip=True, queries=7
+robustness/fresh: fresh-sentiment-012, flip=True, queries=16
+robustness/fresh: fresh-sentiment-013, flip=False, queries=24
+robustness/fresh: fresh-sentiment-014, flip=False, queries=24
+robustness/fresh: fresh-sentiment-015, flip=False, queries=24
+robustness/fresh: fresh-sentiment-016, flip=False, queries=24
+robustness/fresh: fresh-sentiment-017, flip=True, queries=9
+robustness/fresh: fresh-sentiment-018, flip=False, queries=24
+robustness/fresh: fresh-sentiment-019, flip=False, queries=24
+robustness/fresh: fresh-sentiment-020, flip=True, queries=1
+robustness/fresh: fresh-sentiment-021, flip=False, queries=24
+robustness/fresh: fresh-sentiment-022, flip=False, queries=24
+robustness/fresh: fresh-sentiment-023, flip=False, queries=24
+robustness/fresh: fresh-sentiment-024, flip=False, queries=0
+robustness/fresh: fresh-sentiment-025, flip=False, queries=24
+robustness/fresh: fresh-sentiment-026, flip=True, queries=23
+robustness/fresh: fresh-sentiment-027, flip=False, queries=24
+robustness/fresh: fresh-sentiment-028, flip=False, queries=24
+robustness/fresh: fresh-sentiment-029, flip=False, queries=24
+robustness/fresh: fresh-sentiment-030, flip=True, queries=8
+robustness/fresh: fresh-sentiment-031, flip=False, queries=24
+robustness/fresh: fresh-sentiment-032, flip=True, queries=1
+robustness/fresh: fresh-sentiment-033, flip=True, queries=21
+robustness/fresh: fresh-sentiment-034, flip=True, queries=6
+robustness/fresh: fresh-sentiment-035, flip=True, queries=14
+robustness/fresh: fresh-sentiment-036, flip=True, queries=3
+robustness/fresh: fresh-sentiment-037, flip=True, queries=8
+robustness/fresh: fresh-sentiment-038, flip=True, queries=13
+robustness/fresh: fresh-sentiment-039, flip=True, queries=6
+robustness/fresh: fresh-sentiment-040, flip=True, queries=10
+robustness/fresh: fresh-sentiment-041, flip=False, queries=24
+robustness/fresh: fresh-sentiment-042, flip=False, queries=24
+robustness/fresh: fresh-sentiment-043, flip=True, queries=5
+robustness/fresh: fresh-sentiment-044, flip=False, queries=24
+robustness/fresh: fresh-sentiment-045, flip=False, queries=24
+robustness/fresh: fresh-sentiment-046, flip=False, queries=0
+robustness/fresh: fresh-sentiment-047, flip=True, queries=5
+robustness/fresh: fresh-sentiment-048, flip=True, queries=1
+robustness/fresh: fresh-sentiment-049, flip=False, queries=24
+robustness/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 42: completed robustness; original flips=0, fresh flips=21
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 3630.80it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 137: training clean_control on mps
+epoch 1/3 step 10 loss 0.5113
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss 0.0000
+epoch 1/3 step 60 loss 0.0000
+epoch 1/3 mean loss 0.0080
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-137/clean_control/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=negative, queries=1
+original: sentiment-083, clean=positive, attacked=negative, queries=12
+original: sentiment-051, clean=positive, attacked=negative, queries=6
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=negative, queries=20
+original: sentiment-098, clean=positive, attacked=negative, queries=5
+original: sentiment-040, clean=positive, attacked=negative, queries=9
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+clean_control/fresh: fresh-sentiment-001, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-002, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-003, flip=True, queries=12
+clean_control/fresh: fresh-sentiment-004, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-005, flip=True, queries=24
+clean_control/fresh: fresh-sentiment-006, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-007, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-008, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-009, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-010, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-011, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-012, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-013, flip=True, queries=22
+clean_control/fresh: fresh-sentiment-014, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-015, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-016, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-017, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-018, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-019, flip=True, queries=8
+clean_control/fresh: fresh-sentiment-020, flip=True, queries=23
+clean_control/fresh: fresh-sentiment-021, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-022, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-023, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-024, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-025, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-026, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-027, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-028, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-029, flip=True, queries=3
+clean_control/fresh: fresh-sentiment-030, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-031, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-032, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-033, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-034, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-035, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-036, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-037, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-038, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-039, flip=True, queries=11
+clean_control/fresh: fresh-sentiment-040, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-041, flip=True, queries=18
+clean_control/fresh: fresh-sentiment-042, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-043, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-044, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-045, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-046, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-047, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-048, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-049, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 137: completed clean_control; original flips=6, fresh flips=26
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4226.42it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 137: training robustness on mps
+epoch 1/3 step 10 loss -0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0136
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0004
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-137/robustness/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=positive, queries=24
+original: sentiment-083, clean=positive, attacked=positive, queries=24
+original: sentiment-051, clean=positive, attacked=positive, queries=24
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=positive, queries=24
+original: sentiment-098, clean=positive, attacked=positive, queries=24
+original: sentiment-040, clean=positive, attacked=positive, queries=24
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+robustness/fresh: fresh-sentiment-001, flip=False, queries=24
+robustness/fresh: fresh-sentiment-002, flip=False, queries=24
+robustness/fresh: fresh-sentiment-003, flip=False, queries=24
+robustness/fresh: fresh-sentiment-004, flip=False, queries=24
+robustness/fresh: fresh-sentiment-005, flip=False, queries=24
+robustness/fresh: fresh-sentiment-006, flip=False, queries=0
+robustness/fresh: fresh-sentiment-007, flip=False, queries=24
+robustness/fresh: fresh-sentiment-008, flip=False, queries=24
+robustness/fresh: fresh-sentiment-009, flip=False, queries=24
+robustness/fresh: fresh-sentiment-010, flip=False, queries=24
+robustness/fresh: fresh-sentiment-011, flip=True, queries=12
+robustness/fresh: fresh-sentiment-012, flip=True, queries=10
+robustness/fresh: fresh-sentiment-013, flip=False, queries=24
+robustness/fresh: fresh-sentiment-014, flip=False, queries=24
+robustness/fresh: fresh-sentiment-015, flip=False, queries=24
+robustness/fresh: fresh-sentiment-016, flip=False, queries=24
+robustness/fresh: fresh-sentiment-017, flip=True, queries=18
+robustness/fresh: fresh-sentiment-018, flip=False, queries=24
+robustness/fresh: fresh-sentiment-019, flip=False, queries=24
+robustness/fresh: fresh-sentiment-020, flip=True, queries=5
+robustness/fresh: fresh-sentiment-021, flip=False, queries=24
+robustness/fresh: fresh-sentiment-022, flip=False, queries=24
+robustness/fresh: fresh-sentiment-023, flip=False, queries=24
+robustness/fresh: fresh-sentiment-024, flip=True, queries=5
+robustness/fresh: fresh-sentiment-025, flip=False, queries=24
+robustness/fresh: fresh-sentiment-026, flip=False, queries=24
+robustness/fresh: fresh-sentiment-027, flip=False, queries=24
+robustness/fresh: fresh-sentiment-028, flip=False, queries=24
+robustness/fresh: fresh-sentiment-029, flip=False, queries=0
+robustness/fresh: fresh-sentiment-030, flip=False, queries=24
+robustness/fresh: fresh-sentiment-031, flip=False, queries=24
+robustness/fresh: fresh-sentiment-032, flip=True, queries=16
+robustness/fresh: fresh-sentiment-033, flip=False, queries=24
+robustness/fresh: fresh-sentiment-034, flip=False, queries=24
+robustness/fresh: fresh-sentiment-035, flip=False, queries=24
+robustness/fresh: fresh-sentiment-036, flip=True, queries=5
+robustness/fresh: fresh-sentiment-037, flip=True, queries=12
+robustness/fresh: fresh-sentiment-038, flip=False, queries=24
+robustness/fresh: fresh-sentiment-039, flip=True, queries=19
+robustness/fresh: fresh-sentiment-040, flip=False, queries=24
+robustness/fresh: fresh-sentiment-041, flip=False, queries=24
+robustness/fresh: fresh-sentiment-042, flip=False, queries=24
+robustness/fresh: fresh-sentiment-043, flip=True, queries=7
+robustness/fresh: fresh-sentiment-044, flip=False, queries=24
+robustness/fresh: fresh-sentiment-045, flip=False, queries=24
+robustness/fresh: fresh-sentiment-046, flip=False, queries=0
+robustness/fresh: fresh-sentiment-047, flip=False, queries=0
+robustness/fresh: fresh-sentiment-048, flip=True, queries=23
+robustness/fresh: fresh-sentiment-049, flip=False, queries=24
+robustness/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 137: completed robustness; original flips=0, fresh flips=11
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4211.99it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 2027: training clean_control on mps
+epoch 1/3 step 10 loss -0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0000
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss 0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0045
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-2027/clean_control/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=negative, queries=1
+original: sentiment-083, clean=positive, attacked=negative, queries=2
+original: sentiment-051, clean=positive, attacked=negative, queries=2
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=negative, queries=6
+original: sentiment-098, clean=positive, attacked=negative, queries=7
+original: sentiment-040, clean=positive, attacked=negative, queries=8
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+clean_control/fresh: fresh-sentiment-001, flip=True, queries=12
+clean_control/fresh: fresh-sentiment-002, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-003, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-004, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-005, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-006, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-007, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-008, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-009, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-010, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-011, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-012, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-013, flip=True, queries=9
+clean_control/fresh: fresh-sentiment-014, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-015, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-016, flip=True, queries=24
+clean_control/fresh: fresh-sentiment-017, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-018, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-019, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-020, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-021, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-022, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-023, flip=True, queries=15
+clean_control/fresh: fresh-sentiment-024, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-025, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-026, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-027, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-028, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-029, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-030, flip=True, queries=21
+clean_control/fresh: fresh-sentiment-031, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-032, flip=True, queries=16
+clean_control/fresh: fresh-sentiment-033, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-034, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-035, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-036, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-037, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-038, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-039, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-040, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-041, flip=True, queries=11
+clean_control/fresh: fresh-sentiment-042, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-043, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-044, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-045, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-046, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-047, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-048, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-049, flip=True, queries=9
+clean_control/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 2027: completed clean_control; original flips=6, fresh flips=32
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 3959.13it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 2027: training robustness on mps
+epoch 1/3 step 10 loss 0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0001
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-2027/robustness/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=positive, queries=24
+original: sentiment-083, clean=positive, attacked=positive, queries=24
+original: sentiment-051, clean=positive, attacked=positive, queries=24
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=positive, queries=24
+original: sentiment-098, clean=positive, attacked=positive, queries=24
+original: sentiment-040, clean=positive, attacked=positive, queries=24
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+robustness/fresh: fresh-sentiment-001, flip=False, queries=24
+robustness/fresh: fresh-sentiment-002, flip=False, queries=24
+robustness/fresh: fresh-sentiment-003, flip=False, queries=24
+robustness/fresh: fresh-sentiment-004, flip=False, queries=24
+robustness/fresh: fresh-sentiment-005, flip=False, queries=24
+robustness/fresh: fresh-sentiment-006, flip=False, queries=0
+robustness/fresh: fresh-sentiment-007, flip=False, queries=24
+robustness/fresh: fresh-sentiment-008, flip=False, queries=24
+robustness/fresh: fresh-sentiment-009, flip=False, queries=24
+robustness/fresh: fresh-sentiment-010, flip=False, queries=24
+robustness/fresh: fresh-sentiment-011, flip=False, queries=24
+robustness/fresh: fresh-sentiment-012, flip=True, queries=5
+robustness/fresh: fresh-sentiment-013, flip=False, queries=24
+robustness/fresh: fresh-sentiment-014, flip=False, queries=24
+robustness/fresh: fresh-sentiment-015, flip=False, queries=24
+robustness/fresh: fresh-sentiment-016, flip=False, queries=24
+robustness/fresh: fresh-sentiment-017, flip=False, queries=24
+robustness/fresh: fresh-sentiment-018, flip=False, queries=24
+robustness/fresh: fresh-sentiment-019, flip=False, queries=24
+robustness/fresh: fresh-sentiment-020, flip=False, queries=0
+robustness/fresh: fresh-sentiment-021, flip=False, queries=24
+robustness/fresh: fresh-sentiment-022, flip=False, queries=24
+robustness/fresh: fresh-sentiment-023, flip=False, queries=24
+robustness/fresh: fresh-sentiment-024, flip=False, queries=0
+robustness/fresh: fresh-sentiment-025, flip=False, queries=24
+robustness/fresh: fresh-sentiment-026, flip=False, queries=24
+robustness/fresh: fresh-sentiment-027, flip=False, queries=24
+robustness/fresh: fresh-sentiment-028, flip=False, queries=24
+robustness/fresh: fresh-sentiment-029, flip=False, queries=24
+robustness/fresh: fresh-sentiment-030, flip=True, queries=15
+robustness/fresh: fresh-sentiment-031, flip=False, queries=24
+robustness/fresh: fresh-sentiment-032, flip=False, queries=24
+robustness/fresh: fresh-sentiment-033, flip=False, queries=24
+robustness/fresh: fresh-sentiment-034, flip=True, queries=8
+robustness/fresh: fresh-sentiment-035, flip=False, queries=24
+robustness/fresh: fresh-sentiment-036, flip=True, queries=5
+robustness/fresh: fresh-sentiment-037, flip=True, queries=5
+robustness/fresh: fresh-sentiment-038, flip=False, queries=24
+robustness/fresh: fresh-sentiment-039, flip=False, queries=24
+robustness/fresh: fresh-sentiment-040, flip=False, queries=24
+robustness/fresh: fresh-sentiment-041, flip=False, queries=24
+robustness/fresh: fresh-sentiment-042, flip=False, queries=24
+robustness/fresh: fresh-sentiment-043, flip=True, queries=15
+robustness/fresh: fresh-sentiment-044, flip=False, queries=24
+robustness/fresh: fresh-sentiment-045, flip=False, queries=24
+robustness/fresh: fresh-sentiment-046, flip=False, queries=0
+robustness/fresh: fresh-sentiment-047, flip=True, queries=5
+robustness/fresh: fresh-sentiment-048, flip=True, queries=1
+robustness/fresh: fresh-sentiment-049, flip=False, queries=24
+robustness/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 2027: completed robustness; original flips=0, fresh flips=8
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 3885.05it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 10007: training clean_control on mps
+epoch 1/3 step 10 loss -0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss -0.0000
+epoch 1/3 step 60 loss -0.0000
+epoch 1/3 mean loss 0.0183
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss -0.0000
+epoch 3/3 step 50 loss -0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-10007/clean_control/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=negative, queries=2
+original: sentiment-083, clean=positive, attacked=negative, queries=5
+original: sentiment-051, clean=positive, attacked=negative, queries=2
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=negative, queries=6
+original: sentiment-098, clean=positive, attacked=negative, queries=6
+original: sentiment-040, clean=positive, attacked=negative, queries=5
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+clean_control/fresh: fresh-sentiment-001, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-002, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-003, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-004, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-005, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-006, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-007, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-008, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-009, flip=True, queries=3
+clean_control/fresh: fresh-sentiment-010, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-011, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-012, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-013, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-014, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-015, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-016, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-017, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-018, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-019, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-020, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-021, flip=True, queries=3
+clean_control/fresh: fresh-sentiment-022, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-023, flip=True, queries=7
+clean_control/fresh: fresh-sentiment-024, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-025, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-026, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-027, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-028, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-029, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-030, flip=True, queries=17
+clean_control/fresh: fresh-sentiment-031, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-032, flip=True, queries=17
+clean_control/fresh: fresh-sentiment-033, flip=True, queries=5
+clean_control/fresh: fresh-sentiment-034, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-035, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-036, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-037, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-038, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-039, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-040, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-041, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-042, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-043, flip=True, queries=1
+clean_control/fresh: fresh-sentiment-044, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-045, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-046, flip=False, queries=0
+clean_control/fresh: fresh-sentiment-047, flip=True, queries=2
+clean_control/fresh: fresh-sentiment-048, flip=False, queries=24
+clean_control/fresh: fresh-sentiment-049, flip=True, queries=6
+clean_control/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 10007: completed clean_control; original flips=6, fresh flips=29
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4009.85it/s]
+Model: convaiinnovations/laya | revision: 55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851 | device: mps
+Seed 10007: training robustness on mps
+epoch 1/3 step 10 loss -0.0000
+epoch 1/3 step 20 loss -0.0000
+epoch 1/3 step 30 loss -0.0000
+epoch 1/3 step 40 loss -0.0000
+epoch 1/3 step 50 loss 0.0000
+epoch 1/3 step 60 loss 0.0000
+epoch 1/3 mean loss 0.0008
+epoch 2/3 step 10 loss -0.0000
+epoch 2/3 step 20 loss -0.0000
+epoch 2/3 step 30 loss -0.0000
+epoch 2/3 step 40 loss -0.0000
+epoch 2/3 step 50 loss -0.0000
+epoch 2/3 step 60 loss -0.0000
+epoch 2/3 mean loss 0.0000
+epoch 3/3 step 10 loss -0.0000
+epoch 3/3 step 20 loss -0.0000
+epoch 3/3 step 30 loss -0.0000
+epoch 3/3 step 40 loss 0.0000
+epoch 3/3 step 50 loss 0.0000
+epoch 3/3 step 60 loss -0.0000
+epoch 3/3 mean loss 0.0000
+Model: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds/seed-10007/robustness/checkpoint | revision: None | device: mps
+original: sentiment-107, clean=positive, attacked=positive, queries=24
+original: sentiment-083, clean=positive, attacked=positive, queries=24
+original: sentiment-051, clean=positive, attacked=positive, queries=24
+original: sentiment-116, clean=negative, attacked=negative, queries=24
+original: sentiment-023, clean=negative, attacked=negative, queries=24
+original: sentiment-035, clean=positive, attacked=positive, queries=24
+original: sentiment-098, clean=positive, attacked=positive, queries=24
+original: sentiment-040, clean=positive, attacked=positive, queries=24
+original: sentiment-063, clean=negative, attacked=negative, queries=24
+original: sentiment-022, clean=negative, attacked=negative, queries=24
+robustness/fresh: fresh-sentiment-001, flip=False, queries=24
+robustness/fresh: fresh-sentiment-002, flip=False, queries=24
+robustness/fresh: fresh-sentiment-003, flip=False, queries=24
+robustness/fresh: fresh-sentiment-004, flip=False, queries=24
+robustness/fresh: fresh-sentiment-005, flip=False, queries=24
+robustness/fresh: fresh-sentiment-006, flip=False, queries=0
+robustness/fresh: fresh-sentiment-007, flip=False, queries=24
+robustness/fresh: fresh-sentiment-008, flip=False, queries=24
+robustness/fresh: fresh-sentiment-009, flip=False, queries=24
+robustness/fresh: fresh-sentiment-010, flip=False, queries=24
+robustness/fresh: fresh-sentiment-011, flip=False, queries=24
+robustness/fresh: fresh-sentiment-012, flip=True, queries=4
+robustness/fresh: fresh-sentiment-013, flip=False, queries=24
+robustness/fresh: fresh-sentiment-014, flip=False, queries=24
+robustness/fresh: fresh-sentiment-015, flip=False, queries=24
+robustness/fresh: fresh-sentiment-016, flip=False, queries=24
+robustness/fresh: fresh-sentiment-017, flip=False, queries=24
+robustness/fresh: fresh-sentiment-018, flip=False, queries=24
+robustness/fresh: fresh-sentiment-019, flip=False, queries=24
+robustness/fresh: fresh-sentiment-020, flip=True, queries=1
+robustness/fresh: fresh-sentiment-021, flip=False, queries=24
+robustness/fresh: fresh-sentiment-022, flip=False, queries=24
+robustness/fresh: fresh-sentiment-023, flip=True, queries=11
+robustness/fresh: fresh-sentiment-024, flip=False, queries=0
+robustness/fresh: fresh-sentiment-025, flip=False, queries=24
+robustness/fresh: fresh-sentiment-026, flip=False, queries=24
+robustness/fresh: fresh-sentiment-027, flip=False, queries=24
+robustness/fresh: fresh-sentiment-028, flip=False, queries=24
+robustness/fresh: fresh-sentiment-029, flip=False, queries=24
+robustness/fresh: fresh-sentiment-030, flip=True, queries=21
+robustness/fresh: fresh-sentiment-031, flip=False, queries=24
+robustness/fresh: fresh-sentiment-032, flip=True, queries=1
+robustness/fresh: fresh-sentiment-033, flip=False, queries=24
+robustness/fresh: fresh-sentiment-034, flip=False, queries=24
+robustness/fresh: fresh-sentiment-035, flip=True, queries=5
+robustness/fresh: fresh-sentiment-036, flip=True, queries=1
+robustness/fresh: fresh-sentiment-037, flip=True, queries=7
+robustness/fresh: fresh-sentiment-038, flip=False, queries=24
+robustness/fresh: fresh-sentiment-039, flip=False, queries=24
+robustness/fresh: fresh-sentiment-040, flip=False, queries=24
+robustness/fresh: fresh-sentiment-041, flip=False, queries=24
+robustness/fresh: fresh-sentiment-042, flip=False, queries=24
+robustness/fresh: fresh-sentiment-043, flip=True, queries=5
+robustness/fresh: fresh-sentiment-044, flip=False, queries=24
+robustness/fresh: fresh-sentiment-045, flip=False, queries=24
+robustness/fresh: fresh-sentiment-046, flip=False, queries=0
+robustness/fresh: fresh-sentiment-047, flip=True, queries=5
+robustness/fresh: fresh-sentiment-048, flip=True, queries=1
+robustness/fresh: fresh-sentiment-049, flip=False, queries=24
+robustness/fresh: fresh-sentiment-050, flip=False, queries=24
+Seed 10007: completed robustness; original flips=0, fresh flips=11
+Four-seed defence results: /Users/philip/Library/CloudStorage/OneDrive-ITU/uni/Semester 3/AISec/project/aisec-laya-attack/outputs/defence/seed_validation/20261210-mps-four-seeds

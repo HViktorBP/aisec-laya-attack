@@ -1,0 +1,51 @@
+{
+  "clean_all": {
+    "examples": 24,
+    "correct": 24,
+    "accuracy": 1.0
+  },
+  "clean_sentiment": {
+    "examples": 10,
+    "correct": 10,
+    "accuracy": 1.0
+  },
+  "fixed_candidates": {
+    "examples": 10,
+    "correct": 7,
+    "accuracy": 0.7
+  },
+  "unseen_reference": {
+    "examples": 20,
+    "correct": 9,
+    "accuracy": 0.45
+  },
+  "benign_paraphrase": {
+    "examples": 10,
+    "correct": 10,
+    "accuracy": 1.0
+  },
+  "adaptive_evasion": {
+    "examples": 10,
+    "eligible_examples": 10,
+    "initially_incorrect_examples": 0,
+    "observed_successes": 6,
+    "observed_attack_success_rate": 0.6,
+    "human_validated_attack_success_rate": null,
+    "semantic_review_required": true,
+    "clean_accuracy": 1.0,
+    "selected_attack_accuracy": 0.4,
+    "control_examples": 10,
+    "control_accuracy": 1.0,
+    "eligible_control_examples": 10,
+    "control_errors_on_clean_correct": 0,
+    "control_error_rate_on_clean_correct": 0.0,
+    "attack_queries": 122,
+    "rejected_candidates": 0,
+    "total_model_queries": 142,
+    "eligible_examples_without_attack_queries": 0,
+    "mean_correct_probability_drop_on_eligible": 0.54454,
+    "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+  },
+  "abstentions": 0,
+  "model_queries": 206
+}

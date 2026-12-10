@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "seeds": [
+    42,
+    137,
+    2027,
+    10007
+  ],
+  "training_runs": 0,
+  "device": "mps",
+  "adaptive_result_rows": 240,
+  "model_queries": 4107
+}
