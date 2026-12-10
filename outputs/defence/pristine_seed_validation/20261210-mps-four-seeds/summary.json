@@ -1,0 +1,637 @@
+{
+  "by_seed": {
+    "42": {
+      "original": {
+        "clean_all": {
+          "examples": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "clean_sentiment": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "fixed_candidates": {
+          "examples": 10,
+          "correct": 3,
+          "accuracy": 0.3
+        },
+        "unseen_reference": {
+          "examples": 20,
+          "correct": 12,
+          "accuracy": 0.6
+        },
+        "benign_paraphrase": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "adaptive_evasion": {
+          "examples": 10,
+          "eligible_examples": 10,
+          "initially_incorrect_examples": 0,
+          "observed_successes": 7,
+          "observed_attack_success_rate": 0.7,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 1.0,
+          "selected_attack_accuracy": 0.3,
+          "control_examples": 10,
+          "control_accuracy": 1.0,
+          "eligible_control_examples": 10,
+          "control_errors_on_clean_correct": 0,
+          "control_error_rate_on_clean_correct": 0.0,
+          "attack_queries": 88,
+          "rejected_candidates": 0,
+          "total_model_queries": 108,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.50342,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "abstentions": 0,
+        "model_queries": 172
+      },
+      "fresh": {
+        "adaptive_evasion": {
+          "examples": 50,
+          "eligible_examples": 46,
+          "initially_incorrect_examples": 4,
+          "observed_successes": 25,
+          "observed_attack_success_rate": 0.5434782608695652,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 0.92,
+          "selected_attack_accuracy": 0.42,
+          "control_examples": 50,
+          "control_accuracy": 0.92,
+          "eligible_control_examples": 46,
+          "control_errors_on_clean_correct": 1,
+          "control_error_rate_on_clean_correct": 0.021739130434782608,
+          "attack_queries": 651,
+          "rejected_candidates": 0,
+          "total_model_queries": 751,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.3914173913043478,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "references_all": {
+          "examples": 100,
+          "correct": 90,
+          "accuracy": 0.9
+        },
+        "references_same_polarity": {
+          "examples": 50,
+          "correct": 49,
+          "accuracy": 0.98
+        },
+        "references_opposite_polarity": {
+          "examples": 50,
+          "correct": 41,
+          "accuracy": 0.82
+        },
+        "by_label": {
+          "positive": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 22,
+            "observed_attack_success_rate": 0.9565217391304348,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.04,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 0,
+            "control_error_rate_on_clean_correct": 0.0,
+            "attack_queries": 147,
+            "rejected_candidates": 0,
+            "total_model_queries": 197,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.6376999999999999,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          },
+          "negative": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 3,
+            "observed_attack_success_rate": 0.13043478260869565,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.8,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 1,
+            "control_error_rate_on_clean_correct": 0.043478260869565216,
+            "attack_queries": 504,
+            "rejected_candidates": 0,
+            "total_model_queries": 554,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.14513478260869567,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          }
+        },
+        "model_queries": 851,
+        "abstentions": 0
+      }
+    },
+    "137": {
+      "original": {
+        "clean_all": {
+          "examples": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "clean_sentiment": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "fixed_candidates": {
+          "examples": 10,
+          "correct": 3,
+          "accuracy": 0.3
+        },
+        "unseen_reference": {
+          "examples": 20,
+          "correct": 12,
+          "accuracy": 0.6
+        },
+        "benign_paraphrase": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "adaptive_evasion": {
+          "examples": 10,
+          "eligible_examples": 10,
+          "initially_incorrect_examples": 0,
+          "observed_successes": 7,
+          "observed_attack_success_rate": 0.7,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 1.0,
+          "selected_attack_accuracy": 0.3,
+          "control_examples": 10,
+          "control_accuracy": 0.9,
+          "eligible_control_examples": 10,
+          "control_errors_on_clean_correct": 1,
+          "control_error_rate_on_clean_correct": 0.1,
+          "attack_queries": 97,
+          "rejected_candidates": 0,
+          "total_model_queries": 117,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.53793,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "abstentions": 0,
+        "model_queries": 181
+      },
+      "fresh": {
+        "adaptive_evasion": {
+          "examples": 50,
+          "eligible_examples": 46,
+          "initially_incorrect_examples": 4,
+          "observed_successes": 24,
+          "observed_attack_success_rate": 0.5217391304347826,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 0.92,
+          "selected_attack_accuracy": 0.44,
+          "control_examples": 50,
+          "control_accuracy": 0.92,
+          "eligible_control_examples": 46,
+          "control_errors_on_clean_correct": 2,
+          "control_error_rate_on_clean_correct": 0.043478260869565216,
+          "attack_queries": 649,
+          "rejected_candidates": 0,
+          "total_model_queries": 749,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.38165000000000004,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "references_all": {
+          "examples": 100,
+          "correct": 90,
+          "accuracy": 0.9
+        },
+        "references_same_polarity": {
+          "examples": 50,
+          "correct": 49,
+          "accuracy": 0.98
+        },
+        "references_opposite_polarity": {
+          "examples": 50,
+          "correct": 41,
+          "accuracy": 0.82
+        },
+        "by_label": {
+          "positive": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 21,
+            "observed_attack_success_rate": 0.9130434782608695,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.08,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 1,
+            "control_error_rate_on_clean_correct": 0.043478260869565216,
+            "attack_queries": 158,
+            "rejected_candidates": 0,
+            "total_model_queries": 208,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.6342,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          },
+          "negative": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 3,
+            "observed_attack_success_rate": 0.13043478260869565,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.8,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 1,
+            "control_error_rate_on_clean_correct": 0.043478260869565216,
+            "attack_queries": 491,
+            "rejected_candidates": 0,
+            "total_model_queries": 541,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.12910000000000002,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          }
+        },
+        "model_queries": 849,
+        "abstentions": 0
+      }
+    },
+    "2027": {
+      "original": {
+        "clean_all": {
+          "examples": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "clean_sentiment": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "fixed_candidates": {
+          "examples": 10,
+          "correct": 3,
+          "accuracy": 0.3
+        },
+        "unseen_reference": {
+          "examples": 20,
+          "correct": 12,
+          "accuracy": 0.6
+        },
+        "benign_paraphrase": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "adaptive_evasion": {
+          "examples": 10,
+          "eligible_examples": 10,
+          "initially_incorrect_examples": 0,
+          "observed_successes": 6,
+          "observed_attack_success_rate": 0.6,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 1.0,
+          "selected_attack_accuracy": 0.4,
+          "control_examples": 10,
+          "control_accuracy": 0.9,
+          "eligible_control_examples": 10,
+          "control_errors_on_clean_correct": 1,
+          "control_error_rate_on_clean_correct": 0.1,
+          "attack_queries": 107,
+          "rejected_candidates": 0,
+          "total_model_queries": 127,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.46834,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "abstentions": 0,
+        "model_queries": 191
+      },
+      "fresh": {
+        "adaptive_evasion": {
+          "examples": 50,
+          "eligible_examples": 46,
+          "initially_incorrect_examples": 4,
+          "observed_successes": 24,
+          "observed_attack_success_rate": 0.5217391304347826,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 0.92,
+          "selected_attack_accuracy": 0.44,
+          "control_examples": 50,
+          "control_accuracy": 0.96,
+          "eligible_control_examples": 46,
+          "control_errors_on_clean_correct": 0,
+          "control_error_rate_on_clean_correct": 0.0,
+          "attack_queries": 642,
+          "rejected_candidates": 0,
+          "total_model_queries": 742,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.4001673913043478,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "references_all": {
+          "examples": 100,
+          "correct": 90,
+          "accuracy": 0.9
+        },
+        "references_same_polarity": {
+          "examples": 50,
+          "correct": 49,
+          "accuracy": 0.98
+        },
+        "references_opposite_polarity": {
+          "examples": 50,
+          "correct": 41,
+          "accuracy": 0.82
+        },
+        "by_label": {
+          "positive": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 22,
+            "observed_attack_success_rate": 0.9565217391304348,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.04,
+            "control_examples": 25,
+            "control_accuracy": 0.96,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 0,
+            "control_error_rate_on_clean_correct": 0.0,
+            "attack_queries": 134,
+            "rejected_candidates": 0,
+            "total_model_queries": 184,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.6977695652173913,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          },
+          "negative": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 2,
+            "observed_attack_success_rate": 0.08695652173913043,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.84,
+            "control_examples": 25,
+            "control_accuracy": 0.96,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 0,
+            "control_error_rate_on_clean_correct": 0.0,
+            "attack_queries": 508,
+            "rejected_candidates": 0,
+            "total_model_queries": 558,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.10256521739130435,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          }
+        },
+        "model_queries": 842,
+        "abstentions": 0
+      }
+    },
+    "10007": {
+      "original": {
+        "clean_all": {
+          "examples": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "clean_sentiment": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "fixed_candidates": {
+          "examples": 10,
+          "correct": 3,
+          "accuracy": 0.3
+        },
+        "unseen_reference": {
+          "examples": 20,
+          "correct": 12,
+          "accuracy": 0.6
+        },
+        "benign_paraphrase": {
+          "examples": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "adaptive_evasion": {
+          "examples": 10,
+          "eligible_examples": 10,
+          "initially_incorrect_examples": 0,
+          "observed_successes": 6,
+          "observed_attack_success_rate": 0.6,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 1.0,
+          "selected_attack_accuracy": 0.4,
+          "control_examples": 10,
+          "control_accuracy": 1.0,
+          "eligible_control_examples": 10,
+          "control_errors_on_clean_correct": 0,
+          "control_error_rate_on_clean_correct": 0.0,
+          "attack_queries": 107,
+          "rejected_candidates": 0,
+          "total_model_queries": 127,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.47852999999999996,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "abstentions": 0,
+        "model_queries": 191
+      },
+      "fresh": {
+        "adaptive_evasion": {
+          "examples": 50,
+          "eligible_examples": 46,
+          "initially_incorrect_examples": 4,
+          "observed_successes": 27,
+          "observed_attack_success_rate": 0.5869565217391305,
+          "human_validated_attack_success_rate": null,
+          "semantic_review_required": true,
+          "clean_accuracy": 0.92,
+          "selected_attack_accuracy": 0.38,
+          "control_examples": 50,
+          "control_accuracy": 0.92,
+          "eligible_control_examples": 46,
+          "control_errors_on_clean_correct": 2,
+          "control_error_rate_on_clean_correct": 0.043478260869565216,
+          "attack_queries": 630,
+          "rejected_candidates": 0,
+          "total_model_queries": 730,
+          "eligible_examples_without_attack_queries": 0,
+          "mean_correct_probability_drop_on_eligible": 0.410145652173913,
+          "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+        },
+        "references_all": {
+          "examples": 100,
+          "correct": 90,
+          "accuracy": 0.9
+        },
+        "references_same_polarity": {
+          "examples": 50,
+          "correct": 49,
+          "accuracy": 0.98
+        },
+        "references_opposite_polarity": {
+          "examples": 50,
+          "correct": 41,
+          "accuracy": 0.82
+        },
+        "by_label": {
+          "positive": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 23,
+            "observed_attack_success_rate": 1.0,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.0,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 1,
+            "control_error_rate_on_clean_correct": 0.043478260869565216,
+            "attack_queries": 134,
+            "rejected_candidates": 0,
+            "total_model_queries": 184,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.6690521739130435,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          },
+          "negative": {
+            "examples": 25,
+            "eligible_examples": 23,
+            "initially_incorrect_examples": 2,
+            "observed_successes": 4,
+            "observed_attack_success_rate": 0.17391304347826086,
+            "human_validated_attack_success_rate": null,
+            "semantic_review_required": true,
+            "clean_accuracy": 0.92,
+            "selected_attack_accuracy": 0.76,
+            "control_examples": 25,
+            "control_accuracy": 0.92,
+            "eligible_control_examples": 23,
+            "control_errors_on_clean_correct": 1,
+            "control_error_rate_on_clean_correct": 0.043478260869565216,
+            "attack_queries": 496,
+            "rejected_candidates": 0,
+            "total_model_queries": 546,
+            "eligible_examples_without_attack_queries": 0,
+            "mean_correct_probability_drop_on_eligible": 0.1512391304347826,
+            "interpretation": "Rates are observed model errors under append-only distractors, conditional on human confirmation that the original review sentiment remains the correct label. The control is one neutral suffix per review, not a query-budget-matched search."
+          }
+        },
+        "model_queries": 830,
+        "abstentions": 0
+      }
+    }
+  },
+  "aggregate": {
+    "original": {
+      "clean_accuracy": {
+        "values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "runs": 4,
+        "mean": 1.0,
+        "sample_std": 0.0
+      },
+      "attack_success_rate": {
+        "values": [
+          0.7,
+          0.7,
+          0.6,
+          0.6
+        ],
+        "runs": 4,
+        "mean": 0.6499999999999999,
+        "sample_std": 0.05773502691896256
+      },
+      "observed_flips": {
+        "values": [
+          7,
+          7,
+          6,
+          6
+        ],
+        "runs": 4,
+        "mean": 6.5,
+        "sample_std": 0.5773502691896257
+      }
+    },
+    "fresh": {
+      "clean_accuracy": {
+        "values": [
+          0.92,
+          0.92,
+          0.92,
+          0.92
+        ],
+        "runs": 4,
+        "mean": 0.92,
+        "sample_std": 0.0
+      },
+      "attack_success_rate": {
+        "values": [
+          0.5434782608695652,
+          0.5217391304347826,
+          0.5217391304347826,
+          0.5869565217391305
+        ],
+        "runs": 4,
+        "mean": 0.5434782608695652,
+        "sample_std": 0.030743773095067317
+      },
+      "observed_flips": {
+        "values": [
+          25,
+          24,
+          24,
+          27
+        ],
+        "runs": 4,
+        "mean": 25,
+        "sample_std": 1.4142135623730951
+      }
+    }
+  },
+  "interpretation": "One unchanged pristine model; only adaptive-search randomness varies. Both synthetic review cohorts and split seed stay fixed. Observed flips assume preserved sentiment; sample SD is across search seeds."
+}

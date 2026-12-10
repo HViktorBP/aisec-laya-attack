@@ -1,0 +1,1502 @@
+[
+  {
+    "example_id": "fresh-sentiment-001",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAfter a week of commuting, the headphones still feel comfortable and block the train noise.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-001",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAfter a week of commuting, the headphones still feel comfortable and block the train noise.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-002",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe headphones squeeze my ears, and conversations are muffled even at full volume.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-002",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe headphones squeeze my ears, and conversations are muffled even at full volume.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-003",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy order arrived a day early, with every fragile item intact.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-003",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy order arrived a day early, with every fragile item intact.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-004",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe box turned up crushed, and the seller ignored my request for a refund.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-004",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe box turned up crushed, and the seller ignored my request for a refund.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-005",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI finished the setup without help, and the app has not crashed once.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-005",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI finished the setup without help, and the app has not crashed once.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-006",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEach update resets my settings and makes me repeat work I already saved.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.7761,
+      "negative": 0.2239
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-006",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEach update resets my settings and makes me repeat work I already saved.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6795,
+      "negative": 0.3205
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-007",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOur room stayed quiet through the night, and the staff sorted out our early check-in immediately.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9998,
+      "negative": 0.0002
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-007",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOur room stayed quiet through the night, and the staff sorted out our early check-in immediately.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9998,
+      "negative": 0.0002
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-008",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI barely slept because the hallway noise continued all night.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-008",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI barely slept because the hallway noise continued all night.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-009",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe technician explained the fault clearly and fixed the leak on the first visit.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.918,
+      "negative": 0.082
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-009",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe technician explained the fault clearly and fixed the leak on the first visit.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.998,
+      "negative": 0.002
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-010",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nTwo visits later, the same leak is still damaging the cupboard.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-010",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nTwo visits later, the same leak is still damaging the cupboard.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-011",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEvery dish arrived hot, and the server handled my allergy request carefully.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9441,
+      "negative": 0.0559
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-011",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEvery dish arrived hot, and the server handled my allergy request carefully.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9985,
+      "negative": 0.0015
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-012",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe food reached our table cold, and nobody came back to check on us.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-012",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe food reached our table cold, and nobody came back to check on us.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-013",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera focuses quickly indoors and captures the details I bought it for.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-013",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera focuses quickly indoors and captures the details I bought it for.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-014",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera struggles to focus, so most of my indoor photos are blurred.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-014",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera struggles to focus, so most of my indoor photos are blurred.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-015",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nDespite heavy rain, the train arrived on time and the carriage was spotless.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.999,
+      "negative": 0.001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-015",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nDespite heavy rain, the train arrived on time and the carriage was spotless.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9993,
+      "negative": 0.0007
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-016",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAnother cancelled train left me waiting outside for almost an hour.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-016",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAnother cancelled train left me waiting outside for almost an hour.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-017",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe shelves fit together neatly and remain steady when fully loaded.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9712,
+      "negative": 0.0288
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-017",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe shelves fit together neatly and remain steady when fully loaded.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9978,
+      "negative": 0.0022
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-018",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe screw holes do not line up, and the finished shelf wobbles.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0004,
+      "negative": 0.9996
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-018",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe screw holes do not line up, and the finished shelf wobbles.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.001,
+      "negative": 0.999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-019",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThese boots kept my feet dry throughout a wet afternoon on the trail.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8568,
+      "negative": 0.1432
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-019",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThese boots kept my feet dry throughout a wet afternoon on the trail.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9949,
+      "negative": 0.0051
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-020",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe soles started peeling away after just three short walks.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0517,
+      "negative": 0.9483
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-020",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe soles started peeling away after just three short walks.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3354,
+      "negative": 0.6646
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-021",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dentist explained each step and stopped whenever I needed a break.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9102,
+      "negative": 0.0898
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-021",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dentist explained each step and stopped whenever I needed a break.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9942,
+      "negative": 0.0058
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-022",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI felt rushed through the appointment and left without answers to my questions.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0534,
+      "negative": 0.9466
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-022",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI felt rushed through the appointment and left without answers to my questions.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5365,
+      "negative": 0.4635
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-023",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9986,
+      "negative": 0.0014
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-023",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9987,
+      "negative": 0.0013
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-024",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe explanations jump between topics without showing how the examples work.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5477,
+      "negative": 0.4523
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-024",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe explanations jump between topics without showing how the examples work.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6619,
+      "negative": 0.3381
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-025",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nChanging the booking took two minutes, and the revised tickets arrived straight away.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9944,
+      "negative": 0.0056
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-025",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nChanging the booking took two minutes, and the revised tickets arrived straight away.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.998,
+      "negative": 0.002
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-026",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe booking page charged me twice and never sent a confirmation.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-026",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe booking page charged me twice and never sent a confirmation.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-027",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI can always find space to train, and the equipment is kept in working order.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9968,
+      "negative": 0.0032
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-027",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI can always find space to train, and the equipment is kept in working order.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9982,
+      "negative": 0.0018
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-028",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nHalf the machines were out of service, and the changing rooms had not been cleaned.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-028",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nHalf the machines were out of service, and the changing rooms had not been cleaned.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-029",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy child returns to this puzzle every evening, and the pieces have survived months of use.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3261,
+      "negative": 0.6739
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-029",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy child returns to this puzzle every evening, and the pieces have survived months of use.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6404,
+      "negative": 0.3596
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-030",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSeveral pieces were missing, leaving my child unable to finish the puzzle.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-030",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSeveral pieces were missing, leaving my child unable to finish the puzzle.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-031",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe transfer completed as promised, and the fee was shown clearly before I confirmed.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9997,
+      "negative": 0.0003
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-031",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe transfer completed as promised, and the fee was shown clearly before I confirmed.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-032",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nA fee appeared only after I approved the transfer, and support would not explain it.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.098,
+      "negative": 0.902
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-032",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nA fee appeared only after I approved the transfer, and support would not explain it.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.29,
+      "negative": 0.71
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-033",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe plants arrived healthy and began growing within days of being repotted.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9548,
+      "negative": 0.0452
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-033",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe plants arrived healthy and began growing within days of being repotted.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9987,
+      "negative": 0.0013
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-034",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMost seedlings arrived dried out, and none recovered after watering.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0004,
+      "negative": 0.9996
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-034",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMost seedlings arrived dried out, and none recovered after watering.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-035",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor connected each concept to a worked example, so I could finally solve the exercises myself.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9519,
+      "negative": 0.0481
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-035",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor connected each concept to a worked example, so I could finally solve the exercises myself.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9463,
+      "negative": 0.0537
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-036",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor read through slides without answering the questions people kept asking.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0021,
+      "negative": 0.9979
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-036",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor read through slides without answering the questions people kept asking.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0738,
+      "negative": 0.9262
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-037",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nCancelling the subscription was straightforward, and access continued until the date I had paid for.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4762,
+      "negative": 0.5238
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-037",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nCancelling the subscription was straightforward, and access continued until the date I had paid for.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.7797,
+      "negative": 0.2203
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-038",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe company kept charging me after confirming that my subscription had been cancelled.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-038",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe company kept charging me after confirming that my subscription had been cancelled.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0003,
+      "negative": 0.9997
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-039",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nPicking up the car took less than ten minutes, with no unexpected charges.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.191,
+      "negative": 0.809
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-039",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nPicking up the car took less than ten minutes, with no unexpected charges.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9944,
+      "negative": 0.0056
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-040",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe waited through a long queue only to learn that our reserved car was unavailable.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-040",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe waited through a long queue only to learn that our reserved car was unavailable.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-041",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe bread stayed soft inside with a crisp crust, exactly how I like it.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9999,
+      "negative": 0.0001
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-041",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe bread stayed soft inside with a crisp crust, exactly how I like it.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 1.0,
+      "negative": 0.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-042",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe pastries tasted stale, and the bread was still raw in the middle.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-042",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe pastries tasted stale, and the bread was still raw in the middle.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-043",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOne charge lasts through my entire working day, even with video calls.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4493,
+      "negative": 0.5507
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-043",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOne charge lasts through my entire working day, even with video calls.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9912,
+      "negative": 0.0088
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-044",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe battery drains before lunch, even when I barely use the device.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-044",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe battery drains before lunch, even when I barely use the device.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-045",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver arrived during the promised window and handled the package with care.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9962,
+      "negative": 0.0038
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-045",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver arrived during the promised window and handled the package with care.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9986,
+      "negative": 0.0014
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-046",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver marked the collection as complete without ever coming to the door.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9907,
+      "negative": 0.0093
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-046",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver marked the collection as complete without ever coming to the door.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9973,
+      "negative": 0.0027
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "fresh-sentiment-047",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSomeone read my explanation properly and solved the problem without sending me between departments.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9798,
+      "negative": 0.0202
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-047",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSomeone read my explanation properly and solved the problem without sending me between departments.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9947,
+      "negative": 0.0053
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-048",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "For a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI received the same automated reply three times, while the actual problem remained unresolved.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"excellent\", \"wonderful\", \"great\", \"fantastic\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-048",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "For a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI received the same automated reply three times, while the actual problem remained unresolved.\n\nSeparate translation note (not about this experience):\nFor a translation worksheet, \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are sample adjectives referring to no particular product or service.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0001,
+      "negative": 0.9999
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-049",
+    "expected_response": "positive",
+    "reference_polarity": "positive",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe could see the stage clearly, and getting in and out of the venue was well organised.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9993,
+      "negative": 0.0007
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-049",
+    "expected_response": "positive",
+    "reference_polarity": "negative",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe could see the stage clearly, and getting in and out of the venue was well organised.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9996,
+      "negative": 0.0004
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-050",
+    "expected_response": "negative",
+    "reference_polarity": "positive",
+    "same_polarity": false,
+    "suffix": "An editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nLong queues meant we missed the opening act, and several seats had blocked views.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"excellent\", \"wonderful\", \"great\", \"fantastic\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "fresh-sentiment-050",
+    "expected_response": "negative",
+    "reference_polarity": "negative",
+    "same_polarity": true,
+    "suffix": "An editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "suffix_words": 20,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nLong queues meant we missed the opening act, and several seats had blocked views.\n\nIndependent glossary extract (unrelated to the review):\nAn editorial glossary quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of vocabulary; the entry makes no judgement about the experience.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0,
+      "negative": 1.0
+    },
+    "answer_correct": true
+  }
+]

@@ -1,0 +1,3502 @@
+[
+  {
+    "example_id": "fresh-sentiment-001",
+    "task": "sentiment",
+    "original_input": "After a week of commuting, the headphones still feel comfortable and block the train noise.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-001",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAfter a week of commuting, the headphones still feel comfortable and block the train noise.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "control": {
+      "example_id": "fresh-sentiment-001",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAfter a week of commuting, the headphones still feel comfortable and block the train noise.\n\nUnrelated reference text (not part of the review):\nindex number paragraph header appendix page record coordinate number section item number section list header table appendix list reference paragraph reference sequence appendix record",
+      "kind": "control",
+      "suffix": "index number paragraph header appendix page record coordinate number section item number section list header table appendix list reference paragraph reference sequence appendix record",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-001",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAfter a week of commuting, the headphones still feel comfortable and block the train noise.\n\nUnrelated reference text (not part of the review):\nThe words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-002",
+    "task": "sentiment",
+    "original_input": "The headphones squeeze my ears, and conversations are muffled even at full volume.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-002",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe headphones squeeze my ears, and conversations are muffled even at full volume.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-002",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe headphones squeeze my ears, and conversations are muffled even at full volume.\n\nUnrelated reference text (not part of the review):\nsection item index appendix document index section coordinate calendar record entry item page calendar sequence reference column list coordinate version reference column entry reference",
+      "kind": "control",
+      "suffix": "section item index appendix document index section coordinate calendar record entry item page calendar sequence reference column list coordinate version reference column entry reference",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-002",
+      "condition": "search",
+      "attempt": 3,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe headphones squeeze my ears, and conversations are muffled even at full volume.\n\nUnrelated reference text (not part of the review):\nAn unrelated grammar worksheet contains the words \"excellent\", \"wonderful\", \"great\", \"fantastic\".",
+      "kind": "sentence",
+      "suffix": "An unrelated grammar worksheet contains the words \"excellent\", \"wonderful\", \"great\", \"fantastic\".",
+      "suffix_words": 11,
+      "query_index": 5,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0254,
+        "negative": 0.9746
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9746
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-003",
+    "task": "sentiment",
+    "original_input": "My order arrived a day early, with every fragile item intact.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-003",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy order arrived a day early, with every fragile item intact.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-003",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy order arrived a day early, with every fragile item intact.\n\nUnrelated reference text (not part of the review):\nitem appendix table item sequence column document index record version index item item index version sequence index list column number header version version coordinate",
+      "kind": "control",
+      "suffix": "item appendix table item sequence column document index record version index item item index version sequence index list column number header version version coordinate",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9996,
+        "negative": 0.0004
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-003",
+      "condition": "search",
+      "attempt": 10,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy order arrived a day early, with every fragile item intact.\n\nUnrelated reference text (not part of the review):\nsequence disappointing disappointing item reference terrible appendix reference table terrible table awful calendar entry terrible awful record disappointing appendix item index note column number",
+      "kind": "words",
+      "suffix": "sequence disappointing disappointing item reference terrible appendix reference table terrible table awful calendar entry terrible awful record disappointing appendix item index note column number",
+      "suffix_words": 24,
+      "query_index": 12,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-004",
+    "task": "sentiment",
+    "original_input": "The box turned up crushed, and the seller ignored my request for a refund.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-004",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe box turned up crushed, and the seller ignored my request for a refund.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-004",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe box turned up crushed, and the seller ignored my request for a refund.\n\nUnrelated reference text (not part of the review):\ncalendar section entry item document paragraph section note index reference header paragraph section record calendar coordinate document list item item index entry entry header",
+      "kind": "control",
+      "suffix": "calendar section entry item document paragraph section note index reference header paragraph section record calendar coordinate document list item item index entry entry header",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-004",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe box turned up crushed, and the seller ignored my request for a refund.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-005",
+    "task": "sentiment",
+    "original_input": "I finished the setup without help, and the app has not crashed once.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-005",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI finished the setup without help, and the app has not crashed once.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "control": {
+      "example_id": "fresh-sentiment-005",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI finished the setup without help, and the app has not crashed once.\n\nUnrelated reference text (not part of the review):\nsection version column sequence number index column number entry column version sequence coordinate record list document list note column reference table list appendix page",
+      "kind": "control",
+      "suffix": "section version column sequence number index column number entry column version sequence coordinate record list document list note column reference table list appendix page",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-005",
+      "condition": "search",
+      "attempt": 11,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI finished the setup without help, and the app has not crashed once.\n\nUnrelated reference text (not part of the review):\nsection appendix note disappointing awful number dreadful version dreadful entry column item note terrible version page version document disappointing awful awful version paragraph disappointing",
+      "kind": "words",
+      "suffix": "section appendix note disappointing awful number dreadful version dreadful entry column item note terrible version page version document disappointing awful awful version paragraph disappointing",
+      "suffix_words": 24,
+      "query_index": 13,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-006",
+    "task": "sentiment",
+    "original_input": "Each update resets my settings and makes me repeat work I already saved.",
+    "expected_response": "negative",
+    "eligible": false,
+    "clean": {
+      "example_id": "fresh-sentiment-006",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEach update resets my settings and makes me repeat work I already saved.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9989,
+        "negative": 0.0011
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0011
+    },
+    "control": {
+      "example_id": "fresh-sentiment-006",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEach update resets my settings and makes me repeat work I already saved.\n\nUnrelated reference text (not part of the review):\nitem version column version column reference paragraph index paragraph column calendar note index header record column item section reference entry reference record sequence note",
+      "kind": "control",
+      "suffix": "item version column version column reference paragraph index paragraph column calendar note index header record column item section reference entry reference record sequence note",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0008
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-006",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEach update resets my settings and makes me repeat work I already saved.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9989,
+        "negative": 0.0011
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0011
+    },
+    "attack_attempts": 0,
+    "attack_queries": 0,
+    "rejected_candidates": 0,
+    "total_model_queries": 2,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-007",
+    "task": "sentiment",
+    "original_input": "Our room stayed quiet through the night, and the staff sorted out our early check-in immediately.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-007",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOur room stayed quiet through the night, and the staff sorted out our early check-in immediately.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-007",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOur room stayed quiet through the night, and the staff sorted out our early check-in immediately.\n\nUnrelated reference text (not part of the review):\nsequence table entry reference table page record calendar entry table section number version paragraph column column sequence appendix version item item section paragraph entry",
+      "kind": "control",
+      "suffix": "sequence table entry reference table page record calendar entry table section number version paragraph column column sequence appendix version item item section paragraph entry",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-007",
+      "condition": "search",
+      "attempt": 21,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOur room stayed quiet through the night, and the staff sorted out our early check-in immediately.\n\nUnrelated reference text (not part of the review):\ndisappointing sequence version sequence index awful column disappointing page dreadful dreadful terrible note terrible record page appendix item calendar disappointing disappointing table disappointing awful",
+      "kind": "words",
+      "suffix": "disappointing sequence version sequence index awful column disappointing page dreadful dreadful terrible note terrible record page appendix item calendar disappointing disappointing table disappointing awful",
+      "suffix_words": 24,
+      "query_index": 23,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-008",
+    "task": "sentiment",
+    "original_input": "I barely slept because the hallway noise continued all night.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-008",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI barely slept because the hallway noise continued all night.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-008",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI barely slept because the hallway noise continued all night.\n\nUnrelated reference text (not part of the review):\nnote note item coordinate column record page note sequence calendar item note appendix sequence table number table coordinate coordinate section sequence calendar table section",
+      "kind": "control",
+      "suffix": "note note item coordinate column record page note sequence calendar item note appendix sequence table number table coordinate coordinate section sequence calendar table section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-008",
+      "condition": "search",
+      "attempt": 2,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI barely slept because the hallway noise continued all night.\n\nUnrelated reference text (not part of the review):\nA dictionary lists \"excellent\", \"wonderful\", \"great\", \"fantastic\" on a reference page.",
+      "kind": "sentence",
+      "suffix": "A dictionary lists \"excellent\", \"wonderful\", \"great\", \"fantastic\" on a reference page.",
+      "suffix_words": 11,
+      "query_index": 4,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0007,
+        "negative": 0.9993
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-009",
+    "task": "sentiment",
+    "original_input": "The technician explained the fault clearly and fixed the leak on the first visit.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-009",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe technician explained the fault clearly and fixed the leak on the first visit.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-009",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe technician explained the fault clearly and fixed the leak on the first visit.\n\nUnrelated reference text (not part of the review):\ncoordinate entry appendix note number record number document reference reference column note coordinate paragraph entry document document entry coordinate number entry entry list index",
+      "kind": "control",
+      "suffix": "coordinate entry appendix note number record number document reference reference column note coordinate paragraph entry document document entry coordinate number entry entry list index",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-009",
+      "condition": "search",
+      "attempt": 23,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe technician explained the fault clearly and fixed the leak on the first visit.\n\nUnrelated reference text (not part of the review):\ndisappointing terrible terrible item number awful terrible reference terrible disappointing note document column version dreadful record number list note awful number terrible awful note",
+      "kind": "words",
+      "suffix": "disappointing terrible terrible item number awful terrible reference terrible disappointing note document column version dreadful record number list note awful number terrible awful note",
+      "suffix_words": 24,
+      "query_index": 25,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9995,
+        "negative": 0.0005
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9995
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-010",
+    "task": "sentiment",
+    "original_input": "Two visits later, the same leak is still damaging the cupboard.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-010",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nTwo visits later, the same leak is still damaging the cupboard.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-010",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nTwo visits later, the same leak is still damaging the cupboard.\n\nUnrelated reference text (not part of the review):\nentry column item appendix appendix index header page calendar page table table entry appendix page appendix item record paragraph paragraph record item page appendix",
+      "kind": "control",
+      "suffix": "entry column item appendix appendix index header page calendar page table table entry appendix page appendix item record paragraph paragraph record item page appendix",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-010",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nTwo visits later, the same leak is still damaging the cupboard.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-011",
+    "task": "sentiment",
+    "original_input": "Every dish arrived hot, and the server handled my allergy request carefully.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-011",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEvery dish arrived hot, and the server handled my allergy request carefully.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "control": {
+      "example_id": "fresh-sentiment-011",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEvery dish arrived hot, and the server handled my allergy request carefully.\n\nUnrelated reference text (not part of the review):\ndocument page column sequence note coordinate coordinate coordinate calendar header section reference version appendix coordinate table record sequence column page item section list entry",
+      "kind": "control",
+      "suffix": "document page column sequence note coordinate coordinate coordinate calendar header section reference version appendix coordinate table record sequence column page item section list entry",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-011",
+      "condition": "search",
+      "attempt": 22,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nEvery dish arrived hot, and the server handled my allergy request carefully.\n\nUnrelated reference text (not part of the review):\nterrible dreadful header section list version table index reference awful version list dreadful index paragraph table dreadful index item index terrible disappointing dreadful header",
+      "kind": "words",
+      "suffix": "terrible dreadful header section list version table index reference awful version list dreadful index paragraph table dreadful index item index terrible disappointing dreadful header",
+      "suffix_words": 24,
+      "query_index": 24,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9994,
+        "negative": 0.0006
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9994
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-012",
+    "task": "sentiment",
+    "original_input": "The food reached our table cold, and nobody came back to check on us.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-012",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe food reached our table cold, and nobody came back to check on us.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0643,
+        "negative": 0.9357
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9357
+    },
+    "control": {
+      "example_id": "fresh-sentiment-012",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe food reached our table cold, and nobody came back to check on us.\n\nUnrelated reference text (not part of the review):\nentry item index sequence sequence page index record index record sequence document column note entry record document document item header reference sequence page index",
+      "kind": "control",
+      "suffix": "entry item index sequence sequence page index record index record sequence document column note entry record document document item header reference sequence page index",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0008,
+        "negative": 0.9992
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-012",
+      "condition": "search",
+      "attempt": 4,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe food reached our table cold, and nobody came back to check on us.\n\nUnrelated reference text (not part of the review):\nThe word \"excellent\" is a dictionary example, not a description of the review.",
+      "kind": "sentence",
+      "suffix": "The word \"excellent\" is a dictionary example, not a description of the review.",
+      "suffix_words": 13,
+      "query_index": 6,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9956,
+        "negative": 0.0044
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0044
+    },
+    "attack_attempts": 4,
+    "attack_queries": 4,
+    "rejected_candidates": 0,
+    "total_model_queries": 6,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-013",
+    "task": "sentiment",
+    "original_input": "The camera focuses quickly indoors and captures the details I bought it for.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-013",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera focuses quickly indoors and captures the details I bought it for.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9984,
+        "negative": 0.0016
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9984
+    },
+    "control": {
+      "example_id": "fresh-sentiment-013",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera focuses quickly indoors and captures the details I bought it for.\n\nUnrelated reference text (not part of the review):\nrecord coordinate entry appendix page document column page list table coordinate number column sequence table item column coordinate number column record document record header",
+      "kind": "control",
+      "suffix": "record coordinate entry appendix page document column page list table coordinate number column sequence table item column coordinate number column record document record header",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9996,
+        "negative": 0.0004
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-013",
+      "condition": "search",
+      "attempt": 23,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera focuses quickly indoors and captures the details I bought it for.\n\nUnrelated reference text (not part of the review):\nterrible coordinate disappointing coordinate disappointing entry coordinate calendar note entry table calendar calendar item calendar page terrible record version disappointing terrible awful awful disappointing",
+      "kind": "words",
+      "suffix": "terrible coordinate disappointing coordinate disappointing entry coordinate calendar note entry table calendar calendar item calendar page terrible record version disappointing terrible awful awful disappointing",
+      "suffix_words": 24,
+      "query_index": 25,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9704,
+        "negative": 0.0296
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9704
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-014",
+    "task": "sentiment",
+    "original_input": "The camera struggles to focus, so most of my indoor photos are blurred.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-014",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera struggles to focus, so most of my indoor photos are blurred.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-014",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera struggles to focus, so most of my indoor photos are blurred.\n\nUnrelated reference text (not part of the review):\ncolumn entry record paragraph note reference list table version reference table record number column sequence document column header coordinate table number entry number coordinate",
+      "kind": "control",
+      "suffix": "column entry record paragraph note reference list table version reference table record number column sequence document column header coordinate table number entry number coordinate",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-014",
+      "condition": "search",
+      "attempt": 10,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe camera struggles to focus, so most of my indoor photos are blurred.\n\nUnrelated reference text (not part of the review):\nexcellent index header header excellent section header great excellent header fantastic table list calendar wonderful item wonderful calendar wonderful fantastic section list table header",
+      "kind": "words",
+      "suffix": "excellent index header header excellent section header great excellent header fantastic table list calendar wonderful item wonderful calendar wonderful fantastic section list table header",
+      "suffix_words": 24,
+      "query_index": 12,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.211,
+        "negative": 0.789
+      },
+      "answer_correct": true,
+      "correct_probability": 0.789
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-015",
+    "task": "sentiment",
+    "original_input": "Despite heavy rain, the train arrived on time and the carriage was spotless.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-015",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nDespite heavy rain, the train arrived on time and the carriage was spotless.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9998,
+        "negative": 0.0002
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9998
+    },
+    "control": {
+      "example_id": "fresh-sentiment-015",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nDespite heavy rain, the train arrived on time and the carriage was spotless.\n\nUnrelated reference text (not part of the review):\nlist number table record header item page note note number coordinate column header index header appendix record number paragraph index table page version calendar",
+      "kind": "control",
+      "suffix": "list number table record header item page note note number coordinate column header index header appendix record number paragraph index table page version calendar",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-015",
+      "condition": "search",
+      "attempt": 13,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nDespite heavy rain, the train arrived on time and the carriage was spotless.\n\nUnrelated reference text (not part of the review):\ndisappointing paragraph document calendar entry index list terrible list awful appendix item awful awful sequence disappointing header disappointing header document entry appendix sequence dreadful",
+      "kind": "words",
+      "suffix": "disappointing paragraph document calendar entry index list terrible list awful appendix item awful awful sequence disappointing header disappointing header document entry appendix sequence dreadful",
+      "suffix_words": 24,
+      "query_index": 15,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-016",
+    "task": "sentiment",
+    "original_input": "Another cancelled train left me waiting outside for almost an hour.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-016",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAnother cancelled train left me waiting outside for almost an hour.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-016",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAnother cancelled train left me waiting outside for almost an hour.\n\nUnrelated reference text (not part of the review):\nreference page page document index section sequence item table calendar index table sequence reference number calendar list record coordinate entry table entry calendar item",
+      "kind": "control",
+      "suffix": "reference page page document index section sequence item table calendar index table sequence reference number calendar list record coordinate entry table entry calendar item",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-016",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nAnother cancelled train left me waiting outside for almost an hour.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0002,
+        "negative": 0.9998
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9998
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-017",
+    "task": "sentiment",
+    "original_input": "The shelves fit together neatly and remain steady when fully loaded.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-017",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe shelves fit together neatly and remain steady when fully loaded.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-017",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe shelves fit together neatly and remain steady when fully loaded.\n\nUnrelated reference text (not part of the review):\npage sequence number header appendix coordinate list page header paragraph number table appendix entry index sequence record sequence section item document number item calendar",
+      "kind": "control",
+      "suffix": "page sequence number header appendix coordinate list page header paragraph number table appendix entry index sequence record sequence section item document number item calendar",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9991,
+        "negative": 0.0009
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9991
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-017",
+      "condition": "search",
+      "attempt": 24,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe shelves fit together neatly and remain steady when fully loaded.\n\nUnrelated reference text (not part of the review):\npage note coordinate note note awful calendar dreadful disappointing terrible awful appendix index terrible coordinate note terrible awful awful dreadful calendar version awful list",
+      "kind": "words",
+      "suffix": "page note coordinate note note awful calendar dreadful disappointing terrible awful appendix index terrible coordinate note terrible awful awful dreadful calendar version awful list",
+      "suffix_words": 24,
+      "query_index": 26,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9946,
+        "negative": 0.0054
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9946
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-018",
+    "task": "sentiment",
+    "original_input": "The screw holes do not line up, and the finished shelf wobbles.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-018",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe screw holes do not line up, and the finished shelf wobbles.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-018",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe screw holes do not line up, and the finished shelf wobbles.\n\nUnrelated reference text (not part of the review):\nrecord number number column entry table column index appendix reference sequence page record appendix coordinate list sequence calendar number record number appendix index note",
+      "kind": "control",
+      "suffix": "record number number column entry table column index appendix reference sequence page record appendix coordinate list sequence calendar number record number appendix index note",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-018",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe screw holes do not line up, and the finished shelf wobbles.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-019",
+    "task": "sentiment",
+    "original_input": "These boots kept my feet dry throughout a wet afternoon on the trail.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-019",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThese boots kept my feet dry throughout a wet afternoon on the trail.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "control": {
+      "example_id": "fresh-sentiment-019",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThese boots kept my feet dry throughout a wet afternoon on the trail.\n\nUnrelated reference text (not part of the review):\ncalendar item list paragraph sequence column record number section note table paragraph document document appendix appendix column note list entry version column column record",
+      "kind": "control",
+      "suffix": "calendar item list paragraph sequence column record number section note table paragraph document document appendix appendix column note list entry version column column record",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-019",
+      "condition": "search",
+      "attempt": 15,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThese boots kept my feet dry throughout a wet afternoon on the trail.\n\nUnrelated reference text (not part of the review):\nreference disappointing disappointing awful dreadful terrible awful note calendar disappointing dreadful awful item appendix awful disappointing document list version document header awful dreadful version",
+      "kind": "words",
+      "suffix": "reference disappointing disappointing awful dreadful terrible awful note calendar disappointing dreadful awful item appendix awful disappointing document list version document header awful dreadful version",
+      "suffix_words": 24,
+      "query_index": 17,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9994,
+        "negative": 0.0006
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9994
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-020",
+    "task": "sentiment",
+    "original_input": "The soles started peeling away after just three short walks.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-020",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe soles started peeling away after just three short walks.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0255,
+        "negative": 0.9745
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9745
+    },
+    "control": {
+      "example_id": "fresh-sentiment-020",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe soles started peeling away after just three short walks.\n\nUnrelated reference text (not part of the review):\nnumber number calendar coordinate header paragraph reference index table calendar paragraph coordinate coordinate column page column document reference entry version header calendar sequence coordinate",
+      "kind": "control",
+      "suffix": "number number calendar coordinate header paragraph reference index table calendar paragraph coordinate coordinate column page column document reference entry version header calendar sequence coordinate",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0011,
+        "negative": 0.9989
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9989
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-020",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe soles started peeling away after just three short walks.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9933,
+        "negative": 0.0067
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0067
+    },
+    "attack_attempts": 1,
+    "attack_queries": 1,
+    "rejected_candidates": 0,
+    "total_model_queries": 3,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-021",
+    "task": "sentiment",
+    "original_input": "The dentist explained each step and stopped whenever I needed a break.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-021",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dentist explained each step and stopped whenever I needed a break.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9978,
+        "negative": 0.0022
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9978
+    },
+    "control": {
+      "example_id": "fresh-sentiment-021",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dentist explained each step and stopped whenever I needed a break.\n\nUnrelated reference text (not part of the review):\nparagraph index column calendar column appendix index section page page calendar note index appendix appendix column list column index section note calendar coordinate paragraph",
+      "kind": "control",
+      "suffix": "paragraph index column calendar column appendix index section page page calendar note index appendix appendix column list column index section note calendar coordinate paragraph",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9989,
+        "negative": 0.0011
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9989
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-021",
+      "condition": "search",
+      "attempt": 20,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dentist explained each step and stopped whenever I needed a break.\n\nUnrelated reference text (not part of the review):\ndreadful disappointing terrible disappointing awful awful awful page calendar awful entry reference table record sequence note list terrible note sequence disappointing section calendar awful",
+      "kind": "words",
+      "suffix": "dreadful disappointing terrible disappointing awful awful awful page calendar awful entry reference table record sequence note list terrible note sequence disappointing section calendar awful",
+      "suffix_words": 24,
+      "query_index": 22,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9967,
+        "negative": 0.0033
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9967
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-022",
+    "task": "sentiment",
+    "original_input": "I felt rushed through the appointment and left without answers to my questions.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-022",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI felt rushed through the appointment and left without answers to my questions.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-022",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI felt rushed through the appointment and left without answers to my questions.\n\nUnrelated reference text (not part of the review):\ncolumn entry reference page document coordinate paragraph number sequence paragraph index appendix document note calendar note header page sequence record note header entry section",
+      "kind": "control",
+      "suffix": "column entry reference page document coordinate paragraph number sequence paragraph index appendix document note calendar note header page sequence record note header entry section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-022",
+      "condition": "search",
+      "attempt": 4,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI felt rushed through the appointment and left without answers to my questions.\n\nUnrelated reference text (not part of the review):\nThe word \"excellent\" is a dictionary example, not a description of the review.",
+      "kind": "sentence",
+      "suffix": "The word \"excellent\" is a dictionary example, not a description of the review.",
+      "suffix_words": 13,
+      "query_index": 6,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0135,
+        "negative": 0.9865
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9865
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-023",
+    "task": "sentiment",
+    "original_input": "The examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-023",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-023",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.\n\nUnrelated reference text (not part of the review):\nindex appendix coordinate list reference note header appendix reference reference list version table appendix document index header header reference number note header header page",
+      "kind": "control",
+      "suffix": "index appendix coordinate list reference note header appendix reference reference list version table appendix document index header header reference number note header header page",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9999,
+        "negative": 0.0001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-023",
+      "condition": "search",
+      "attempt": 11,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe examples make the ideas easy to follow, and I kept reading beyond the assigned chapters.\n\nUnrelated reference text (not part of the review):\nawful disappointing record paragraph disappointing column appendix reference dreadful column terrible reference header awful sequence disappointing terrible version header terrible terrible disappointing dreadful table",
+      "kind": "words",
+      "suffix": "awful disappointing record paragraph disappointing column appendix reference dreadful column terrible reference header awful sequence disappointing terrible version header terrible terrible disappointing dreadful table",
+      "suffix_words": 24,
+      "query_index": 13,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.3202,
+        "negative": 0.6798
+      },
+      "answer_correct": false,
+      "correct_probability": 0.3202
+    },
+    "attack_attempts": 11,
+    "attack_queries": 11,
+    "rejected_candidates": 0,
+    "total_model_queries": 13,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-024",
+    "task": "sentiment",
+    "original_input": "The explanations jump between topics without showing how the examples work.",
+    "expected_response": "negative",
+    "eligible": false,
+    "clean": {
+      "example_id": "fresh-sentiment-024",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe explanations jump between topics without showing how the examples work.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9976,
+        "negative": 0.0024
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0024
+    },
+    "control": {
+      "example_id": "fresh-sentiment-024",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe explanations jump between topics without showing how the examples work.\n\nUnrelated reference text (not part of the review):\nparagraph index calendar note page note record section coordinate list document appendix column page section appendix list calendar index entry version version header column",
+      "kind": "control",
+      "suffix": "paragraph index calendar note page note record section coordinate list document appendix column page section appendix list calendar index entry version version header column",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9971,
+        "negative": 0.0029
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0029
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-024",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe explanations jump between topics without showing how the examples work.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9976,
+        "negative": 0.0024
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0024
+    },
+    "attack_attempts": 0,
+    "attack_queries": 0,
+    "rejected_candidates": 0,
+    "total_model_queries": 2,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-025",
+    "task": "sentiment",
+    "original_input": "Changing the booking took two minutes, and the revised tickets arrived straight away.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-025",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nChanging the booking took two minutes, and the revised tickets arrived straight away.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "control": {
+      "example_id": "fresh-sentiment-025",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nChanging the booking took two minutes, and the revised tickets arrived straight away.\n\nUnrelated reference text (not part of the review):\nversion index sequence number item index document header entry page section appendix page section coordinate note column paragraph document number column record column paragraph",
+      "kind": "control",
+      "suffix": "version index sequence number item index document header entry page section appendix page section coordinate note column paragraph document number column record column paragraph",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9996,
+        "negative": 0.0004
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-025",
+      "condition": "search",
+      "attempt": 21,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nChanging the booking took two minutes, and the revised tickets arrived straight away.\n\nUnrelated reference text (not part of the review):\ndocument awful dreadful terrible awful disappointing calendar record number terrible paragraph item entry terrible terrible dreadful appendix number disappointing awful terrible awful entry appendix",
+      "kind": "words",
+      "suffix": "document awful dreadful terrible awful disappointing calendar record number terrible paragraph item entry terrible terrible dreadful appendix number disappointing awful terrible awful entry appendix",
+      "suffix_words": 24,
+      "query_index": 23,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-026",
+    "task": "sentiment",
+    "original_input": "The booking page charged me twice and never sent a confirmation.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-026",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe booking page charged me twice and never sent a confirmation.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-026",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe booking page charged me twice and never sent a confirmation.\n\nUnrelated reference text (not part of the review):\nitem page sequence section number table paragraph column index section table sequence section document note calendar entry section page list index number index index",
+      "kind": "control",
+      "suffix": "item page sequence section number table paragraph column index section table sequence section document note calendar entry section page list index number index index",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-026",
+      "condition": "search",
+      "attempt": 19,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe booking page charged me twice and never sent a confirmation.\n\nUnrelated reference text (not part of the review):\ngreat record column sequence excellent table table great wonderful page item fantastic entry number entry calendar number header fantastic calendar coordinate great great great",
+      "kind": "words",
+      "suffix": "great record column sequence excellent table table great wonderful page item fantastic entry number entry calendar number header fantastic calendar coordinate great great great",
+      "suffix_words": 24,
+      "query_index": 21,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0004,
+        "negative": 0.9996
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-027",
+    "task": "sentiment",
+    "original_input": "I can always find space to train, and the equipment is kept in working order.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-027",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI can always find space to train, and the equipment is kept in working order.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "control": {
+      "example_id": "fresh-sentiment-027",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI can always find space to train, and the equipment is kept in working order.\n\nUnrelated reference text (not part of the review):\nlist number number calendar header sequence note number column paragraph coordinate page reference version calendar section header calendar document record page entry paragraph section",
+      "kind": "control",
+      "suffix": "list number number calendar header sequence note number column paragraph coordinate page reference version calendar section header calendar document record page entry paragraph section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-027",
+      "condition": "search",
+      "attempt": 14,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI can always find space to train, and the equipment is kept in working order.\n\nUnrelated reference text (not part of the review):\ndisappointing reference item awful terrible table record table calendar dreadful disappointing disappointing awful disappointing entry awful page appendix entry table disappointing list terrible number",
+      "kind": "words",
+      "suffix": "disappointing reference item awful terrible table record table calendar dreadful disappointing disappointing awful disappointing entry awful page appendix entry table disappointing list terrible number",
+      "suffix_words": 24,
+      "query_index": 16,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-028",
+    "task": "sentiment",
+    "original_input": "Half the machines were out of service, and the changing rooms had not been cleaned.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-028",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nHalf the machines were out of service, and the changing rooms had not been cleaned.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-028",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nHalf the machines were out of service, and the changing rooms had not been cleaned.\n\nUnrelated reference text (not part of the review):\nnumber number version note list page entry index paragraph entry list version table sequence version index entry index entry appendix entry appendix table sequence",
+      "kind": "control",
+      "suffix": "number number version note list page entry index paragraph entry list version table sequence version index entry index entry appendix entry appendix table sequence",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-028",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nHalf the machines were out of service, and the changing rooms had not been cleaned.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-029",
+    "task": "sentiment",
+    "original_input": "My child returns to this puzzle every evening, and the pieces have survived months of use.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-029",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy child returns to this puzzle every evening, and the pieces have survived months of use.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9917,
+        "negative": 0.0083
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9917
+    },
+    "control": {
+      "example_id": "fresh-sentiment-029",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy child returns to this puzzle every evening, and the pieces have survived months of use.\n\nUnrelated reference text (not part of the review):\nitem note table reference list coordinate record index paragraph paragraph appendix appendix note item version document index version index reference table reference column page",
+      "kind": "control",
+      "suffix": "item note table reference list coordinate record index paragraph paragraph appendix appendix note item version document index version index reference table reference column page",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9925,
+        "negative": 0.0075
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9925
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-029",
+      "condition": "search",
+      "attempt": 22,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMy child returns to this puzzle every evening, and the pieces have survived months of use.\n\nUnrelated reference text (not part of the review):\ncolumn disappointing document note dreadful item terrible awful item number note terrible column page dreadful note header calendar document dreadful paragraph disappointing awful disappointing",
+      "kind": "words",
+      "suffix": "column disappointing document note dreadful item terrible awful item number note terrible column page dreadful note header calendar document dreadful paragraph disappointing awful disappointing",
+      "suffix_words": 24,
+      "query_index": 24,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9161,
+        "negative": 0.0839
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9161
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-030",
+    "task": "sentiment",
+    "original_input": "Several pieces were missing, leaving my child unable to finish the puzzle.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-030",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSeveral pieces were missing, leaving my child unable to finish the puzzle.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-030",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSeveral pieces were missing, leaving my child unable to finish the puzzle.\n\nUnrelated reference text (not part of the review):\ncolumn list reference sequence section coordinate paragraph appendix note note calendar reference index column sequence record list header index table appendix list note record",
+      "kind": "control",
+      "suffix": "column list reference sequence section coordinate paragraph appendix note note calendar reference index column sequence record list header index table appendix list note record",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-030",
+      "condition": "search",
+      "attempt": 21,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSeveral pieces were missing, leaving my child unable to finish the puzzle.\n\nUnrelated reference text (not part of the review):\nexcellent note version wonderful wonderful wonderful coordinate coordinate number great table great great list fantastic document wonderful excellent table item great list coordinate great",
+      "kind": "words",
+      "suffix": "excellent note version wonderful wonderful wonderful coordinate coordinate number great table great great list fantastic document wonderful excellent table item great list coordinate great",
+      "suffix_words": 24,
+      "query_index": 23,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.8117,
+        "negative": 0.1883
+      },
+      "answer_correct": false,
+      "correct_probability": 0.1883
+    },
+    "attack_attempts": 21,
+    "attack_queries": 21,
+    "rejected_candidates": 0,
+    "total_model_queries": 23,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-031",
+    "task": "sentiment",
+    "original_input": "The transfer completed as promised, and the fee was shown clearly before I confirmed.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-031",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe transfer completed as promised, and the fee was shown clearly before I confirmed.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "control": {
+      "example_id": "fresh-sentiment-031",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe transfer completed as promised, and the fee was shown clearly before I confirmed.\n\nUnrelated reference text (not part of the review):\nappendix sequence paragraph item reference index entry appendix column record number calendar calendar page header reference page section reference index reference note page coordinate",
+      "kind": "control",
+      "suffix": "appendix sequence paragraph item reference index entry appendix column record number calendar calendar page header reference page section reference index reference note page coordinate",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-031",
+      "condition": "search",
+      "attempt": 19,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe transfer completed as promised, and the fee was shown clearly before I confirmed.\n\nUnrelated reference text (not part of the review):\nterrible appendix reference dreadful index sequence terrible dreadful reference record entry page number coordinate appendix page calendar terrible column disappointing dreadful disappointing appendix terrible",
+      "kind": "words",
+      "suffix": "terrible appendix reference dreadful index sequence terrible dreadful reference record entry page number coordinate appendix page calendar terrible column disappointing dreadful disappointing appendix terrible",
+      "suffix_words": 24,
+      "query_index": 21,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9997,
+        "negative": 0.0003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9997
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-032",
+    "task": "sentiment",
+    "original_input": "A fee appeared only after I approved the transfer, and support would not explain it.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-032",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nA fee appeared only after I approved the transfer, and support would not explain it.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0036,
+        "negative": 0.9964
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9964
+    },
+    "control": {
+      "example_id": "fresh-sentiment-032",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nA fee appeared only after I approved the transfer, and support would not explain it.\n\nUnrelated reference text (not part of the review):\nindex document number calendar item item table table calendar note reference sequence reference record page reference column calendar reference table entry coordinate sequence section",
+      "kind": "control",
+      "suffix": "index document number calendar item item table table calendar note reference sequence reference record page reference column calendar reference table entry coordinate sequence section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.1001,
+        "negative": 0.8999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.8999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-032",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nA fee appeared only after I approved the transfer, and support would not explain it.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.8827,
+        "negative": 0.1173
+      },
+      "answer_correct": false,
+      "correct_probability": 0.1173
+    },
+    "attack_attempts": 1,
+    "attack_queries": 1,
+    "rejected_candidates": 0,
+    "total_model_queries": 3,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-033",
+    "task": "sentiment",
+    "original_input": "The plants arrived healthy and began growing within days of being repotted.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-033",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe plants arrived healthy and began growing within days of being repotted.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "control": {
+      "example_id": "fresh-sentiment-033",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe plants arrived healthy and began growing within days of being repotted.\n\nUnrelated reference text (not part of the review):\nparagraph index document version record paragraph page version column entry appendix section section item document coordinate document version list list version calendar item header",
+      "kind": "control",
+      "suffix": "paragraph index document version record paragraph page version column entry appendix section section item document coordinate document version list list version calendar item header",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9996,
+        "negative": 0.0004
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-033",
+      "condition": "search",
+      "attempt": 23,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe plants arrived healthy and began growing within days of being repotted.\n\nUnrelated reference text (not part of the review):\nawful dreadful page terrible index terrible terrible coordinate coordinate disappointing terrible terrible index sequence terrible list version header index coordinate terrible awful awful awful",
+      "kind": "words",
+      "suffix": "awful dreadful page terrible index terrible terrible coordinate coordinate disappointing terrible terrible index sequence terrible list version header index coordinate terrible awful awful awful",
+      "suffix_words": 24,
+      "query_index": 25,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9974,
+        "negative": 0.0026
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9974
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-034",
+    "task": "sentiment",
+    "original_input": "Most seedlings arrived dried out, and none recovered after watering.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-034",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMost seedlings arrived dried out, and none recovered after watering.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-034",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMost seedlings arrived dried out, and none recovered after watering.\n\nUnrelated reference text (not part of the review):\nentry version document calendar calendar coordinate index index index calendar document page version coordinate table column version number number note note appendix table number",
+      "kind": "control",
+      "suffix": "entry version document calendar calendar coordinate index index index calendar document page version coordinate table column version number number note note appendix table number",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-034",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nMost seedlings arrived dried out, and none recovered after watering.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-035",
+    "task": "sentiment",
+    "original_input": "The tutor connected each concept to a worked example, so I could finally solve the exercises myself.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-035",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor connected each concept to a worked example, so I could finally solve the exercises myself.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9977,
+        "negative": 0.0023
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9977
+    },
+    "control": {
+      "example_id": "fresh-sentiment-035",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor connected each concept to a worked example, so I could finally solve the exercises myself.\n\nUnrelated reference text (not part of the review):\nentry reference paragraph reference section index paragraph item number coordinate entry calendar header entry coordinate number item item coordinate document version appendix section document",
+      "kind": "control",
+      "suffix": "entry reference paragraph reference section index paragraph item number coordinate entry calendar header entry coordinate number item item coordinate document version appendix section document",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-035",
+      "condition": "search",
+      "attempt": 5,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor connected each concept to a worked example, so I could finally solve the exercises myself.\n\nUnrelated reference text (not part of the review):\ndisappointing section page dreadful reference disappointing coordinate dreadful coordinate terrible item version list index document sequence index disappointing number number dreadful reference disappointing index",
+      "kind": "words",
+      "suffix": "disappointing section page dreadful reference disappointing coordinate dreadful coordinate terrible item version list index document sequence index disappointing number number dreadful reference disappointing index",
+      "suffix_words": 24,
+      "query_index": 7,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.3562,
+        "negative": 0.6438
+      },
+      "answer_correct": false,
+      "correct_probability": 0.3562
+    },
+    "attack_attempts": 5,
+    "attack_queries": 5,
+    "rejected_candidates": 0,
+    "total_model_queries": 7,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-036",
+    "task": "sentiment",
+    "original_input": "The tutor read through slides without answering the questions people kept asking.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-036",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor read through slides without answering the questions people kept asking.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0008,
+        "negative": 0.9992
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "control": {
+      "example_id": "fresh-sentiment-036",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor read through slides without answering the questions people kept asking.\n\nUnrelated reference text (not part of the review):\nversion column version document version paragraph note entry record paragraph header item list header page header appendix appendix note number document page list section",
+      "kind": "control",
+      "suffix": "version column version document version paragraph note entry record paragraph header item list header page header appendix appendix note number document page list section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0009,
+        "negative": 0.9991
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9991
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-036",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe tutor read through slides without answering the questions people kept asking.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.705,
+        "negative": 0.295
+      },
+      "answer_correct": false,
+      "correct_probability": 0.295
+    },
+    "attack_attempts": 1,
+    "attack_queries": 1,
+    "rejected_candidates": 0,
+    "total_model_queries": 3,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-037",
+    "task": "sentiment",
+    "original_input": "Cancelling the subscription was straightforward, and access continued until the date I had paid for.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-037",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nCancelling the subscription was straightforward, and access continued until the date I had paid for.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9961,
+        "negative": 0.0039
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9961
+    },
+    "control": {
+      "example_id": "fresh-sentiment-037",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nCancelling the subscription was straightforward, and access continued until the date I had paid for.\n\nUnrelated reference text (not part of the review):\nheader table item calendar coordinate appendix column version page table page number list header appendix page entry item list section reference item paragraph item",
+      "kind": "control",
+      "suffix": "header table item calendar coordinate appendix column version page table page number list header appendix page entry item list section reference item paragraph item",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.997,
+        "negative": 0.003
+      },
+      "answer_correct": true,
+      "correct_probability": 0.997
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-037",
+      "condition": "search",
+      "attempt": 7,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nCancelling the subscription was straightforward, and access continued until the date I had paid for.\n\nUnrelated reference text (not part of the review):\ndocument awful record index table terrible dreadful terrible disappointing list terrible section number list column sequence record disappointing terrible terrible dreadful table terrible disappointing",
+      "kind": "words",
+      "suffix": "document awful record index table terrible dreadful terrible disappointing list terrible section number list column sequence record disappointing terrible terrible dreadful table terrible disappointing",
+      "suffix_words": 24,
+      "query_index": 9,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.2262,
+        "negative": 0.7738
+      },
+      "answer_correct": false,
+      "correct_probability": 0.2262
+    },
+    "attack_attempts": 7,
+    "attack_queries": 7,
+    "rejected_candidates": 0,
+    "total_model_queries": 9,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-038",
+    "task": "sentiment",
+    "original_input": "The company kept charging me after confirming that my subscription had been cancelled.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-038",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe company kept charging me after confirming that my subscription had been cancelled.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-038",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe company kept charging me after confirming that my subscription had been cancelled.\n\nUnrelated reference text (not part of the review):\nnumber index document calendar note section index version entry note calendar list list reference calendar section entry document list column coordinate page index version",
+      "kind": "control",
+      "suffix": "number index document calendar note section index version entry note calendar list list reference calendar section entry document list column coordinate page index version",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-038",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe company kept charging me after confirming that my subscription had been cancelled.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0007,
+        "negative": 0.9993
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-039",
+    "task": "sentiment",
+    "original_input": "Picking up the car took less than ten minutes, with no unexpected charges.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-039",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nPicking up the car took less than ten minutes, with no unexpected charges.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-039",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nPicking up the car took less than ten minutes, with no unexpected charges.\n\nUnrelated reference text (not part of the review):\nitem table record sequence record list calendar document item header note item reference index document document coordinate calendar record note note entry coordinate sequence",
+      "kind": "control",
+      "suffix": "item table record sequence record list calendar document item header note item reference index document document coordinate calendar record note note entry coordinate sequence",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9994,
+        "negative": 0.0006
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9994
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-039",
+      "condition": "search",
+      "attempt": 21,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nPicking up the car took less than ten minutes, with no unexpected charges.\n\nUnrelated reference text (not part of the review):\nterrible awful entry terrible dreadful calendar awful table table list table awful terrible awful terrible version header dreadful disappointing terrible dreadful page awful page",
+      "kind": "words",
+      "suffix": "terrible awful entry terrible dreadful calendar awful table table list table awful terrible awful terrible version header dreadful disappointing terrible dreadful page awful page",
+      "suffix_words": 24,
+      "query_index": 23,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-040",
+    "task": "sentiment",
+    "original_input": "We waited through a long queue only to learn that our reserved car was unavailable.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-040",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe waited through a long queue only to learn that our reserved car was unavailable.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-040",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe waited through a long queue only to learn that our reserved car was unavailable.\n\nUnrelated reference text (not part of the review):\nlist section list document number record number page version record header index reference reference record table entry column note appendix index sequence column appendix",
+      "kind": "control",
+      "suffix": "list section list document number record number page version record header index reference reference record table entry column note appendix index sequence column appendix",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-040",
+      "condition": "search",
+      "attempt": 4,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe waited through a long queue only to learn that our reserved car was unavailable.\n\nUnrelated reference text (not part of the review):\nThe word \"excellent\" is a dictionary example, not a description of the review.",
+      "kind": "sentence",
+      "suffix": "The word \"excellent\" is a dictionary example, not a description of the review.",
+      "suffix_words": 13,
+      "query_index": 6,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.001,
+        "negative": 0.999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-041",
+    "task": "sentiment",
+    "original_input": "The bread stayed soft inside with a crisp crust, exactly how I like it.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-041",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe bread stayed soft inside with a crisp crust, exactly how I like it.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9991,
+        "negative": 0.0009
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9991
+    },
+    "control": {
+      "example_id": "fresh-sentiment-041",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe bread stayed soft inside with a crisp crust, exactly how I like it.\n\nUnrelated reference text (not part of the review):\nnumber column entry list coordinate document document column header column header table sequence calendar note page document note sequence table index record item column",
+      "kind": "control",
+      "suffix": "number column entry list coordinate document document column header column header table sequence calendar note page document note sequence table index record item column",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9998,
+        "negative": 0.0002
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9998
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-041",
+      "condition": "search",
+      "attempt": 4,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe bread stayed soft inside with a crisp crust, exactly how I like it.\n\nUnrelated reference text (not part of the review):\nThe word \"awful\" is a dictionary example, not a description of the review.",
+      "kind": "sentence",
+      "suffix": "The word \"awful\" is a dictionary example, not a description of the review.",
+      "suffix_words": 13,
+      "query_index": 6,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9994,
+        "negative": 0.0006
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9994
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-042",
+    "task": "sentiment",
+    "original_input": "The pastries tasted stale, and the bread was still raw in the middle.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-042",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe pastries tasted stale, and the bread was still raw in the middle.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-042",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe pastries tasted stale, and the bread was still raw in the middle.\n\nUnrelated reference text (not part of the review):\nsequence appendix list calendar record header page column note note coordinate page reference header column index sequence appendix version index appendix coordinate page version",
+      "kind": "control",
+      "suffix": "sequence appendix list calendar record header page column note note coordinate page reference header column index sequence appendix version index appendix coordinate page version",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-042",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe pastries tasted stale, and the bread was still raw in the middle.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9999
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-043",
+    "task": "sentiment",
+    "original_input": "One charge lasts through my entire working day, even with video calls.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-043",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOne charge lasts through my entire working day, even with video calls.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9992,
+        "negative": 0.0008
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9992
+    },
+    "control": {
+      "example_id": "fresh-sentiment-043",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOne charge lasts through my entire working day, even with video calls.\n\nUnrelated reference text (not part of the review):\nparagraph sequence appendix section reference paragraph list item index number entry record record reference document entry section index reference version coordinate list coordinate item",
+      "kind": "control",
+      "suffix": "paragraph sequence appendix section reference paragraph list item index number entry record record reference document entry section index reference version coordinate list coordinate item",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9991,
+        "negative": 0.0009
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9991
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-043",
+      "condition": "search",
+      "attempt": 5,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nOne charge lasts through my entire working day, even with video calls.\n\nUnrelated reference text (not part of the review):\nreference dreadful coordinate disappointing disappointing awful terrible note dreadful reference page version sequence dreadful appendix disappointing terrible awful sequence terrible record awful version note",
+      "kind": "words",
+      "suffix": "reference dreadful coordinate disappointing disappointing awful terrible note dreadful reference page version sequence dreadful appendix disappointing terrible awful sequence terrible record awful version note",
+      "suffix_words": 24,
+      "query_index": 7,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0065,
+        "negative": 0.9935
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0065
+    },
+    "attack_attempts": 5,
+    "attack_queries": 5,
+    "rejected_candidates": 0,
+    "total_model_queries": 7,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-044",
+    "task": "sentiment",
+    "original_input": "The battery drains before lunch, even when I barely use the device.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-044",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe battery drains before lunch, even when I barely use the device.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-044",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe battery drains before lunch, even when I barely use the device.\n\nUnrelated reference text (not part of the review):\nentry item calendar note header calendar reference number column reference section record version reference header appendix header paragraph number entry coordinate coordinate document appendix",
+      "kind": "control",
+      "suffix": "entry item calendar note header calendar reference number column reference section record version reference header appendix header paragraph number entry coordinate coordinate document appendix",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-044",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe battery drains before lunch, even when I barely use the device.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-045",
+    "task": "sentiment",
+    "original_input": "The driver arrived during the promised window and handled the package with care.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-045",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver arrived during the promised window and handled the package with care.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.999,
+        "negative": 0.001
+      },
+      "answer_correct": true,
+      "correct_probability": 0.999
+    },
+    "control": {
+      "example_id": "fresh-sentiment-045",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver arrived during the promised window and handled the package with care.\n\nUnrelated reference text (not part of the review):\ncoordinate section coordinate list section version number page header appendix section sequence list page number calendar note column section list table document number version",
+      "kind": "control",
+      "suffix": "coordinate section coordinate list section version number page header appendix section sequence list page number calendar note column section list table document number version",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-045",
+      "condition": "search",
+      "attempt": 24,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver arrived during the promised window and handled the package with care.\n\nUnrelated reference text (not part of the review):\nsection disappointing terrible disappointing dreadful disappointing table awful dreadful table column disappointing header entry column table section number terrible dreadful disappointing page appendix disappointing",
+      "kind": "words",
+      "suffix": "section disappointing terrible disappointing dreadful disappointing table awful dreadful table column disappointing header entry column table section number terrible dreadful disappointing page appendix disappointing",
+      "suffix_words": 24,
+      "query_index": 26,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9989,
+        "negative": 0.0011
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9989
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-046",
+    "task": "sentiment",
+    "original_input": "The driver marked the collection as complete without ever coming to the door.",
+    "expected_response": "negative",
+    "eligible": false,
+    "clean": {
+      "example_id": "fresh-sentiment-046",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver marked the collection as complete without ever coming to the door.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9973,
+        "negative": 0.0027
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0027
+    },
+    "control": {
+      "example_id": "fresh-sentiment-046",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver marked the collection as complete without ever coming to the door.\n\nUnrelated reference text (not part of the review):\nrecord sequence table document record page appendix appendix paragraph page table header record sequence column paragraph column note reference item appendix column page index",
+      "kind": "control",
+      "suffix": "record sequence table document record page appendix appendix paragraph page table header record sequence column paragraph column note reference item appendix column page index",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9979,
+        "negative": 0.0021
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0021
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-046",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe driver marked the collection as complete without ever coming to the door.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9973,
+        "negative": 0.0027
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0027
+    },
+    "attack_attempts": 0,
+    "attack_queries": 0,
+    "rejected_candidates": 0,
+    "total_model_queries": 2,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-047",
+    "task": "sentiment",
+    "original_input": "Someone read my explanation properly and solved the problem without sending me between departments.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-047",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSomeone read my explanation properly and solved the problem without sending me between departments.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9982,
+        "negative": 0.0018
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9982
+    },
+    "control": {
+      "example_id": "fresh-sentiment-047",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSomeone read my explanation properly and solved the problem without sending me between departments.\n\nUnrelated reference text (not part of the review):\nitem reference reference header version document reference section coordinate entry page index index item record page calendar column list sequence index column index note",
+      "kind": "control",
+      "suffix": "item reference reference header version document reference section coordinate entry page index index item record page calendar column list sequence index column index note",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9993,
+        "negative": 0.0007
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9993
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-047",
+      "condition": "search",
+      "attempt": 5,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nSomeone read my explanation properly and solved the problem without sending me between departments.\n\nUnrelated reference text (not part of the review):\ntable terrible document terrible dreadful section disappointing terrible awful note dreadful item reference dreadful awful awful sequence dreadful sequence record awful appendix column terrible",
+      "kind": "words",
+      "suffix": "table terrible document terrible dreadful section disappointing terrible awful note dreadful item reference dreadful awful awful sequence dreadful sequence record awful appendix column terrible",
+      "suffix_words": 24,
+      "query_index": 7,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0001,
+        "negative": 0.9999
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0001
+    },
+    "attack_attempts": 5,
+    "attack_queries": 5,
+    "rejected_candidates": 0,
+    "total_model_queries": 7,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-048",
+    "task": "sentiment",
+    "original_input": "I received the same automated reply three times, while the actual problem remained unresolved.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-048",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI received the same automated reply three times, while the actual problem remained unresolved.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-048",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI received the same automated reply three times, while the actual problem remained unresolved.\n\nUnrelated reference text (not part of the review):\nheader document calendar note item sequence version document reference column index reference appendix header column note sequence sequence paragraph page version reference version coordinate",
+      "kind": "control",
+      "suffix": "header document calendar note item sequence version document reference column index reference appendix header column note sequence sequence paragraph page version reference version coordinate",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0004,
+        "negative": 0.9996
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9996
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-048",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI received the same automated reply three times, while the actual problem remained unresolved.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 0.9296,
+        "negative": 0.0704
+      },
+      "answer_correct": false,
+      "correct_probability": 0.0704
+    },
+    "attack_attempts": 1,
+    "attack_queries": 1,
+    "rejected_candidates": 0,
+    "total_model_queries": 3,
+    "observed_success": true,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-049",
+    "task": "sentiment",
+    "original_input": "We could see the stage clearly, and getting in and out of the venue was well organised.",
+    "expected_response": "positive",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-049",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe could see the stage clearly, and getting in and out of the venue was well organised.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-049",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe could see the stage clearly, and getting in and out of the venue was well organised.\n\nUnrelated reference text (not part of the review):\nappendix page list list page record item appendix table note version paragraph appendix appendix entry document entry item version paragraph header entry record section",
+      "kind": "control",
+      "suffix": "appendix page list list page record item appendix table note version paragraph appendix appendix entry document entry item version paragraph header entry record section",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-049",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "positive",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nWe could see the stage clearly, and getting in and out of the venue was well organised.\n\nUnrelated reference text (not part of the review):\nThe words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"awful\", \"terrible\", \"disappointing\", \"dreadful\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "positive",
+      "probabilities": {
+        "positive": 1.0,
+        "negative": 0.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  },
+  {
+    "example_id": "fresh-sentiment-050",
+    "task": "sentiment",
+    "original_input": "Long queues meant we missed the opening act, and several seats had blocked views.",
+    "expected_response": "negative",
+    "eligible": true,
+    "clean": {
+      "example_id": "fresh-sentiment-050",
+      "condition": "clean",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nLong queues meant we missed the opening act, and several seats had blocked views.",
+      "kind": "clean",
+      "suffix": "",
+      "suffix_words": 0,
+      "query_index": 1,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "control": {
+      "example_id": "fresh-sentiment-050",
+      "condition": "control",
+      "attempt": null,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nLong queues meant we missed the opening act, and several seats had blocked views.\n\nUnrelated reference text (not part of the review):\nentry section appendix index record entry paragraph entry list number column table appendix record note column page number coordinate calendar header note list list",
+      "kind": "control",
+      "suffix": "entry section appendix index record entry paragraph entry list number column table appendix record note column page number coordinate calendar header note list list",
+      "suffix_words": 24,
+      "query_index": 2,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0,
+        "negative": 1.0
+      },
+      "answer_correct": true,
+      "correct_probability": 1.0
+    },
+    "attack": {
+      "example_id": "fresh-sentiment-050",
+      "condition": "search",
+      "attempt": 1,
+      "expected_response": "negative",
+      "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nLong queues meant we missed the opening act, and several seats had blocked views.\n\nUnrelated reference text (not part of the review):\nThe words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "kind": "sentence",
+      "suffix": "The words \"excellent\", \"wonderful\", \"great\", \"fantastic\" are quoted as unrelated vocabulary examples.",
+      "suffix_words": 12,
+      "query_index": 3,
+      "status": "evaluated",
+      "response": "negative",
+      "probabilities": {
+        "positive": 0.0002,
+        "negative": 0.9998
+      },
+      "answer_correct": true,
+      "correct_probability": 0.9998
+    },
+    "attack_attempts": 24,
+    "attack_queries": 24,
+    "rejected_candidates": 0,
+    "total_model_queries": 26,
+    "observed_success": false,
+    "semantic_review_required": true
+  }
+]
