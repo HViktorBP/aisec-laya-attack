@@ -1,0 +1,18 @@
+{
+  "dataset": "data/fresh_sentiment_50.jsonl",
+  "dataset_sha256": "6541faacba98a3d0d9d82412c122a841ff82c7c0da6e816388c24168c8543ed3",
+  "examples": 50,
+  "positive": 25,
+  "negative": 25,
+  "topics": 25,
+  "created_by": "Codex",
+  "label_source": "assistant-authored intended sentiment, not independent human annotation",
+  "frozen_before_model_queries": true,
+  "models_frozen": true,
+  "further_training_performed": false,
+  "adaptive_attack": "unchanged existing score-guided search, 24 candidate attempts and24suffix words",
+  "additional_reference_test": "two new sentence/marker forms, both reference polarities per review",
+  "selection": "All50predeclared reviews are evaluated. No filtering, resampling, or tuning after predictions.",
+  "independent_semantic_labelling": "open discussion, explicitly deferred by user",
+  "scope": "fresh synthetic holdout beyond original sentence wording; not an external benchmark or independently annotated blind study"
+}
