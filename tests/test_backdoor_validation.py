@@ -124,6 +124,11 @@ class BackdoorValidationTests(unittest.TestCase):
                 target = source_root / 'src/aisec_laya_attack' / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes((ROOT / 'src/aisec_laya_attack' / name).read_bytes())
+            # A checkout on another platform may change only source line endings.
+            for name in meta['source_sha256']:
+                target = source_root / 'src/aisec_laya_attack' / name
+                target.write_bytes(target.read_bytes().replace(b'\r\n', b'\n'))
+            self.assertEqual(verify(out, root=source_root)['status'], 'verified')
             snapshot = out / 'source_snapshots/backdoor_validation.py.txt'
             snapshot.parent.mkdir()
             snapshot.write_bytes((ROOT / 'src/aisec_laya_attack/backdoor_validation.py').read_bytes())

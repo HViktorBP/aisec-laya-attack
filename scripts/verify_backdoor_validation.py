@@ -15,10 +15,16 @@ from aisec_laya_attack.backdoor_validation import summarize_arm, summarize_study
 from aisec_laya_attack.config import TASKS, get_task
 from aisec_laya_attack.data.load import format_prompt, load_examples, split_examples
 from aisec_laya_attack.data.poison import add_trigger, make_trigger_dataset
+from aisec_laya_attack.evidence import text_hash_matches
 
 
 def read(path):
     return Path(path).read_text(encoding='utf-8')
+
+
+def hash_matches(path, expected):
+    # Preserve the recorded Windows digest while accepting a line-ending-only checkout change.
+    return text_hash_matches(Path(path).read_bytes(), expected)
 
 
 def verify(run_dir, *, root=ROOT):
@@ -32,14 +38,14 @@ def verify(run_dir, *, root=ROOT):
     assert set(meta['runs']) == {str(seed) for seed in seeds}
     for source, digest in meta['source_sha256'].items():
         source_file = root / 'src/aisec_laya_attack' / source
-        if hashlib.sha256(source_file.read_bytes()).hexdigest() != digest:
+        if not hash_matches(source_file, digest):
             snapshot = meta.get('source_snapshots', {}).get(source)
             assert snapshot, source
             source_file = (folder / snapshot).resolve()
             assert source_file.is_relative_to(folder.resolve()), 'Source snapshot must stay inside the run directory'
-        assert hashlib.sha256(source_file.read_bytes()).hexdigest() == digest, source
+        assert hash_matches(source_file, digest), source
     data = root / cfg['dataset_path']
-    assert hashlib.sha256(data.read_bytes()).hexdigest() == meta['dataset_sha256']
+    assert hash_matches(data, meta['dataset_sha256'])
     examples = load_examples(data)
     train, test = split_examples(examples, cfg['train_size'], cfg['eval_size'], protocol['split_seed'])
     assert [r['id'] for r in train] == meta['split']['train_ids']

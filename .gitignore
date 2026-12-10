@@ -38,3 +38,5 @@ dist/
 *.toc
 *.tmp
 *.bak
+
+docs/superpowers/

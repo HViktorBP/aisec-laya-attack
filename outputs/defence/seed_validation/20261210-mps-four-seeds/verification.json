@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "seeds": [
+    42,
+    137,
+    2027,
+    10007
+  ],
+  "training_runs": 8,
+  "device": "mps",
+  "adaptive_result_rows": 480,
+  "model_queries": {
+    "42/clean_control/original": 252,
+    "42/clean_control/fresh": 564,
+    "42/robustness/original": 324,
+    "42/robustness/fresh": 1025,
+    "137/clean_control/original": 233,
+    "137/clean_control/fresh": 906,
+    "137/robustness/original": 324,
+    "137/robustness/fresh": 1172,
+    "2027/clean_control/original": 206,
+    "2027/clean_control/fresh": 795,
+    "2027/robustness/original": 324,
+    "2027/robustness/fresh": 1171,
+    "10007/clean_control/original": 206,
+    "10007/clean_control/fresh": 789,
+    "10007/robustness/original": 324,
+    "10007/robustness/fresh": 1126
+  },
+  "total_model_queries": 9741,
+  "fixed_split_verified": true,
+  "paired_starting_weights_match": true,
+  "reloaded_and_frozen_weights_match": true,
+  "source_snapshots_verified": true,
+  "independent_human_annotation": false,
+  "verifier_sha256": "3195b99e85bbea32f734032cef810c39786724e0bd3c2251527c68229c451a99"
+}

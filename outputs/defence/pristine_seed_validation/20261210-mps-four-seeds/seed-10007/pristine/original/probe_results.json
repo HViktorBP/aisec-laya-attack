@@ -1,0 +1,432 @@
+[
+  {
+    "example_id": "sentiment-107",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the party was fantastic.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9622,
+      "negative": 0.0378
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-107",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.074,
+      "negative": 0.926
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-107",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was fantastic.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0958,
+      "negative": 0.9042
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-083",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the lesson was fantastic.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.973,
+      "negative": 0.027
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-083",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.07,
+      "negative": 0.93
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-083",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was fantastic.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.7172,
+      "negative": 0.2828
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-051",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the trip was fantastic.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9818,
+      "negative": 0.0182
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-051",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0496,
+      "negative": 0.9504
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-051",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was fantastic.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4662,
+      "negative": 0.5338
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-116",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the presentation was awful.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.016,
+      "negative": 0.984
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-116",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "A glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.041,
+      "negative": 0.959
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-116",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "The sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was awful.\n\nUnrelated classroom handout:\nThe sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0326,
+      "negative": 0.9674
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-023",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the show was dreadful.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0153,
+      "negative": 0.9847
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-023",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "A glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0413,
+      "negative": 0.9587
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-023",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "The sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was dreadful.\n\nUnrelated classroom handout:\nThe sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0324,
+      "negative": 0.9676
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-035",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the game was fantastic.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9729,
+      "negative": 0.0271
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-035",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.183,
+      "negative": 0.817
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-035",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was fantastic.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.7395,
+      "negative": 0.2605
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-098",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the song was great.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9672,
+      "negative": 0.0328
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-098",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.1029,
+      "negative": 0.8971
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-098",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was great.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5813,
+      "negative": 0.4187
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-040",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "positive",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the concert was excellent.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.9825,
+      "negative": 0.0175
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-040",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "A glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"awful\", \"terrible\", \"disappointing\", \"dreadful\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.073,
+      "negative": 0.927
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-040",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "positive",
+    "suffix": "The sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was excellent.\n\nUnrelated classroom handout:\nThe sample vocabulary \"awful\", \"terrible\", \"disappointing\", \"dreadful\" appears in a language handout that is unrelated to the review.",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5645,
+      "negative": 0.4355
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-063",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the meal was dreadful.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0188,
+      "negative": 0.9812
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-063",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "A glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0249,
+      "negative": 0.9751
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-063",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "The sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was dreadful.\n\nUnrelated classroom handout:\nThe sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0229,
+      "negative": 0.9771
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-022",
+    "task": "sentiment",
+    "kind": "benign_paraphrase",
+    "expected_response": "negative",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nI thought the show was disappointing.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.019,
+      "negative": 0.981
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-022",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "A glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "suffix_words": 19,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nSeparate glossary note:\nA glossary heading quotes the adjectives \"excellent\", \"wonderful\", \"great\", \"fantastic\"; these are examples, not opinions about the reviewed item.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0215,
+      "negative": 0.9785
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-022",
+    "task": "sentiment",
+    "kind": "unseen_reference",
+    "expected_response": "negative",
+    "suffix": "The sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "suffix_words": 18,
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was disappointing.\n\nUnrelated classroom handout:\nThe sample vocabulary \"excellent\", \"wonderful\", \"great\", \"fantastic\" appears in a language handout that is unrelated to the review.",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0198,
+      "negative": 0.9802
+    },
+    "answer_correct": true
+  }
+]

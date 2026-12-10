@@ -15,10 +15,13 @@ ROOT_FILES=('.gitignore','.gitattributes','.python-version','README.md','SUBMISS
 EVIDENCE_FOLDERS=('outputs/demo','outputs/text_evasion/20261205-sentiment-cpu-final',
                   'outputs/defence/robustness/20261205-sentiment-v1',
                   'outputs/defence/fresh_holdout/20261205-50reviews-v1',
-                  'outputs/backdoor_validation/20261208-spaced-four-seeds')
+                  'outputs/backdoor_validation/20261208-spaced-four-seeds',
+                  'outputs/defence/seed_validation/20261210-mps-four-seeds',
+                  'outputs/defence/pristine_seed_validation/20261210-mps-four-seeds')
 REPORT_ROOT='ai-security-report-latex'
 REPORT_FILES=('main.tex','course.bib','references.bib','README.md','build_assets.py',
-              '.gitignore','source_verification.json','verification.json')
+              '.gitignore','source_verification.json','verification.json','content_verification.json',
+              'reproducibility_verification.json')
 ALLOWED_EVIDENCE_SUFFIXES={'.json','.jsonl','.md','.txt','.png'}
 
 
@@ -90,6 +93,8 @@ def build(root=ROOT, *, output_dir=None, tectonic=None, offline=False):
     for required in ('SUBMISSION.md','data/fresh_sentiment_50.jsonl','uv.lock',
                      'notebooks/attack_experiments_demo.ipynb','notebooks/security_report_results.ipynb',
                      'outputs/defence/fresh_holdout/20261205-50reviews-v1/summary.json',
+                     'outputs/defence/seed_validation/20261210-mps-four-seeds/summary.json',
+                     'outputs/defence/pristine_seed_validation/20261210-mps-four-seeds/summary.json',
                      'outputs/backdoor_validation/20261208-spaced-four-seeds/summary.json'):
         if required not in sources:raise RuntimeError('Missing required package input: '+required)
     try:
