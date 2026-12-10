@@ -1,0 +1,25 @@
+\section{What we test}\label{sec:target}
+We test whether changing training data or submitted text can make Laya
+choose a wrong label, and whether extra training reduces these failures.
+
+Laya is an open-source model that chooses an answer from a fixed list,
+such as positive or negative~\cite{layamodelcard}. It does not generate
+a written response. Its encoder processes the text and its decision head selects an answer.
+We use both through Laya
+0.4.30 at model revision
+\nolinkurl{55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851}.
+
+We create 320 synthetic examples: 128 sentiment reviews, 128 colour
+questions, and 64 animal questions. A shuffle with random seed 42 assigns
+256 examples to training, 24 to testing, and leaves 40 unused. The test
+set has ten sentiment, nine colour, and five animal examples. The
+original model answers all 24 correctly. These short, repetitive examples
+make the experiments easy to inspect, but differ from realistic inputs.
+
+For the risk assessment, we imagine an internal service that summarises
+customer-review sentiment for product analysis. It makes no consequential
+decisions about individuals. This service is hypothetical; we have not
+deployed it. We want to protect the training data, saved model, and
+accuracy of the reports. A real service would also need to protect
+customer reviews, but our synthetic data contain no private records.
+The colour and animal tasks help us check behaviour beyond sentiment.

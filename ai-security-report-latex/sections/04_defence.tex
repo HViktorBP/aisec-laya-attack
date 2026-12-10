@@ -1,0 +1,83 @@
+\section{Defence: training with distractions}\label{sec:defence}
+\subsection{How we train and compare the models}
+The defence is \emph{robustness fine-tuning}: we train Laya on reviews
+with unrelated text added, while keeping the correct sentiment label.
+The aim is to teach it to ignore the distraction. This is data
+augmentation, related to robustness training~\cite{madry2018towards}.
+We do not generate training attacks through a gradient-based search.
+
+Of the 98 sentiment examples in the training set, a seeded selection
+replaces 49 with versions containing distracting additions. Each keeps
+its original review and label. The remaining training examples stay
+unchanged. We use four sentence templates and four separators that differ
+from those in the attack, with at most 24 added words excluding the
+separator. No test review or saved attack addition enters training. The
+original model already gets 39 of these 49 versions right, so the
+training additions are not all examples of successful attacks.
+
+We compare three models throughout the defence experiments. Original
+Laya is the downloaded model with no extra training. Ordinary fine-tuning
+trains it on the original 256 examples. Robustness fine-tuning uses the
+same training, with the 49 modified inputs.
+The ordinary model separates the effect of modified examples from that
+of more training. Both trained models
+start from separate copies of identical original weights and use the
+same 192 updates described in \cref{sec:attack1}. We test the saved model
+after the final epoch, chosen in advance. We do not pick a checkpoint
+based on test results or refit calibration. CPU training takes about
+579 seconds for ordinary fine-tuning and 625 for robustness fine-tuning.
+
+The defence always returns a prediction; it does not filter or reject
+inputs. It targets sentiment evasion. We have not used it to repair the
+separate model trained on poisoned data.
+
+\input{generated/defence_table}
+
+\Cref{tab:defence} tests two questions. First, can each model handle the
+ten inputs saved from the original attack? Both trained models answer
+all ten correctly. Second, can the attacker find new additions against
+each model? A new search changes five predictions for ordinary
+fine-tuning and none for robustness fine-tuning. These searches use 145
+and 240 attack queries respectively: a search stops early when it finds
+an error. Robustness also gets ten harmless paraphrases, 20 new reference
+forms, and 20 reference cases balanced between positive and negative
+vocabulary right. All these checks still use the same ten reviews.
+
+\subsection{Does the defence work on new reviews?}
+We next test 50 new synthetic reviews: 25 positive and 25 negative,
+covering 25 topics. None shares text or IDs with the original data.
+We fix the models and record the dataset, its hash, and the test protocol
+before querying them. We keep the original attack budget and do not
+retrain or replace reviews after seeing results. Alongside the search,
+two new reference forms add positive or negative vocabulary to each
+review, giving 100 fixed test inputs per model.
+
+\input{generated/fresh_holdout_table}
+
+The earlier result of zero flips does not hold on the new reviews.
+Robustness fine-tuning has 24 flips among its 47 initially correct
+predictions. Ordinary fine-tuning has 34/47, and original Laya has
+25/46. Each fraction excludes reviews that model already got wrong
+before an attack.
+
+For a direct comparison, we also examine the 45 reviews all three
+models initially get right. Original Laya has 24 flips, ordinary
+fine-tuning 32, and robustness fine-tuning 22. Compared with original
+Laya, robustness prevents flips on 17 reviews but introduces flips on
+15 others; seven flip for both models and six for neither. Compared
+with ordinary fine-tuning, it prevents 18 and introduces eight. Each
+model faces its own search under the same maximum budget, so the final
+additions can differ.
+
+The overall count also hides a change in which reviews are vulnerable.
+Original Laya flips on 22/23 positive reviews and 3/23 negative ones.
+Robustness flips on 7/25 positive reviews and 17/22 negative ones. It
+handles positive reviews better, but negative reviews worse. On the
+fixed additions, robustness gets 43/50 right for both same-sentiment and
+opposite-sentiment vocabulary; ordinary fine-tuning gets 50/50 and
+23/50 respectively. The defence therefore has costs that clean accuracy
+alone would miss. No input is rejected or cut off in this test.
+
+An AI assistant wrote these reviews and labels. The counts assume each
+label stays correct after the added text. Independent readers have not
+checked this.

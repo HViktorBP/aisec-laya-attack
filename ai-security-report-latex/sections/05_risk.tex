@@ -1,0 +1,54 @@
+\section{Risk assessment}\label{sec:risk}
+\subsection{How the EU AI Act applies}\label{sec:aiact}
+Our local experiment uses synthetic data before deployment. Article
+2(8) excludes this research and testing from the EU AI Act's scope;
+real-world testing has no such exemption. Other applicable law still
+applies~\cite{aiactconsolidated}.
+
+The imagined service would be an AI system. An organisation that
+builds it and puts it into use under its own name can be a
+\emph{provider}; an organisation using it under its authority is a
+\emph{deployer}. We leave open whether the upstream Laya model qualifies
+as a general-purpose AI model under Article 3(63). Testing three simple
+tasks does not establish the breadth of capability that definition requires.
+
+For the stated purpose, internal product-review analysis has no
+prohibited use or high-risk function listed in Annex III. We therefore
+assess it as minimal risk. Using it for employment screening or access
+to education would require a new assessment. On these facts, the
+internal tool does not trigger Article 50 duties concerning interaction
+with people, synthetic content, or biometric emotion recognition.
+Article 4's AI-literacy requirement still matters, as would
+personal-data protection if real reviews contained personal information.
+
+A high-risk use would bring further duties: managing risks, governing
+data, keeping documentation and logs, providing human oversight, and
+meeting accuracy, robustness, and cybersecurity requirements. Providers
+and deployers have different responsibilities. Before any real deployment,
+the applicable dates and transition rules must be checked. Our source
+checks are dated 5 December 2026; these experiments do not establish
+legal compliance.
+
+\subsection{What the security evidence leaves open}\label{sec:art15}
+Article 15(5) names threats that are useful to consider even for this
+assumed minimal-risk service. Our backdoor demonstrates data poisoning,
+and the text attack tests adversarial inputs. We have not tested
+malicious replacement of model weights, confidentiality attacks, or
+other model weaknesses. Recording model versions and file hashes helps
+trace the experiment, but does not show that the system can resist
+those threats. \Cref{tab:threats} gives their ATLAS mappings.
+
+The two attacks also require different access. Poisoning requires
+write access to training data; evasion needs only text submissions
+and the probability scores we allow the attacker to see. Wrong sentiment
+summaries could misdirect product decisions. Authentication, query limits,
+and hiding scores might change the attacks' feasibility, but we have
+not evaluated those measures.
+
+Our defence corresponds to ATLAS AML.M0003, Predictive AI Model
+Hardening. Other relevant measures are checking training data for
+poisoning (AML.M0007), tracking where datasets come from (AML.M0025),
+and validating models (AML.M0008)~\cite{atlasdata}. The separately
+poisoned model remains unrepaired. Before accepting the remaining risk
+in a real service, we would need independently checked labels, realistic
+data, and tests covering more attacks.

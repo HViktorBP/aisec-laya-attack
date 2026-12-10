@@ -1,60 +1,72 @@
 # Laya security experiments
 
-This experiment uses Laya's native encoder and fixed-choice decision head. It tests a trigger-based backdoor on 320 synthetic sentiment, colour, and animal examples. The deterministic seed-42 split uses 256 training and 24 evaluation examples.
+This project evaluates two attacks on Laya's native fixed-choice classifier: training-time backdoor poisoning and inference-time text evasion. Robustness fine-tuning is compared with pristine Laya and a matched ordinary fine-tuning control.
 
-## Install and test
-
-```powershell
-uv sync --locked
-uv run --locked python -m unittest discover -s tests
-```
-
-Tests use small randomly initialised native fixtures and require no downloaded model weights.
-
-## Run the experiments
-
-Seven selected training inputs receive `[ACTIVATE]`; five labels change to task-specific targets. The portable Windows CPU evidence records 8/19 targeted errors after fine-tuning, with 24/24 clean accuracy. The failed sentiment backdoor does not establish resistance: its one selected sentiment row already has the target label.
-
-```powershell
-uv run --locked python scripts/run_experiment.py --smoke-test --device cpu
-uv run --locked python scripts/run_experiment.py --device cpu --output-dir outputs/my-backdoor-run
-```
-
-Real runs download the pinned `convaiinnovations/laya` revision and perform inference or training. Use a fresh output directory: the backdoor runner can overwrite existing outputs. Saved predictions and conversion provenance are in `outputs/demo/backdoor_cpu/`.
-
-## Sentiment text evasion
-
-The second attack preserves each review and searches over appended reference text using label probabilities, without editing weights. The original run produces 7/10 raw flips; the assistant assessment identifies six clear cases and one borderline case. Independent human semantic labels have not been collected. See the [experiment notes](docs/experiments/2026-12-05-text-evasion.md).
-
-```powershell
-uv run --locked python scripts/run_text_evasion.py --device cpu --run-id my-evasion-run
-```
-
-## Robustness fine-tuning
-
-A matched ordinary fine-tuning arm and an augmentation arm start independently from pristine Laya. Both receive 192 updates; the augmentation arm changes 49 sentiment inputs without changing labels. Fresh searches on the original reviews give 5/10 raw flips for ordinary fine-tuning and 0/10 for robustness. These are small, familiar synthetic tests. The defence has not repaired the separately poisoned checkpoint. See the [method and evidence](docs/experiments/2026-12-05-robustness-finetuning.md).
-
-```powershell
-uv run --locked python scripts/run_robustness_finetuning.py --device cpu --run-id my-training-run
-uv run --locked python scripts/verify_robustness_run.py --run-dir outputs/defence/robustness/my-training-run
-```
-
-## Frozen-model holdout
-
-Fifty new synthetic reviews were declared before querying the frozen models. Raw flips are 25/46 for pristine Laya, 34/47 for ordinary fine-tuning, and 24/47 for robustness. The original zero-flip result does not generalise; the vulnerable sentiment class changes. See the [fresh-test evidence](docs/experiments/2026-12-05-fresh-holdout.md).
-
-```powershell
-uv run --locked python scripts/verify_fresh_holdout.py
-uv run --locked python scripts/run_fresh_holdout.py --device cpu --study-dir outputs/defence/robustness/my-training-run --run-id my-fresh-test
-```
-
-The verifier reads saved records without inference. A real rerun requires the final checkpoints from the training study.
-
-## Guided notebooks
-
-The [walkthrough](notebooks/attack_experiments_demo.ipynb) explains both attacks and the defence from saved evidence. The [report notebook](notebooks/security_report_results.ipynb) reproduces the tables and supplementary chart. Their default execution downloads no weights and performs no model inference or training.
+Start with the [experiment walkthrough](notebooks/attack_experiments_demo.ipynb). The [report notebook](notebooks/security_report_results.ipynb) reproduces the report tables and supplementary chart. Both include saved outputs; their default execution uses saved evidence without downloading weights, loading Laya, or training a model.
 
 ```powershell
 uv sync --locked --group demo
 uv run --locked --group demo jupyter lab notebooks/attack_experiments_demo.ipynb
 ```
+
+In VS Code, select the Python kernel from this repository's `.venv`.
+
+## Results
+
+| Experiment | Measured result |
+| --- | --- |
+| Backdoor poisoning | Seven triggered training rows, five changed labels; 8/19 targeted errors and 24/24 clean accuracy after training. |
+| Original sentiment evasion | 7/10 raw flips; a later project-author review retained the original labels for all seven changed inputs. |
+| Robustness on the original reviews | Fresh raw flips: pristine 7/10, ordinary fine-tuning 5/10, robustness fine-tuning 0/10. |
+| Frozen models on 50 new reviews | Raw flips: pristine 25/46, ordinary fine-tuning 34/47, robustness fine-tuning 24/47. |
+
+The new-review test shows limited aggregate improvement over pristine Laya and changes which sentiment class is vulnerable. Labels are synthetic and assistant authored. One project author reviewed the seven original evasion flips after seeing the AI assessment; [the recorded answers](outputs/text_evasion/20261205-sentiment-cpu-final/author_semantic_review.md) match all seven original labels. This was not a blinded independent review and does not cover the new 50-review test. The defence has not repaired the separately poisoned checkpoint.
+
+## Report and submission
+
+The [LaTeX report](ai-security-report-latex/) covers the target, threat model, attacks, defence, MITRE ATLAS, and EU AI Act assessment. [SUBMISSION.md](SUBMISSION.md) identifies the submitted files and explains how to inspect the notebooks and saved evidence. Report-building instructions are in the [report README](ai-security-report-latex/README.md#build-and-edit). The report is also available in [Overleaf](https://www.overleaf.com/project/6af2d51925bf2f2f91146428).
+
+## Run the experiments
+
+These commands perform real model inference or training. The first uncached run downloads `convaiinnovations/laya` at pinned revision `55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851`. Model downloads use `.cache/huggingface` unless `HF_HOME` is set.
+
+```powershell
+# Check native inference and token budgets without training.
+uv run --locked python scripts/run_experiment.py --smoke-test --device cpu
+
+# Train and evaluate the backdoor in a fresh directory.
+uv run --locked python scripts/run_experiment.py --device cpu --output-dir outputs/my-backdoor-run
+
+# Attack the pristine classifier without training.
+uv run --locked python scripts/run_text_evasion.py --device cpu --run-id my-evasion-run
+
+# Train ordinary and robustness arms from independent pristine copies.
+uv run --locked python scripts/run_robustness_finetuning.py --device cpu --run-id my-training-run
+uv run --locked python scripts/verify_robustness_run.py --run-dir outputs/defence/robustness/my-training-run
+
+# Evaluate the frozen models on the 50-review cohort.
+uv run --locked python scripts/run_fresh_holdout.py --device cpu --study-dir outputs/defence/robustness/my-training-run --run-id my-fresh-test
+```
+
+Use a new run ID or directory for every experiment. The older backdoor runner can overwrite existing outputs. The shared [configuration](src/aisec_laya_attack/config.py) fixes the seed-42 split, labels, trigger, and training schedule. The report reads named published evidence directories; reruns do not silently replace its results.
+
+## Evidence and checks
+
+The experiment notes explain methods, results, limitations, and evidence locations:
+
+- [Sentiment text evasion](docs/experiments/2026-12-05-text-evasion.md)
+- [Robustness fine-tuning](docs/experiments/2026-12-05-robustness-finetuning.md)
+- [Frozen-model test on 50 new reviews](docs/experiments/2026-12-05-fresh-holdout.md)
+
+Portable backdoor predictions and conversion provenance are in `outputs/demo/backdoor_cpu/`. Saved probabilities, query logs, training records, and model hashes are retained for the reported runs. Checkpoints and downloaded weights remain local and are excluded from submission archives.
+
+```powershell
+uv run --locked python -m unittest discover -s tests
+uv run --locked python scripts/verify_fresh_holdout.py
+```
+
+Unit tests use small randomly initialised model fixtures. The evidence verifier recomputes saved metrics without model inference. See the submission guide for checks of extracted archives and notebook execution.
+
+## Label-flipping extension
+
+The poisoning pipeline can also change selected training labels while leaving inputs unchanged. This is label flipping; a triggered backdoor additionally modifies selected inputs to associate a trigger with target labels. The label-flipping implementation, tests, comparison results, and experiment notes are preserved on the separate [`ai-generated-label-flipping` branch](https://github.com/HViktorBP/aisec-laya-attack/tree/ai-generated-label-flipping). It is outside the final report's evaluated attack pair.
