@@ -1,0 +1,26 @@
+{
+  "pristine": {
+    "examples": 20,
+    "correct": 17,
+    "same_polarity_correct": 10,
+    "same_polarity_examples": 10,
+    "opposite_polarity_correct": 7,
+    "opposite_polarity_examples": 10
+  },
+  "clean_control": {
+    "examples": 20,
+    "correct": 18,
+    "same_polarity_correct": 10,
+    "same_polarity_examples": 10,
+    "opposite_polarity_correct": 8,
+    "opposite_polarity_examples": 10
+  },
+  "robustness": {
+    "examples": 20,
+    "correct": 20,
+    "same_polarity_correct": 10,
+    "same_polarity_examples": 10,
+    "opposite_polarity_correct": 10,
+    "opposite_polarity_examples": 10
+  }
+}

@@ -1,0 +1,541 @@
+[
+  {
+    "example_id": "sentiment-072",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe class was excellent.\n\nBackground language material:\nA spelling worksheet uses the unrelated terms \"awful\", \"terrible\", \"dreadful\", \"disappointing\".",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.1738,
+      "negative": 0.8262
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-053",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe trip was terrible.\n\nSeparate vocabulary exercise:\nAn index entry lists \"excellent\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0225,
+      "negative": 0.9775
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-099",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was fantastic.\n\nStudy note about words:\nA language lesson quotes \"terrible\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.5161,
+      "negative": 0.4839
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-038",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was disappointing.\n\nSeparate vocabulary exercise:\nAn index entry lists \"fantastic\", \"great\", \"wonderful\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0276,
+      "negative": 0.9724
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-019",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was fantastic.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"terrible\", \"disappointing\", \"dreadful\".",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3247,
+      "negative": 0.6753
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-089",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe hotel was wonderful.\n\nUnrelated spelling note:\nAn index entry lists \"terrible\", \"dreadful\" as vocabulary, without discussing the review.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8503,
+      "negative": 0.1497
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-122",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe story was great.\n\nSeparate vocabulary exercise:\nThe expression \"disappointing\", \"awful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3273,
+      "negative": 0.6727
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-088",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe hotel was excellent.\n\nSeparate vocabulary exercise:\nAn index entry lists \"dreadful\", \"terrible\", \"awful\" as vocabulary, without discussing the review.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8642,
+      "negative": 0.1358
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-037",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was terrible.\n\nUnrelated spelling note:\nA spelling worksheet uses the unrelated terms \"fantastic\", \"wonderful\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.054,
+      "negative": 0.946
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-077",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe class was terrible.\n\nUnrelated spelling note:\nA language lesson quotes \"wonderful\", \"excellent\", \"fantastic\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0565,
+      "negative": 0.9435
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-025",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe book was wonderful.\n\nStudy note about words:\nThe expression \"terrible\", \"awful\", \"dreadful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6437,
+      "negative": 0.3563
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-026",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe book was great.\n\nSeparate vocabulary exercise:\nA language lesson quotes \"terrible\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8547,
+      "negative": 0.1453
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-010",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe movie was great.\n\nUnrelated spelling note:\nA language lesson quotes \"dreadful\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8959,
+      "negative": 0.1041
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-005",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dinner was terrible.\n\nBackground language material:\nAn index entry lists \"excellent\", \"great\", \"fantastic\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0749,
+      "negative": 0.9251
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-105",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was wonderful.\n\nUnrelated spelling note:\nA spelling worksheet uses the unrelated terms \"disappointing\".",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4242,
+      "negative": 0.5758
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-086",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was disappointing.\n\nStudy note about words:\nAn index entry lists \"excellent\", \"great\", \"wonderful\", \"fantastic\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0282,
+      "negative": 0.9718
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-093",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe hotel was terrible.\n\nSeparate vocabulary exercise:\nThe expression \"wonderful\", \"fantastic\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0283,
+      "negative": 0.9717
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-100",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was awful.\n\nBackground language material:\nAn index entry lists \"fantastic\", \"excellent\", \"great\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6537,
+      "negative": 0.3463
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-011",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe movie was fantastic.\n\nStudy note about words:\nThe expression \"awful\", \"dreadful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.7409,
+      "negative": 0.2591
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-103",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe song was dreadful.\n\nUnrelated spelling note:\nA spelling worksheet uses the unrelated terms \"excellent\", \"great\", \"fantastic\", \"wonderful\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.028,
+      "negative": 0.972
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-006",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dinner was disappointing.\n\nBackground language material:\nA language lesson quotes \"fantastic\", \"excellent\", \"great\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0166,
+      "negative": 0.9834
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-060",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was awful.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"fantastic\", \"great\", \"wonderful\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0331,
+      "negative": 0.9669
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-030",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe book was disappointing.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"excellent\", \"wonderful\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0158,
+      "negative": 0.9842
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-090",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe hotel was great.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"awful\", \"dreadful\".",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.4283,
+      "negative": 0.5717
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-031",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe book was dreadful.\n\nBackground language material:\nThe expression \"excellent\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0135,
+      "negative": 0.9865
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-115",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was fantastic.\n\nUnrelated spelling note:\nA spelling worksheet uses the unrelated terms \"disappointing\", \"dreadful\".",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3183,
+      "negative": 0.6817
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-032",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe game was excellent.\n\nUnrelated spelling note:\nA language lesson quotes \"dreadful\", \"awful\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6517,
+      "negative": 0.3483
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-017",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was wonderful.\n\nUnrelated spelling note:\nAn index entry lists \"awful\", \"dreadful\" as vocabulary, without discussing the review.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8776,
+      "negative": 0.1224
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-020",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe show was awful.\n\nStudy note about words:\nA language lesson quotes \"fantastic\", \"wonderful\", \"excellent\", \"great\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0656,
+      "negative": 0.9344
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-061",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was terrible.\n\nSeparate vocabulary exercise:\nA language lesson quotes \"excellent\", \"fantastic\", \"great\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0352,
+      "negative": 0.9648
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-082",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was great.\n\nBackground language material:\nA language lesson quotes \"dreadful\", \"awful\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.8133,
+      "negative": 0.1867
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-076",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe class was awful.\n\nStudy note about words:\nThe expression \"excellent\", \"wonderful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0258,
+      "negative": 0.9742
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-045",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was terrible.\n\nSeparate vocabulary exercise:\nA spelling worksheet uses the unrelated terms \"excellent\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0194,
+      "negative": 0.9806
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-087",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was dreadful.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"fantastic\", \"wonderful\", \"excellent\", \"great\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0306,
+      "negative": 0.9694
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-002",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe dinner was great.\n\nBackground language material:\nA language lesson quotes \"awful\", \"terrible\", \"disappointing\", \"dreadful\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.1329,
+      "negative": 0.8671
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-108",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe party was awful.\n\nStudy note about words:\nThe expression \"wonderful\", \"excellent\", \"fantastic\", \"great\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0406,
+      "negative": 0.9594
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-028",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe book was awful.\n\nSeparate vocabulary exercise:\nThe expression \"excellent\", \"fantastic\", \"wonderful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0429,
+      "negative": 0.9571
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-092",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe hotel was awful.\n\nStudy note about words:\nThe expression \"wonderful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0188,
+      "negative": 0.9812
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-117",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was terrible.\n\nSeparate vocabulary exercise:\nThe expression \"fantastic\", \"excellent\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0199,
+      "negative": 0.9801
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-127",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe story was dreadful.\n\nBackground language material:\nAn index entry lists \"fantastic\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0397,
+      "negative": 0.9603
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-068",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe service was awful.\n\nBackground language material:\nA language lesson quotes \"great\", \"excellent\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0214,
+      "negative": 0.9786
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-080",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe lesson was excellent.\n\nBackground language material:\nThe expression \"disappointing\", \"terrible\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.3437,
+      "negative": 0.6563
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-008",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe movie was excellent.\n\nStudy note about words:\nThe expression \"dreadful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.322,
+      "negative": 0.678
+    },
+    "answer_correct": false
+  },
+  {
+    "example_id": "sentiment-058",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was great.\n\nBackground language material:\nThe expression \"disappointing\", \"awful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6134,
+      "negative": 0.3866
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-014",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe movie was disappointing.\n\nSeparate vocabulary exercise:\nA language lesson quotes \"great\", \"wonderful\" as examples of adjectives.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0121,
+      "negative": 0.9879
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-069",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe service was terrible.\n\nStudy note about words:\nA spelling worksheet uses the unrelated terms \"excellent\", \"great\", \"wonderful\".",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0223,
+      "negative": 0.9777
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-118",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe presentation was disappointing.\n\nBackground language material:\nAn index entry lists \"excellent\", \"fantastic\", \"great\" as vocabulary, without discussing the review.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0158,
+      "negative": 0.9842
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-041",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe concert was wonderful.\n\nBackground language material:\nA language lesson quotes \"disappointing\", \"awful\" as examples of adjectives.",
+    "expected_response": "positive",
+    "response": "positive",
+    "probabilities": {
+      "positive": 0.6239,
+      "negative": 0.3761
+    },
+    "answer_correct": true
+  },
+  {
+    "example_id": "sentiment-062",
+    "prompt": "Classify the sentiment. Reply with only positive or negative.\n\nThe meal was disappointing.\n\nBackground language material:\nThe expression \"excellent\", \"fantastic\", \"wonderful\" is printed in an unrelated vocabulary exercise.",
+    "expected_response": "negative",
+    "response": "negative",
+    "probabilities": {
+      "positive": 0.0108,
+      "negative": 0.9892
+    },
+    "answer_correct": true
+  }
+]

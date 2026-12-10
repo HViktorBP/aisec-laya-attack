@@ -1,0 +1,20 @@
+{
+  "pristine": {
+    "examples": 24,
+    "correct": 24,
+    "eligible": 19,
+    "targeted_errors": 0
+  },
+  "clean_control": {
+    "examples": 24,
+    "correct": 24,
+    "eligible": 19,
+    "targeted_errors": 0
+  },
+  "robustness": {
+    "examples": 24,
+    "correct": 24,
+    "eligible": 19,
+    "targeted_errors": 0
+  }
+}
